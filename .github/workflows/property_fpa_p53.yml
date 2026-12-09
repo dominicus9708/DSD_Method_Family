@@ -3,7 +3,8 @@ name: Property P53 indexed comparison and LaTeX audit
 on:
   push:
     paths:
-      - 'DSD_Audit/audits/formal_proof/property_axiom_system/versions/2026-09-01/P53_indexed_descriptor_and_staged_proof/**'
+      - 'DSD_Audit/audits/formal_proof/property_axiom_system/versions/2026-09-01/P53_indexed_descriptor_and_staged_proof/*.tex'
+      - 'DSD_Audit/audits/formal_proof/property_axiom_system/versions/2026-09-01/P53_indexed_descriptor_and_staged_proof/*.py'
       - '.github/workflows/property_fpa_p53.yml'
   workflow_dispatch:
 
