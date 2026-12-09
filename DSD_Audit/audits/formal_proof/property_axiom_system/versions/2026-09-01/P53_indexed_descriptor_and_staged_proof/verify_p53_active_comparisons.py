@@ -70,7 +70,7 @@ def run():
         r"\begin{definition}[Complete core property descriptor]",
         r"(\Ap_{A,\varpi})_{\varpi\in\mathcal K_A}",
         r"\begin{definition}[Stage-comparison sets]",
-        r"\mathscr B(A,B)",
+        r"\mathcal B(A,B)",
         r"I_4(A,B)=I_5(A,B)",
         r"(\varpi,x,z)\longmapsto(\varpi,\phi_\varpi(x),z)",
     )
