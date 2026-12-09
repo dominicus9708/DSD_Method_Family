@@ -912,16 +912,20 @@ I_2(A,B):=\{\phi\in I_1(A,B):\Pi_A=\Pi_B\}.
 For \(\phi\in I_2(A,B)\), the active indices coincide,
 \(\mathcal K_A=\mathcal K_B=:\mathcal K\), and all
 corresponding product maps are typed bijections.
-Let \(I_3(A,B)\) be the subset of \(I_2(A,B)\) such that
-for every \(\varpi\in\mathcal K\) and every
-\(d\in\delta_L(\varpi)\),
+Let \(I_3(A,B)\) be the subset of \(I_2(A,B)\)
+satisfying separately
 \[
-\phi_\varpi[\Ap_{A,\varpi}]=\Ap_{B,\varpi},
-\qquad
-\phi_\varpi[\Sat_{A,\varpi,d}]=\Sat_{B,\varpi,d}.
+\phi_\varpi[\Ap_{A,\varpi}]=\Ap_{B,\varpi}
+\qquad(\varpi\in\mathcal K)
 \]
-The applicability equality applies to every active kind,
-including a kind with no prerequisites.
+and
+\[
+\phi_\varpi[\Sat_{A,\varpi,d}]=\Sat_{B,\varpi,d}
+\quad(\varpi\in\mathcal K,\ d\in\delta_L(\varpi)).
+\]
+In particular, the applicability requirement remains in force
+when \(\delta_L(\varpi)=\varnothing\); only the second requirement
+is vacuous in that case.
 Let \(I_4(A,B)\) be the subset of \(I_3(A,B)\) such that
 for every \(\varpi\in\mathcal K\),
 \[
