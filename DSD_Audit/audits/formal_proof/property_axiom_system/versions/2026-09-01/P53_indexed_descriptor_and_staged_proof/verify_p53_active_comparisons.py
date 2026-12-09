@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import itertools
 import json
+import re
 from pathlib import Path
 
 SOURCE = Path(__file__).with_name("DSD_Property_Axiom_System_EN_P53_A_WORKING.tex")
@@ -75,6 +76,22 @@ def run():
     )
     for x in required:
         assert x in text, f"Missing source contract: {x}"
+
+    # Static LaTeX regression: every known environment must close and
+    # every in-text \ref must have an existing \label.
+    environments = (
+        "axiom", "definition", "theorem", "proposition", "proof",
+        "corollary", "countermodel", "construction", "remark",
+    )
+    for env in environments:
+        opens = re.findall(r"\\" + "begin" + r"\{" + env + r"\}", text)
+        closes = re.findall(r"\\" + "end" + r"\{" + env + r"\}", text)
+        assert len(opens) == len(closes), f"Unbalanced {env}: {len(opens)} vs {len(closes)}"
+    labels = re.findall(r"\\label\{([^}]+)\}", text)
+    refs = re.findall(r"\\ref\{([^}]+)\}", text)
+    assert len(set(labels)) == len(labels), "Duplicate LaTeX labels"
+    assert set(refs).issubset(set(labels)), "Undefined LaTeX references"
+    assert r"\end{proof>" not in text, "Malformed proof terminator"
 
     models = list(typed_models())
     assert len(models) == 36
