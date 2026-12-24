@@ -1,0 +1,138 @@
+{
+  "stage": "L00",
+  "tested_commit": "475c37f2d46def04c89c17c8692607e51e1ffa5b",
+  "status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED",
+  "source_correspondence_review": "FRAGMENT_ONLY_PENDING_FULL",
+  "runs": [
+    {
+      "id": 51621917789,
+      "job": 159559613503,
+      "result": "success"
+    },
+    {
+      "id": 51621926665,
+      "job": 159559640917,
+      "result": "success"
+    }
+  ],
+  "failed_bootstrap_run": 51621496705,
+  "lean": "4.19.0",
+  "lean_commit": "6caaee842e94",
+  "artifact_id": 17781948503,
+  "artifact_sha256": "548c158f240060e21353b4d279ff2c74232a42cd5b6b58e03543094eac01bfad",
+  "manifest_sha256": "21ff23a1984bdcbeb8363d648ca6e65b77b14291f6f9336ed2fac5529e622062",
+  "report_sha256": "b98f7e9c753f3fe009c3d6d000ddf50bf7c2f2e03c7c86bfe649b5fbcc2ba345",
+  "theorems": [
+    {
+      "name": "DSDFormal.Formation.closureIV_unique",
+      "dependencies": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.closureVI_unique",
+      "dependencies": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.channel_iff_trace",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Formation.undefined_ne_defined",
+      "dependencies": [
+        "propext"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.assignment_value_unique",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Formation.channel_defined_zero",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Formation.role_obstruction",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Formation.distinct_roles",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Formation.absent_no_term_domain",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Formation.composite_empty",
+      "dependencies": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.composite_singleton",
+      "dependencies": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Property.empty_prerequisites",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Property.defined_implies_both",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Property.reduce_complete",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Property.complete_reduce",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Property.independence_I_witness",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Property.independence_II_witness",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Property.no_converse_witness",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Property.deps_transport",
+      "dependencies": []
+    },
+    {
+      "name": "DSDFormal.Property.defined_transport",
+      "dependencies": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Property.status_transport",
+      "dependencies": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Property.record_transport",
+      "dependencies": [
+        "propext"
+      ]
+    }
+  ],
+  "full_fpa": "OPEN"
+}
