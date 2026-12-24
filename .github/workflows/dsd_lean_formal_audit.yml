@@ -20,14 +20,21 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - uses: leanprover/lean-action@v1
-        with:
-          lake-package-directory: 'DSD_Audit/audits/formal_proof/lean_verification'
-          auto-config: 'false'
-          build: 'false'
-          test: 'false'
-          lint: 'false'
-          use-mathlib-cache: 'true'
+      - name: Install elan with official bootstrap
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSLo "$RUNNER_TEMP/elan-init.sh" https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh
+          sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Resolve pinned Mathlib dependencies and obtain cache
+        working-directory: 'DSD_Audit/audits/formal_proof/lean_verification'
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version
+          if [ ! -f lake-manifest.json ]; then lake update; fi
+          lake exe cache get
       - name: Build and independently print registered theorem dependencies
         working-directory: 'DSD_Audit/audits/formal_proof/lean_verification'
         shell: bash
