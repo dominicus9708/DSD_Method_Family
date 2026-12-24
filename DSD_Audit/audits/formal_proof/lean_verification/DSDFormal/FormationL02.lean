@@ -43,10 +43,14 @@ def channelEmbedding (D : Formation.Premodel E M P K R V) :
     Admitted D ↪ Candidate P M K R V := ⟨Subtype.val, Subtype.val_injective⟩
 def forgetFamily (D : Formation.Premodel E M P K R V) (G : Finset (Admitted D)) :
     Finset (Candidate P M K R V) := G.map (channelEmbedding D)
+def liftEmbedding (D : Formation.Premodel E M P K R V) (F : Finset (Candidate P M K R V))
+    (h : ∀ c ∈ F, Formation.admitted D c) : {c // c ∈ F} ↪ Admitted D :=
+  ⟨fun c => ⟨c.val,h c.val c.property⟩,
+    fun b1 b2 he => Subtype.ext (congrArg (fun d : Admitted D => d.val) he)⟩
 def liftFamily (D : Formation.Premodel E M P K R V) (F : Finset (Candidate P M K R V))
     (h : ∀ c ∈ F, Formation.admitted D c) : Finset (Admitted D) :=
-  F.attach.map ⟨fun c => ⟨c.val,h c.val c.property⟩,
-    fun x y he => Subtype.ext (congrArg Subtype.val he)⟩
+  F.attach.map (liftEmbedding D F h)
+
 theorem forget_family_members_admitted (D : Formation.Premodel E M P K R V)
     (G : Finset (Admitted D)) (c : Candidate P M K R V) (hc : c ∈ forgetFamily D G) :
     Formation.admitted D c := by
@@ -61,13 +65,15 @@ theorem forget_lift_family (D : Formation.Premodel E M P K R V)
   constructor
   · intro hc
     rcases Finset.mem_map.mp hc with ⟨d, hd, he⟩
-    rcases Finset.mem_map.mp hd with ⟨b, hb, hbEq⟩
+    change d ∈ F.attach.map (liftEmbedding D F h) at hd
+    rcases Finset.mem_map.mp hd with ⟨b, _, hbEq⟩
     change d.val = c at he
-    have hbVal : b.val = d.val := congrArg Subtype.val hbEq
+    have hbVal : b.val = d.val := congrArg (fun d : Admitted D => d.val) hbEq
     exact (hbVal.trans he) ▸ b.property
   · intro hc
     apply Finset.mem_map.mpr
     refine ⟨⟨c,h c hc⟩, ?_, rfl⟩
+    change (⟨c,h c hc⟩ : Admitted D) ∈ F.attach.map (liftEmbedding D F h)
     exact Finset.mem_map.mpr ⟨⟨c,hc⟩,Finset.mem_attach _ _,rfl⟩
 theorem forget_family_injective (D : Formation.Premodel E M P K R V) :
     Function.Injective (forgetFamily D) := by
@@ -227,7 +233,7 @@ theorem finite_chain_anchor (A : L01.AnchoredPremodel E M P K R S V)
     (hII : L01.primitiveII A) {x y : E} (path : RestrictionChain A.base.restriction x y) :
     L01.AnchorPreserves (A.exprAnchor x) (A.exprAnchor y) := by
   induction path with
-  | start e => exact (L01.anchor_preserves_iff _ _).mpr (fun _ _ h => h)
+  | start => exact (L01.anchor_preserves_iff _ _).mpr (fun _ _ h => h)
   | extend path edge ih => exact L01.anchor_preserves_trans _ _ _ ih (hII.1 _ _ edge)
 theorem finite_chain_domain (A : L01.AnchoredPremodel E M P K R S V)
     (hII : L01.primitiveII A) {x y : E} (path : RestrictionChain A.base.restriction x y) :
@@ -332,7 +338,9 @@ def oneModel (M0 R0 Z : Type) (q : M0 → Option Z) (z : Z) (rpred : R0 → Prop
     assignment := fun _ a => q a
     role := fun _ _ _ r => rpred r }
   signature := L01.emptySignature
-  records := { relation := fun r => nomatch r, annotation := fun i => nomatch i }
+  records := {
+    relation := fun r => nomatch r
+    annotation := fun i => nomatch i }
   exprAnchor := fun _ _ => some ()
   cfgAnchor := fun _ _ => some ()
   active_exact := by
@@ -409,7 +417,9 @@ def nontransModel : L01.AnchoredPremodel L01.Expr Unit Unit Unit Unit Unit (fun 
     assignment := fun _ _ => some 0
     role := fun _ _ _ _ => True }
   signature := L01.emptySignature
-  records := { relation := fun r => nomatch r, annotation := fun i => nomatch i }
+  records := {
+    relation := fun r => nomatch r
+    annotation := fun i => nomatch i }
   exprAnchor := fun _ _ => some ()
   cfgAnchor := fun _ _ => some ()
   active_exact := by
@@ -437,7 +447,8 @@ theorem nontransitive_witness :
   · simp [nontransModel, nontransRel]
 theorem nontransitive_chain_witness :
     RestrictionChain nontransModel.base.restriction .g .y ∧ ¬ nontransModel.base.restriction .g .y :=
-  ⟨.extend (.extend (.start .g) nontransitive_witness.2.1) nontransitive_witness.2.2.1,
+  ⟨RestrictionChain.extend (RestrictionChain.extend (RestrictionChain.start L01.Expr.g)
+    nontransitive_witness.2.1) nontransitive_witness.2.2.1,
     nontransitive_witness.2.2.2⟩
 
 inductive AssignmentItem where | missingItem | zeroItem | smallItem
