@@ -9,3 +9,5 @@
 - L01 first push run 51635690394, job 159605685203: `lake build` successful (all theorems elaborated), strict standalone Lean check with warnings-as-errors failed on constructor-name-as-variable linter, 18 diagnostics. Audit.lean dependency step skipped. This is not a failed mathematical proof or an assumption-gate failure. Preserve actual diagnostics in evidence/L01_FIRST_STRICT_CHECK.txt. Renamed only Material.a/b to itemA/itemB and Config.p to cfgP, including all constructor references, keeping linter enabled and statements/proofs unchanged modulo names; retry pending.
 
 - L01 rename-only commit 1749d790: push run 51636163700 and PR 51636173380 both SUCCESS, each reports 50/50 registered theorems and standard dependencies only, identical theorem dependency lists. Actual artifact 17787528743 recovered and digest checked; manifest byte-identical to L00. Full FPA still OPEN. Evidence-only archival commit does not alter code/toolchain.
+
+- L02 registered 41 new FAS declarations, 91 total; strict CI pending. See L02_PROOF_OBLIGATIONS.md. Original FAS/PAS manuscripts, L00/L01 proof code and manifest are unchanged.

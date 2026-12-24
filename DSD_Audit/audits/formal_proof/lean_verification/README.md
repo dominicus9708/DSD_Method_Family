@@ -34,3 +34,6 @@ Read this README and PROOF_OBLIGATIONS.md, the original frozen source and latest
 See evidence/L00_RESULT.json, evidence/L00_475c37f2_dependencies.txt, and committed lake-manifest.json for the actual 22-theorem run. To replay the locked build do not run lake update; use lake exe cache get and lake build. Run Audit.lean and check_axioms.py. L01 adds FormationL01.lean and 28 declarations; see L01_PROOF_OBLIGATIONS.md for scope and new execution status. Source and prior code remain unchanged. L01 is a separate new file; L00 result describes the exact earlier commit.
 
 L01 actual result: 50/50 in two CI runs on 1749d790 (28 new FAS, 22 L00 regression); exact output evidence/L01_RESULT.json, evidence/L01_1749d790_dependencies.txt. Manifest byte-identical to L00. Full source and publication status unchanged. L02 next.
+
+## L02 extension (2026-12-25)
+41 new FAS declarations are registered in FormationL02.lean; 91 total registered. See L02_PROOF_OBLIGATIONS.md for manuscript mapping, explicit relative inputs W/T, finite-family correspondence and limits. Strict module audit extended to FormationL02.lean. Status PREPARED / KERNEL_PENDING until actual evidence. L01 result remains frozen.
