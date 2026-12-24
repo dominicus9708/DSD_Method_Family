@@ -46,7 +46,7 @@ def forgetFamily (D : Formation.Premodel E M P K R V) (G : Finset (Admitted D)) 
 def liftEmbedding (D : Formation.Premodel E M P K R V) (F : Finset (Candidate P M K R V))
     (h : ∀ c ∈ F, Formation.admitted D c) : {c // c ∈ F} ↪ Admitted D :=
   ⟨fun c => ⟨c.val,h c.val c.property⟩,
-    fun b1 b2 he => Subtype.ext (congrArg (fun d : Admitted D => d.val) he)⟩
+    fun _ _ he => Subtype.ext (congrArg (fun d : Admitted D => d.val) he)⟩
 def liftFamily (D : Formation.Premodel E M P K R V) (F : Finset (Candidate P M K R V))
     (h : ∀ c ∈ F, Formation.admitted D c) : Finset (Admitted D) :=
   F.attach.map (liftEmbedding D F h)
@@ -473,6 +473,7 @@ theorem status_positive :
   · change (1/2 : ℝ) ≠ 0
     norm_num
   · change |(1/2 : ℝ)| ≤ 1
+    rw [abs_of_nonneg (by norm_num : 0 ≤ (1/2 : ℝ))]
     norm_num
 
 inductive ThreeRole where | plusRole | minusRole | zeroRole deriving DecidableEq
