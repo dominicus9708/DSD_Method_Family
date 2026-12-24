@@ -278,6 +278,10 @@
         "kernel": "UNRUN",
         "source_translation": "REVIEW_PENDING"
       }
-    ]
-  }
+    ],
+    "verified_evidence": "evidence/L01_RESULT.json",
+    "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED"
+  },
+  "latest_kernel_checked_commit": "1749d7906552d7531390fe2be88cfb808554f094",
+  "latest_theorem_count": 50
 }
