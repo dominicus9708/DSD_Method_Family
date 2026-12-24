@@ -282,8 +282,8 @@
     "verified_evidence": "evidence/L01_RESULT.json",
     "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED"
   },
-  "latest_kernel_checked_commit": "1749d7906552d7531390fe2be88cfb808554f094",
-  "latest_theorem_count": 50,
+  "latest_kernel_checked_commit": "e259d42814699d5576a2913dee748e1dbd0b1e95",
+  "latest_theorem_count": 91,
   "l02": {
     "status": "PREPARED_KERNEL_PENDING",
     "obligations": "L02_PROOF_OBLIGATIONS.md",
@@ -493,6 +493,8 @@
         "kernel": "UNRUN",
         "source_translation": "REVIEW_PENDING"
       }
-    ]
+    ],
+    "verified_evidence": "evidence/L02_RESULT.json",
+    "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED"
   }
 }

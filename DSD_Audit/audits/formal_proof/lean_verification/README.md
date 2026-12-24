@@ -37,3 +37,5 @@ L01 actual result: 50/50 in two CI runs on 1749d790 (28 new FAS, 22 L00 regressi
 
 ## L02 extension (2026-12-25)
 41 new FAS declarations are registered in FormationL02.lean; 91 total registered. See L02_PROOF_OBLIGATIONS.md for manuscript mapping, explicit relative inputs W/T, finite-family correspondence and limits. Strict module audit extended to FormationL02.lean. Status PREPARED / KERNEL_PENDING until actual evidence. L01 result remains frozen.
+
+L02 actual result: 91/91 in push 51639817285 and PR 51639826993 on e259d428 (41 new FAS, 50 regression). FAS 80, PAS 11. 26 no dependencies; all remaining depend only on permitted standard Lean axioms. Exact reports match both jobs and recovered artifact; manifest byte-identical to L00/L01. See evidence/L02_RESULT.json and evidence/L02_e259d428_dependencies.txt. First two failed diagnostics preserved. No source-paper change; full FPA and source correspondence remain open; L03 strict maps and branch/extension next.
