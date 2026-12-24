@@ -1,0 +1,31 @@
+# DSD formal verification (FPA-Lean L00)
+2026-12-25 KST · author of the DSD manuscripts: Kwon Dominicus.
+
+**Status at initial registration:** PREPARED / KERNEL_RUN_PENDING / SOURCE_TRANSLATION_REVIEW_PENDING / FULL_FPA_OPEN. Kernel results must be taken from the actual CI run for the relevant commit, not inferred from the existence of this code. This is a new proof-assistant layer, not a replacement for the Python audits.
+
+## Frozen input and scope
+- FAS P13: `DSD_Formation_Axiom_System_EN.pdf`, 2026-11-09, 34 pages. Project-copy SHA-256 `ce7cf295a1581154a4d5d2d125affbd6ffc1041f34c9687711fcebd5b8240bec`. The earlier binary P13 PDF has SHA-256 `40f322e5da7f7d93739a034042947890e54c2c0ebc7ee1bd351d24863486ba2d` (previous text/render equivalence audit, not binary identity).
+- PAS original 2026-09-01 23-page P0 SHA-256 `03a7e5693b73f0332e71a5eb83483e4f3539fc940d5368d5eec1523867e3d79c`; active source P53 EN A WORKING, Git blob `e863eeced17c4a5a8a21f75432d5aedf51879ffd` at baseline commit `6a450f3fd4251b91c3b9784a6e934feef0e75e56`. [P53 source](../property_axiom_system/versions/2026-09-01/P53_indexed_descriptor_and_staged_proof/DSD_Property_Axiom_System_EN_P53_A_WORKING.tex). A-core working selection only; B1/B2 unselected. Preserve P0/P27/P50–53, prior FAS/PAS evidence and all publication records.
+- Original papers employ typed set-theoretic ZFC. Lean's type theory is not automatically a formalization of all ZFC claims. State and later justify the correspondence (carrier sets, equality, dependent families, size, universe levels, finite subsets, choice); Isabelle/ZF or a separate set-theory encoding may be needed for claims explicitly about ZFC. This project currently works with same-universe Lean types as typed carriers.
+- FAS five-coordinate channel identity (including value), Option assignments, IV/VI/trace and finite sum fragment; no complete anchoring, relational material, negligible status, independence, map/branch theorem, or existence verification yet.
+- PAS one active profile with typed input, prerequisites and values; two independent counterpremodels, no converse, C1 reduced-record inverse laws, local derived transport. The full Stage-VI adapter, ordered dependent profile product, declared/available index family, kind status, full strict comparison and full-model existence still need translation. A witness uses Nat 0/1, not the manuscript's real-valued witness. Do not equate a local theorem with the manuscript's entire theorem.
+- 22 theorem declarations registered in Audit.lean, all initially **UNRUN**. The dependency gate accepts only Lean standard `propext`, `Classical.choice`, `Quot.sound`. No proof placeholders, domain postulates, untrusted native decision procedures or unchecked shortcuts. Dependency checking is not an assertion of the truth of the manuscript translations.
+
+## Toolchain
+- Lean 4.19.0, Mathlib v4.19.0 commit c44e0c8ee63ca166450922a373c7409c5d26b00b; stable compatible baseline selected deliberately (not claimed newest). [Pinned Mathlib lean-toolchain](https://github.com/leanprover-community/mathlib4/blob/v4.19.0/lean-toolchain). [Official Lean CI](https://github.com/leanprover/lean-action). Lake records resolved transitive dependencies; freeze the actual generated lake-manifest.json after first successful run, before declaring a reproducible release.
+- Install elan (official instructions: https://lean-lang.org/install/). At repository root:
+```sh
+cd DSD_Audit/audits/formal_proof/lean_verification
+lake update
+lake exe cache get
+lake build
+lake env lean -DwarningAsError=true DSDFormal/Formation.lean
+lake env lean -DwarningAsError=true DSDFormal/Property.lean
+set -o pipefail
+lake env lean -DwarningAsError=true Audit.lean | tee lean-audit.log
+python3 check_axioms.py lean-audit.log
+```
+Use Bash for the pipeline; on Windows use Git Bash/WSL, or run Lean normally and save its report with an equivalent exit-code-preserving command. Inputs: Lean modules, pinned toolchain, audited source refs; outputs: .lake build cache, lake-manifest.json, lean-audit.log, gate status. CI archives the log and manifest. Source translation and proof status must remain distinct.
+
+## Continuation protocol (ChatGPT/Claude)
+Read this README and PROOF_OBLIGATIONS.md, the original frozen source and latest FPA/P53 evidence. Add a statement with ID and exact manuscript location before proving. Review that the Lean statement has the same domain and hypotheses; record any narrower fragment as such. Keep premodel separate from admitted core, derive definitions rather than assume target conclusions, explicitly model domain distinctions. Prove a theorem or preserve a counterexample; check that assumptions are satisfiable using positive controls. For each milestone report toolchain, source hash, exact Git commit, CI run ID, theorem name, type and dependency list, scope/translation review, unresolved obligations and failed attempts. Never promote finite enumeration or a parser/build pass to universal proof. Separate theorem validity in its formal model from source correspondence, mathematical consistency/metatheory, empirical claims and peer review. Do not alter manuscripts or published versions without a separately justified revision.

@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-25",
+  "stage": "L00",
+  "status": "PREPARED_KERNEL_RUN_PENDING",
+  "full_fpa": "OPEN",
+  "base_commit": "6a450f3fd4251b91c3b9784a6e934feef0e75e56",
+  "formation": {
+    "source": "DSD_Formation_Axiom_System_EN.pdf",
+    "date": "2026-11-09",
+    "pages": 34,
+    "project_pdf_sha256": "ce7cf295a1581154a4d5d2d125affbd6ffc1041f34c9687711fcebd5b8240bec",
+    "p13_binary_sha256": "40f322e5da7f7d93739a034042947890e54c2c0ebc7ee1bd351d24863486ba2d",
+    "notion": "https://app.notion.com/p/41281f51e7fa81ccbf72ff94c0a9a0d4"
+  },
+  "property": {
+    "p0_pdf_sha256": "03a7e5693b73f0332e71a5eb83483e4f3539fc940d5368d5eec1523867e3d79c",
+    "active": "EN P53 A WORKING",
+    "p53_git_blob": "e863eeced17c4a5a8a21f75432d5aedf51879ffd",
+    "p53_ci_run": 48318214481,
+    "notion": "https://app.notion.com/p/43181f51e7fa81bf925ddb2f6628bc20"
+  },
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "registered_theorems": [
+    {
+      "name": "DSDFormal.Formation.closureIV_unique",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.closureVI_unique",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.channel_iff_trace",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.undefined_ne_defined",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.assignment_value_unique",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.channel_defined_zero",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.role_obstruction",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.distinct_roles",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.absent_no_term_domain",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.composite_empty",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.composite_singleton",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.empty_prerequisites",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.defined_implies_both",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.reduce_complete",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.complete_reduce",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.independence_I_witness",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.independence_II_witness",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.no_converse_witness",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.deps_transport",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.defined_transport",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.status_transport",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.record_transport",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    }
+  ]
+}

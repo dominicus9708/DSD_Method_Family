@@ -1,0 +1,49 @@
+name: DSD Lean formal audit bootstrap
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'fpa/lean-bootstrap-20261225'
+      - main
+    paths:
+      - 'DSD_Audit/audits/formal_proof/lean_verification/**'
+      - '.github/workflows/dsd_lean_formal_audit.yml'
+  pull_request:
+    paths:
+      - 'DSD_Audit/audits/formal_proof/lean_verification/**'
+      - '.github/workflows/dsd_lean_formal_audit.yml'
+permissions:
+  contents: read
+jobs:
+  kernel-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: 'DSD_Audit/audits/formal_proof/lean_verification'
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'true'
+      - name: Build and independently print registered theorem dependencies
+        working-directory: 'DSD_Audit/audits/formal_proof/lean_verification'
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version
+          lake build
+          lake env lean -DwarningAsError=true DSDFormal/Formation.lean
+          lake env lean -DwarningAsError=true DSDFormal/Property.lean
+          lake env lean -DwarningAsError=true Audit.lean | tee lean-audit.log
+          python3 check_axioms.py lean-audit.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dsd-lean-audit
+          path: |
+            DSD_Audit/audits/formal_proof/lean_verification/lean-audit.log
+            DSD_Audit/audits/formal_proof/lean_verification/lake-manifest.json
+          if-no-files-found: warn
