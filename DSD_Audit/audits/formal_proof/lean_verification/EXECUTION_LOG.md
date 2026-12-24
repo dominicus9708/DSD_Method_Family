@@ -5,3 +5,5 @@
 
 - L00 recovery commit 475c37f2: push #51621917789 and PR #51621926665 both SUCCESS; 22 exact registered dependency reports, no nonstandard dependencies, matching results in logs. Artifact 17781948503 downloaded and checksum verified, committed exact lock manifest and dependency report in evidence/L00_RESULT.json. Full manuscript matching pending.
 - L01 introduced 28 additional registered declarations (FAS), CI pending at registration. See L01_PROOF_OBLIGATIONS.md.
+
+- L01 first push run 51635690394, job 159605685203: `lake build` successful (all theorems elaborated), strict standalone Lean check with warnings-as-errors failed on constructor-name-as-variable linter, 18 diagnostics. Audit.lean dependency step skipped. This is not a failed mathematical proof or an assumption-gate failure. Preserve actual diagnostics in evidence/L01_FIRST_STRICT_CHECK.txt. Renamed only Material.a/b to itemA/itemB and Config.p to cfgP, including all constructor references, keeping linter enabled and statements/proofs unchanged modulo names; retry pending.

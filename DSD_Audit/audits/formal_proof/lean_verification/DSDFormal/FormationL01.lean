@@ -117,10 +117,10 @@ theorem restriction_then_realize (A : AnchoredPremodel E M P K R S V)
 
 /- Common finite background extends the source witnesses with inert, unused
    candidates of empty material and false predicates. Values and terms are ℝ. -/
-inductive Material where | a | b deriving DecidableEq
+inductive Material where | itemA | itemB deriving DecidableEq
 inductive Support where | s0 | s1 deriving DecidableEq
 inductive Expr where | g | x | y deriving DecidableEq
-inductive Config where | p | bad deriving DecidableEq
+inductive Config where | cfgP | bad deriving DecidableEq
 inductive Fault where
   | clean | desc | restrictionAnchor | target | identity | realizationAnchor | assignment
   deriving DecidableEq
@@ -147,38 +147,38 @@ def res : Fault → Expr → Expr → Bool
   | .realizationAnchor, .x, .x => true
   | _, _, _ => false
 def realize : Fault → Expr → Config → Bool
-  | _, .g, .p => true
+  | _, .g, .cfgP => true
   | .realizationAnchor, .x, .bad => true
   | _, _, _ => false
 def eAnchor : Fault → Expr → Material → Option Support
-  | _, .g, .a => some .s0
-  | .desc, .x, .b => some .s0
-  | .restrictionAnchor, .x, .b => some .s0
-  | .restrictionAnchor, .y, .b => some .s1
-  | .target, .x, .b => some .s0
-  | .target, .y, .b => some .s0
-  | .identity, .x, .b => some .s0
-  | .realizationAnchor, .x, .b => some .s0
+  | _, .g, .itemA => some .s0
+  | .desc, .x, .itemB => some .s0
+  | .restrictionAnchor, .x, .itemB => some .s0
+  | .restrictionAnchor, .y, .itemB => some .s1
+  | .target, .x, .itemB => some .s0
+  | .target, .y, .itemB => some .s0
+  | .identity, .x, .itemB => some .s0
+  | .realizationAnchor, .x, .itemB => some .s0
   | _, _, _ => none
 def cAnchor : Fault → Config → Material → Option Support
-  | _, .p, .a => some .s0
-  | .realizationAnchor, .bad, .b => some .s1
+  | _, .cfgP, .itemA => some .s0
+  | .realizationAnchor, .bad, .itemB => some .s1
   | _, _, _ => none
 def assign : Fault → Material → Option ℝ
-  | _, .a => some 1
-  | .assignment, .b => some 1
-  | _, .b => none
+  | _, .itemA => some 1
+  | .assignment, .itemB => some 1
+  | _, .itemB => none
 def mkBase (f : Fault) : Formation.Premodel Expr Material Config Unit Unit (fun _ => ℝ) where
   exprAdm := fun e => exprAdm f e = true
   exprDes := fun e => exprDes f e = true
   restriction := fun H h => res f H h = true
   realization := fun h p => realize f h p = true
-  cfgAdm := fun p => p = .p
-  coherent := fun p => p = .p
-  boundary := fun p => p = .p
+  cfgAdm := fun p => p = .cfgP
+  coherent := fun p => p = .cfgP
+  boundary := fun p => p = .cfgP
   active := fun p a => a ∈ anchorDomain (cAnchor f p)
   assignment := fun _ a => assign f a
-  role := fun p a _ _ => p = .p ∧ a = .a
+  role := fun p a _ _ => p = .cfgP ∧ a = .itemA
 def emptySignature : MaterialSignature.{0} where
   Rel := Empty
   RelArgs := fun r => nomatch r
@@ -199,7 +199,7 @@ def fixture (f : Fault) :
   zero := fun _ => 0
 
 theorem psi_exact (f : Fault) (p : Config) :
-    Formation.psi (fixture f).base p ↔ p = .p := by
+    Formation.psi (fixture f).base p ↔ p = .cfgP := by
   constructor
   · rintro ⟨H, h, hr, hd, hz, ha, hc, hb⟩
     exact ha
@@ -208,7 +208,7 @@ theorem psi_exact (f : Fault) (p : Config) :
     cases f <;> exact ⟨.g, .g, rfl, rfl, rfl, rfl, rfl, rfl⟩
 
 theorem active_union_exact (f : Fault) (a : Material) :
-    Formation.activeUnion (fixture f).base a ↔ a = .a := by
+    Formation.activeUnion (fixture f).base a ↔ a = .itemA := by
   constructor
   · rintro ⟨p, hp, ha⟩
     have h := (psi_exact f p).mp hp
@@ -216,18 +216,18 @@ theorem active_union_exact (f : Fault) (a : Material) :
     cases f <;> cases a <;> simp [fixture, mkBase, anchorDomain, cAnchor] at ha ⊢
   · intro ha
     subst a
-    cases f <;> exact ⟨.p, (psi_exact _ .p).mpr rfl, ⟨.s0, rfl⟩⟩
+    cases f <;> exact ⟨.cfgP, (psi_exact _ .cfgP).mpr rfl, ⟨.s0, rfl⟩⟩
 
-def seedChannel : Formation.Channel Config Material Unit Unit (fun _ => ℝ) := ⟨.p, .a, (), 1, ()⟩
+def seedChannel : Formation.Channel Config Material Unit Unit (fun _ => ℝ) := ⟨.cfgP, .itemA, (), 1, ()⟩
 theorem seed_admitted (f : Fault) : Formation.admitted (fixture f).base seedChannel := by
-  cases f <;> exact ⟨(psi_exact _ .p).mpr rfl, ⟨.s0, rfl⟩, rfl, ⟨rfl, rfl⟩⟩
+  cases f <;> exact ⟨(psi_exact _ .cfgP).mpr rfl, ⟨.s0, rfl⟩, rfl, ⟨rfl, rfl⟩⟩
 theorem admitted_unique (f : Fault)
     (c : Formation.Channel Config Material Unit Unit (fun _ => ℝ))
     (hc : Formation.admitted (fixture f).base c) : c = seedChannel := by
   rcases c with ⟨p, a, k, v, r⟩
   cases k
   cases r
-  have hr : p = .p ∧ a = .a := hc.2.2.2
+  have hr : p = .cfgP ∧ a = .itemA := hc.2.2.2
   rcases hr with ⟨hp, ha⟩
   subst p
   subst a
@@ -258,7 +258,7 @@ theorem restriction_anchor_iff (f : Fault) : restrictSound (fixture f) ↔ f ≠
   · intro h hf
     subst f
     have hp := h .x .y rfl
-    have hn := (anchor_preserves_iff _ _).mp hp .b .s1 rfl
+    have hn := (anchor_preserves_iff _ _).mp hp .itemB .s1 rfl
     cases hn
   · intro hf H h hr
     apply (anchor_preserves_iff _ _).mpr
@@ -289,7 +289,7 @@ theorem realization_iff (f : Fault) : realizeSound (fixture f) ↔ f ≠ .realiz
   · intro h hf
     subst f
     have hp := h .x .bad rfl
-    have hn := (anchor_preserves_iff _ _).mp hp .b .s1 rfl
+    have hn := (anchor_preserves_iff _ _).mp hp .itemB .s1 rfl
     cases hn
   · intro hf h p hr
     apply (anchor_preserves_iff _ _).mpr
@@ -301,14 +301,14 @@ theorem assignment_iff (f : Fault) : Formation.soundV (fixture f).base ↔ f ≠
   constructor
   · intro h hf
     subst f
-    have hp := h () .b 1 rfl
-    have hn := (active_union_exact .assignment .b).mp hp
+    have hp := h () .itemB 1 rfl
+    have hn := (active_union_exact .assignment .itemB).mp hp
     cases hn
   · intro hf k a v hv
     apply (active_union_exact f a).mpr
     cases a with
-    | a => rfl
-    | b => cases f <;> simp [fixture, mkBase, assign] at *
+    | itemA => rfl
+    | itemB => cases f <;> simp [fixture, mkBase, assign] at *
 
 inductive Residual where
   | desc | restrictionAnchor | target | identity | realizationAnchor | assignment
