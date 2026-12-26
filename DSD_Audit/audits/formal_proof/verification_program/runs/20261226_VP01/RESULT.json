@@ -1,0 +1,490 @@
+{
+  "input": "embedded declared exact finite fixtures; no external data or RNG",
+  "limits": [
+    "not a universal proof",
+    "no Lean kernel execution",
+    "not full semantic audit",
+    "empty material signature; finite formation carriers, rational assigned values/terms and real analogue in argument",
+    "no enumeration of infinite value/term maps",
+    "not a P53 adapter or physical validation"
+  ],
+  "predicate_rows": [
+    {
+      "E_size": 0,
+      "P_size": 1,
+      "both_i_ii": 8,
+      "both_i_ii_fail": 0,
+      "i_id": 8,
+      "i_id_fail": 0,
+      "incoming": 8,
+      "incoming_fail": 0,
+      "incoming_not_diagonal": 0,
+      "no_incoming_fail": 0,
+      "total": 8,
+      "uniform_groups": 1,
+      "weak": 8,
+      "weak_fail": 0
+    },
+    {
+      "E_size": 1,
+      "P_size": 1,
+      "both_i_ii": 48,
+      "both_i_ii_fail": 0,
+      "i_id": 64,
+      "i_id_fail": 0,
+      "incoming": 96,
+      "incoming_fail": 0,
+      "incoming_not_diagonal": 0,
+      "no_incoming_fail": 2,
+      "total": 128,
+      "uniform_groups": 8,
+      "weak": 96,
+      "weak_fail": 0
+    },
+    {
+      "E_size": 2,
+      "P_size": 1,
+      "both_i_ii": 800,
+      "both_i_ii_fail": 0,
+      "i_id": 2048,
+      "i_id_fail": 0,
+      "incoming": 6272,
+      "incoming_fail": 0,
+      "incoming_not_diagonal": 1664,
+      "no_incoming_fail": 100,
+      "total": 8192,
+      "uniform_groups": 256,
+      "weak": 4608,
+      "weak_fail": 0
+    }
+  ],
+  "python": "3.12.16",
+  "script_sha256": "37e1de3e588ba0639d5542d691b4eaef2f24588687c599520da16c7ad91a6e47",
+  "source_sha256": "ce7cf295a1581154a4d5d2d125affbd6ffc1041f34c9687711fcebd5b8240bec",
+  "status": "PASS_FINITE_CHECKS_ONLY",
+  "total_predicate_records": 8328,
+  "total_uniform_groups": 265,
+  "witnesses": {
+    "L": {
+      "A": [
+        "a"
+      ],
+      "C": [
+        [
+          "p",
+          "a",
+          "lambda",
+          "1",
+          "rho"
+        ]
+      ],
+      "Comp": [
+        {
+          "family": [],
+          "sum": "0"
+        },
+        {
+          "family": [
+            [
+              "p",
+              "a",
+              "lambda",
+              "1",
+              "rho"
+            ]
+          ],
+          "sum": "1"
+        }
+      ],
+      "K": [
+        "p"
+      ],
+      "K_simple": [
+        "p"
+      ],
+      "Q": [
+        "a"
+      ],
+      "Res": [
+        [
+          "H",
+          "H"
+        ],
+        [
+          "H",
+          "h"
+        ],
+        [
+          "h",
+          "h"
+        ]
+      ],
+      "Tr": [
+        {
+          "channel": [
+            "p",
+            "a",
+            "lambda",
+            "1",
+            "rho"
+          ],
+          "trace": [
+            [
+              "H",
+              "h",
+              "p",
+              "a",
+              "lambda",
+              "1",
+              "rho"
+            ],
+            [
+              "h",
+              "h",
+              "p",
+              "a",
+              "lambda",
+              "1",
+              "rho"
+            ]
+          ]
+        }
+      ],
+      "axioms": {
+        "I": true,
+        "III": true,
+        "II_identity": true,
+        "II_sound": true,
+        "V": true
+      },
+      "q": {
+        "a": "1"
+      },
+      "stage_VI_projection": {
+        "C": [
+          [
+            "p",
+            "a",
+            "lambda",
+            "1",
+            "rho"
+          ]
+        ],
+        "K": [
+          "p"
+        ],
+        "Res": [
+          [
+            "H",
+            "H"
+          ],
+          [
+            "H",
+            "h"
+          ],
+          [
+            "h",
+            "h"
+          ]
+        ]
+      }
+    },
+    "M": {
+      "A": [
+        "a"
+      ],
+      "C": [
+        [
+          "p",
+          "a",
+          "lambda",
+          "1",
+          "rho"
+        ]
+      ],
+      "Comp": [
+        {
+          "family": [],
+          "sum": "0"
+        },
+        {
+          "family": [
+            [
+              "p",
+              "a",
+              "lambda",
+              "1",
+              "rho"
+            ]
+          ],
+          "sum": "1"
+        }
+      ],
+      "K": [
+        "p"
+      ],
+      "K_simple": [
+        "p"
+      ],
+      "Q": [
+        "a"
+      ],
+      "Res": [
+        [
+          "H",
+          "H"
+        ],
+        [
+          "h",
+          "h"
+        ]
+      ],
+      "Tr": [
+        {
+          "channel": [
+            "p",
+            "a",
+            "lambda",
+            "1",
+            "rho"
+          ],
+          "trace": [
+            [
+              "h",
+              "h",
+              "p",
+              "a",
+              "lambda",
+              "1",
+              "rho"
+            ]
+          ]
+        }
+      ],
+      "axioms": {
+        "I": true,
+        "III": true,
+        "II_identity": true,
+        "II_sound": true,
+        "V": true
+      },
+      "q": {
+        "a": "1"
+      },
+      "stage_VI_projection": {
+        "C": [
+          [
+            "p",
+            "a",
+            "lambda",
+            "1",
+            "rho"
+          ]
+        ],
+        "K": [
+          "p"
+        ],
+        "Res": [
+          [
+            "H",
+            "H"
+          ],
+          [
+            "h",
+            "h"
+          ]
+        ]
+      }
+    },
+    "comparison": {
+      "I0_identity_exists": true,
+      "I1_identity_exists": true,
+      "I2_expression_permutation_checks": [
+        {
+          "expression_map": {
+            "H": "H",
+            "h": "h"
+          },
+          "preserve_reflect_Res": false
+        },
+        {
+          "expression_map": {
+            "H": "h",
+            "h": "H"
+          },
+          "preserve_reflect_Res": false
+        }
+      ],
+      "branching_index": 2,
+      "scope": "I0/I1 mathematical identity witness; finite E bijections exhaust restriction possibility, not infinite value maps"
+    },
+    "incoming_not_diagonal": {
+      "A": [
+        "a"
+      ],
+      "C": [
+        [
+          "p",
+          "a",
+          "lambda",
+          "1",
+          "rho"
+        ]
+      ],
+      "Comp": [
+        {
+          "family": [],
+          "sum": "0"
+        },
+        {
+          "family": [
+            [
+              "p",
+              "a",
+              "lambda",
+              "1",
+              "rho"
+            ]
+          ],
+          "sum": "1"
+        }
+      ],
+      "K": [
+        "p"
+      ],
+      "K_simple": [
+        "p"
+      ],
+      "Q": [
+        "a"
+      ],
+      "Res": [
+        [
+          "H",
+          "H"
+        ],
+        [
+          "H",
+          "h"
+        ]
+      ],
+      "Tr": [
+        {
+          "channel": [
+            "p",
+            "a",
+            "lambda",
+            "1",
+            "rho"
+          ],
+          "trace": [
+            [
+              "H",
+              "h",
+              "p",
+              "a",
+              "lambda",
+              "1",
+              "rho"
+            ]
+          ]
+        }
+      ],
+      "axioms": {
+        "I": true,
+        "III": true,
+        "II_identity": false,
+        "II_sound": true,
+        "V": true
+      },
+      "q": {
+        "a": "1"
+      },
+      "stage_VI_projection": {
+        "C": [
+          [
+            "p",
+            "a",
+            "lambda",
+            "1",
+            "rho"
+          ]
+        ],
+        "K": [
+          "p"
+        ],
+        "Res": [
+          [
+            "H",
+            "H"
+          ],
+          [
+            "H",
+            "h"
+          ]
+        ]
+      }
+    },
+    "missing_I": {
+      "A": [],
+      "C": [],
+      "Comp": [
+        {
+          "family": [],
+          "sum": "0"
+        }
+      ],
+      "K": [],
+      "K_simple": [
+        "p"
+      ],
+      "Q": [],
+      "Res": [],
+      "Tr": [],
+      "axioms": {
+        "I": false,
+        "III": true,
+        "II_identity": true,
+        "II_sound": true,
+        "V": true
+      },
+      "q": {},
+      "stage_VI_projection": {
+        "C": [],
+        "K": [],
+        "Res": []
+      }
+    },
+    "missing_II_identity": {
+      "A": [],
+      "C": [],
+      "Comp": [
+        {
+          "family": [],
+          "sum": "0"
+        }
+      ],
+      "K": [],
+      "K_simple": [
+        "p"
+      ],
+      "Q": [],
+      "Res": [],
+      "Tr": [],
+      "axioms": {
+        "I": true,
+        "III": true,
+        "II_identity": false,
+        "II_sound": true,
+        "V": true
+      },
+      "q": {},
+      "stage_VI_projection": {
+        "C": [],
+        "K": [],
+        "Res": []
+      }
+    }
+  },
+  "work_id": "VP01-20261226"
+}
