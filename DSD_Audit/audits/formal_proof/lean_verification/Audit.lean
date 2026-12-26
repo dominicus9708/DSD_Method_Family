@@ -192,3 +192,16 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B01.stage2_diff
 #print axioms DSDFormal.Formation.B01.later_records_differ
 #print axioms DSDFormal.Formation.B01.P53_negative_input
+
+-- B02.1 anchored fixed-kind transport (candidate, see obligation ledger)
+#print axioms DSDFormal.Formation.B02.anchor_image_subset
+#print axioms DSDFormal.Formation.B02.anchor_image_eq
+#print axioms DSDFormal.Formation.B02.forward_expr_material
+#print axioms DSDFormal.Formation.B02.forward_active_material
+#print axioms DSDFormal.Formation.B02.forward_channel
+#print axioms DSDFormal.Formation.B02.strict_expr_material
+#print axioms DSDFormal.Formation.B02.strict_active_material
+#print axioms DSDFormal.Formation.B02.strict_record_relation
+#print axioms DSDFormal.Formation.B02.strict_size_presence
+#print axioms DSDFormal.Formation.B02.strict_embedded
+#print axioms DSDFormal.Formation.B02.strict_admitted_bijective
