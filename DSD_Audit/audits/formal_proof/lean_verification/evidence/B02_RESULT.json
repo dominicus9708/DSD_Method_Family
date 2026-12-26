@@ -1,0 +1,40 @@
+{
+  "status": "KERNEL_CHECKED_FRAGMENT",
+  "source_sha": "9abf5b5b9f0dbe22146bff7c9b38074ebcddaa1b",
+  "source_module_sha256": "dacd9bc0d8ec6321032be3aad771afd6b65a678d44c2d1d997c4635048957951",
+  "runs": [
+    {
+      "id": 52008255382,
+      "event": "push",
+      "job": 160804281146,
+      "conclusion": "success"
+    },
+    {
+      "id": 52008260153,
+      "event": "pull_request",
+      "job": 160804297238,
+      "conclusion": "success"
+    }
+  ],
+  "strict_modules": 9,
+  "registered": 193,
+  "prior_182_prefix_byte_equal": true,
+  "job_reports_byte_equal": true,
+  "report_sha256": "ddea012d803f3b7ef9ade09b5ff0e3f36aa1bbae4ebf62d327666ae0a07ca69d",
+  "dependencies_total": {
+    "none": 69,
+    "propext": 10,
+    "propext_quot_sound": 35,
+    "standard_three": 79,
+    "nonstandard": 0
+  },
+  "dependencies_B02": {
+    "none": 1,
+    "propext": 0,
+    "propext_quot_sound": 1,
+    "standard_three": 9,
+    "nonstandard": 0
+  },
+  "independent_claude_review_pending": true,
+  "artifact_zip_verified": false
+}
