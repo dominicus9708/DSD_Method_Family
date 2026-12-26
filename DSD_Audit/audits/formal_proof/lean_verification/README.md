@@ -42,3 +42,7 @@ L02 actual result: 91/91 in push 51639817285 and PR 51639826993 on e259d428 (41 
 
 ## L03a/b (2026-12-26 KST)
 L03a 97/97 actual dual CI on e1142433; recovered report and lock manifest match, evidence/L03A_RESULT.json. New module was not yet individually checked with warningAsError, now added to workflow. L03b 26 concrete primitive map declarations; 123 registered total. See L03_PROOF_OBLIGATIONS.md for fixed kind/value family scope and remaining E1/E7/E9, dependent reindexing and full stage-comparison obligations. New CI pending, do not promote before kernel and dependency evidence.
+
+L03b actual result: 123/123 in push 51921917196 and PR 51921921166 on 9a0a9389 (26 new FAS, 97 regression unchanged; FAS 112, PAS 11). All six standalone module checks with warningAsError passed, closing L03a oversight. Exact registered report matches both CI logs and recovered artifact; 50 have no axioms (21 of 26 new), the other 73 use only permitted standard axioms. See evidence/L03B_RESULT.json, evidence/L03B_9a0a9389_dependencies.txt, and both first failure diagnostics. No source/manuscript changes. Full FPA OPEN. The SOURCE_BASELINE registration-time UNRUN labels are historical; latest_effective_evidence is authoritative for current kernel status.
+
+For local replay of the current registered set, use the committed manifest without `lake update`; follow all six standalone strict checks and exact Audit pipeline in `.github/workflows/dsd_lean_formal_audit.yml`.

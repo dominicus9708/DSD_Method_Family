@@ -13,3 +13,5 @@ L03b: FormationL03Maps.lean uses actual Formation.Premodel, Formation.psi, Forma
 - Thm.6.17 / Cor.6.18: stage_three_psi_iff proves transport under only the Stage I–III predicate/edge equivalences and surjectivity of expression map. Derived psi equivalence requires no assignment/role/term preservation. Full comparison sets, equality I3=I4 including all E1 coordinates, symmetry/invariance for exact comparison tuples, strict inverse maps, and §7 finite witnesses remain OPEN. L03a abstract no-stage-four-branch requires equality explicitly.
 
 Registration: 26 new concrete declarations plus 6 L03a and 91 L00–L02 = 123; actual CI pending at registration. No manuscript edits or main merge; preserve all failure records. 
+
+Actual L03b result: 123/123 in two CI runs on 9a0a9389, all strict standalone module checks and exact dependency report. See evidence/L03B_RESULT.json for exact declaration names and both first failed build records. Source correspondence and remaining obligations above are unchanged.
