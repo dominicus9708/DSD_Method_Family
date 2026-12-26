@@ -282,8 +282,8 @@
     "verified_evidence": "evidence/L01_RESULT.json",
     "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED"
   },
-  "latest_kernel_checked_commit": "e259d42814699d5576a2913dee748e1dbd0b1e95",
-  "latest_theorem_count": 91,
+  "latest_kernel_checked_commit": "e11424335b8f98b17acd19d1c12578fea5bd2aa3",
+  "latest_theorem_count": 97,
   "l02": {
     "status": "PREPARED_KERNEL_PENDING",
     "obligations": "L02_PROOF_OBLIGATIONS.md",
@@ -496,5 +496,146 @@
     ],
     "verified_evidence": "evidence/L02_RESULT.json",
     "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED"
+  },
+  "l03a": {
+    "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED",
+    "strict_individual_module": "PENDING_AT_E1142433",
+    "verified_evidence": "evidence/L03A_RESULT.json"
+  },
+  "l03b": {
+    "status": "PREPARED_KERNEL_PENDING",
+    "obligations": "L03_PROOF_OBLIGATIONS.md",
+    "registered_theorems": [
+      {
+        "name": "DSDFormal.Formation.L03.forward_identity",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.reflect_identity",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.injective_identity",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.surjective_identity",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.forward_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.reflect_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.injective_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.surjective_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.channel_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.forward_psi",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.forward_active_union",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.witness_reflect_of_surjective",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.forward_channel",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.embedded_psi_iff",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.embedded_channel_iff",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.embedding_identity",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.embedding_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.graph_domain_iff",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.strict_fragment_embedding",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.strict_fragment_iff_bijective_embedding",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.stage_three_psi_iff",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.candidate_channel_injective",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.candidate_channel_surjective",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.admitted_map_injective",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.admitted_map_surjective",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.finite_composite_transport",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      }
+    ]
   }
 }
