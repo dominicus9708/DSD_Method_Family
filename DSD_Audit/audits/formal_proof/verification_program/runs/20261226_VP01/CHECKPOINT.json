@@ -1,0 +1,166 @@
+{
+  "work_id": "VP01-20261226",
+  "plan_id": "DSD-VP-20261226",
+  "scope": "Provisional source-corresponding internal audit; not full FPA",
+  "status": "CHECKED_FRAGMENT_REVIEW_PENDING",
+  "timestamp_kst": "2026-12-26",
+  "source": {
+    "fas_project_en_sha256": "ce7cf295a1581154a4d5d2d125affbd6ffc1041f34c9687711fcebd5b8240bec",
+    "pas_P53_commit": "6a450f3fd4251b91c3b9784a6e934feef0e75e56",
+    "pas_P53_blob": "e863eeced17c4a5a8a21f75432d5aedf51879ffd",
+    "baseline_lock": "PENDING"
+  },
+  "predecessor": {
+    "L03b": {
+      "tested_commit": "9a0a9389ac2fe9a5f5decb65c95410e6c71c07ff",
+      "evidence_commit": "68474d8717c4f558c83e452c0984449198855e95",
+      "push_run": 51921917196,
+      "pr_run": 51921921166,
+      "registered_pass": 123,
+      "formation": 112,
+      "property": 11,
+      "source_correspondence": "PARTIAL",
+      "verification": "CI_STATUS_AND_STORED_JSON_READ_NOT_NEW_EXECUTION"
+    }
+  },
+  "evidence": {
+    "script_commit": "3f1d09e70df78d302a9ba480451b9ce5c5168272",
+    "script_sha256": "37e1de3e588ba0639d5542d691b4eaef2f24588687c599520da16c7ad91a6e47",
+    "result_commit": "376e26121be3345033a003fd9593369d125a6bcf",
+    "result_sha256": "233b59585ca57883ad72b10c518fed170633bbdb92d309d5ce9bd93ea6532593",
+    "execution_commit": "e101878847991c0544e594f5cdc1f41b289df537",
+    "python": "3.12.16",
+    "finite_records": 8328,
+    "uniform_groups": 265,
+    "repeat_byte_identical": true,
+    "new_lean_kernel_declarations": 0,
+    "claude_originals": "NOT_RETRIEVED",
+    "notion_execution": "https://app.notion.com/p/44281f51e7fa81e7b757e49f404e97ae",
+    "notion_root_index": "https://app.notion.com/p/44281f51e7fa81b8bf45ca310227db25"
+  },
+  "obligations": [
+    {
+      "id": "VP-G01",
+      "source_locator": "Four project EN PDFs",
+      "method_state": {
+        "S": "HASH_CHECKED",
+        "B": "BASELINE_PENDING"
+      },
+      "gate": "BASELINE_PENDING"
+    },
+    {
+      "id": "VP-G02",
+      "source_locator": "L03B_RESULT.json",
+      "method_state": {
+        "L": "EXISTING_CI_PASS_RETRIEVED_NOT_NEW_PROOF",
+        "B": "EVIDENCE_READ"
+      },
+      "gate": "CHECKED_FRAGMENT"
+    },
+    {
+      "id": "VP-F-A1.001",
+      "parent": "VP-F-A1",
+      "source_locator": "FAS Def 2.1, Axioms I/II, Clause IV, Remark 3.2",
+      "method_state": {
+        "S": "INTERNAL_SOURCE_REVIEW",
+        "Z": "CONDITIONAL_INTERNAL_PASS",
+        "F": "PASS_FINITE",
+        "L": "NOT_RUN",
+        "R": "REVIEW_PENDING"
+      },
+      "gate": "REVIEW_PENDING",
+      "scope": "Arbitrary set-sized carriers; fixed inputs for Res invariance"
+    },
+    {
+      "id": "VP-F-A2.001",
+      "parent": "VP-F-A2",
+      "source_locator": "FAS I, II-id, Def 2.1",
+      "method_state": {
+        "Z": "CONDITIONAL_INTERNAL_PASS",
+        "F": "PASS_FINITE",
+        "R": "REVIEW_PENDING"
+      },
+      "gate": "REVIEW_PENDING",
+      "scope": "Weak diagonal sufficiency"
+    },
+    {
+      "id": "VP-F-A2.002",
+      "parent": "VP-F-A2",
+      "source_locator": "Def 2.1",
+      "method_state": {
+        "Z": "CONDITIONAL_INTERNAL_PASS",
+        "M": "PASS_WITNESS",
+        "F": "PASS_FINITE",
+        "R": "REVIEW_PENDING"
+      },
+      "gate": "REVIEW_PENDING",
+      "scope": "Incoming sufficient; necessity only uniform unconstrained predicates, P nonempty"
+    },
+    {
+      "id": "VP-F-A2.003",
+      "parent": "VP-F-A2",
+      "source_locator": "I removal, Def 2.1, II/III/V",
+      "method_state": {
+        "Z": "CONDITIONAL_INTERNAL_PASS",
+        "M": "PASS_EXPECTED_COUNTERMODEL",
+        "F": "PASS_FINITE",
+        "L": "NOT_RUN",
+        "R": "REVIEW_PENDING"
+      },
+      "gate": "REVIEW_PENDING"
+    },
+    {
+      "id": "VP-F-A2.004",
+      "parent": "VP-F-A2",
+      "source_locator": "II-id removal, Def 2.1, I/III/V",
+      "method_state": {
+        "Z": "CONDITIONAL_INTERNAL_PASS",
+        "M": "PASS_EXPECTED_COUNTERMODEL",
+        "F": "PASS_FINITE",
+        "L": "NOT_RUN",
+        "R": "REVIEW_PENDING"
+      },
+      "gate": "REVIEW_PENDING"
+    },
+    {
+      "id": "VP-F-A3.001",
+      "parent": "VP-F-A3",
+      "source_locator": "FAS Def 2.2–2.4, I–VII, Def 3.5, Def 6.10, 6.15, Thm 6.16",
+      "method_state": {
+        "S": "INTERNAL_SOURCE_REVIEW",
+        "Z": "CONDITIONAL_INTERNAL_PASS",
+        "M": "PASS_WITNESS",
+        "F": "PASS_FINITE",
+        "L": "NOT_RUN",
+        "R": "REVIEW_PENDING"
+      },
+      "gate": "REVIEW_PENDING",
+      "scope": "Constructed b=2 record; D2 and 3x3 regressions not executed"
+    },
+    {
+      "id": "VP-X01.001",
+      "parent": "VP-X01",
+      "source_locator": "FAS Def 2.4, PAS P53 §2.1",
+      "method_state": {
+        "S": "INTERNAL_SOURCE_REVIEW",
+        "Z": "CONDITIONAL_INTERNAL_PASS",
+        "M": "PASS_NEGATIVE_CASE",
+        "F": "PASS_FINITE",
+        "L": "NOT_RUN",
+        "R": "REVIEW_PENDING"
+      },
+      "gate": "REVIEW_PENDING",
+      "scope": "Same C not same full base; no complete adapter"
+    }
+  ],
+  "full_fpa": "OPEN",
+  "publication": "UNCHANGED",
+  "reviewer": "PENDING_CLAUDE_OR_OTHER_INDEPENDENT",
+  "next": [
+    "VP-F-A4 source scope",
+    "independent review of VP01",
+    "L03c/L04 integration after source correspondence",
+    "VP-C01/VP-D01 scope extraction",
+    "EN/KR author lock"
+  ]
+}
