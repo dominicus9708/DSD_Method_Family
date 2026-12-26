@@ -636,6 +636,15 @@
         "kernel": "UNRUN",
         "source_translation": "FRAGMENT_REVIEW_PENDING"
       }
-    ]
+    ],
+    "first_failed_run": {
+      "commit": "f71525c1a8fccabac754d80295d4df89b77d5bd5",
+      "run": 51921672909,
+      "job": 160530121448,
+      "stage": "BUILD",
+      "diagnostics": "evidence/L03B_FIRST_BUILD_DIAGNOSTICS.txt",
+      "strict_gate": "NOT_RUN",
+      "repair": "explicit equality hypothesis introduction in injective_identity proof only"
+    }
   }
 }

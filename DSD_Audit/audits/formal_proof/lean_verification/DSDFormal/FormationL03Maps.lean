@@ -100,7 +100,17 @@ theorem reflect_identity (D : Formation.Premodel E M P K R V) :
   constructor <;> intros <;> assumption
 
 theorem injective_identity : InjectiveParts (MapData.ident : MapData E M P R E M P R K V) := by
-  constructor <;> intros <;> assumption
+  constructor
+  · intro _ _ h
+    exact h
+  · intro _ _ h
+    exact h
+  · intro _ _ h
+    exact h
+  · intro _ _ h
+    exact h
+  · intro _ _ _ h
+    exact h
 
 theorem surjective_identity : SurjectiveParts (MapData.ident : MapData E M P R E M P R K V) := by
   exact ⟨fun x => ⟨x,rfl⟩,fun x => ⟨x,rfl⟩,fun x => ⟨x,rfl⟩,fun x => ⟨x,rfl⟩,
