@@ -1,0 +1,69 @@
+2026-12-26T19:00:11.7960099Z [36;1mlake env lean -DwarningAsError=true DSDFormal/FormationB01.lean[0m
+2026-12-26T19:00:38.1383191Z ✖ [6660/6662] Building DSDFormal.FormationB01
+2026-12-26T19:00:38.1386252Z trace: .> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib/lean:././.lake/packages/batteries/.lake/build/lib/lean:././.lake/packages/Qq/.lake/build/lib/lean:././.lake/packages/aesop/.lake/build/lib/lean:././.lake/packages/proofwidgets/.lake/build/lib/lean:././.lake/packages/importGraph/.lake/build/lib/lean:././.lake/packages/LeanSearchClient/.lake/build/lib/lean:././.lake/packages/plausible/.lake/build/lib/lean:././.lake/packages/mathlib/.lake/build/lib/lean:././.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.19.0/bin/lean ././././DSDFormal/FormationB01.lean -R ./././. -o ././.lake/build/lib/lean/DSDFormal/FormationB01.olean -i ././.lake/build/lib/lean/DSDFormal/FormationB01.ilean -c ././.lake/build/ir/DSDFormal/FormationB01.c --json
+2026-12-26T19:00:38.1388412Z warning: ././././DSDFormal/FormationB01.lean:24:10: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1390006Z warning: ././././DSDFormal/FormationB01.lean:44:18: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1391512Z warning: ././././DSDFormal/FormationB01.lean:46:16: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1393430Z warning: ././././DSDFormal/FormationB01.lean:62:40: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1395071Z warning: ././././DSDFormal/FormationB01.lean:71:8: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1396507Z warning: ././././DSDFormal/FormationB01.lean:81:33: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1398481Z warning: ././././DSDFormal/FormationB01.lean:85:35: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1399959Z warning: ././././DSDFormal/FormationB01.lean:98:10: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1401621Z warning: ././././DSDFormal/FormationB01.lean:105:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+2026-12-26T19:00:38.1402867Z warning: ././././DSDFormal/FormationB01.lean:115:8: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1404618Z warning: ././././DSDFormal/FormationB01.lean:119:10: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1406168Z warning: ././././DSDFormal/FormationB01.lean:136:22: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1407626Z warning: ././././DSDFormal/FormationB01.lean:168:13: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1409093Z warning: ././././DSDFormal/FormationB01.lean:169:8: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1410719Z warning: ././././DSDFormal/FormationB01.lean:175:6: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1412219Z warning: ././././DSDFormal/FormationB01.lean:181:17: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1413702Z warning: ././././DSDFormal/FormationB01.lean:186:17: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1415324Z warning: ././././DSDFormal/FormationB01.lean:205:37: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1416777Z warning: ././././DSDFormal/FormationB01.lean:287:7: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1418262Z warning: ././././DSDFormal/FormationB01.lean:288:7: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1419721Z warning: ././././DSDFormal/FormationB01.lean:302:7: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1421203Z warning: ././././DSDFormal/FormationB01.lean:304:7: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1422744Z warning: ././././DSDFormal/FormationB01.lean:308:6: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1423936Z error: ././././DSDFormal/FormationB01.lean:336:2: unsolved goals
+2026-12-26T19:00:38.1424525Z case refine_2.«2»
+2026-12-26T19:00:38.1424821Z hj : ⟨2, ⋯⟩ ≤ 1
+2026-12-26T19:00:38.1425155Z ⊢ requirement idTuple 2
+2026-12-26T19:00:38.1425419Z case refine_2.«3»
+2026-12-26T19:00:38.1425691Z hj : ⟨3, ⋯⟩ ≤ 1
+2026-12-26T19:00:38.1425947Z ⊢ requirement idTuple 3
+2026-12-26T19:00:38.1426216Z case refine_2.«4»
+2026-12-26T19:00:38.1426494Z hj : ⟨4, ⋯⟩ ≤ 1
+2026-12-26T19:00:38.1426752Z ⊢ requirement idTuple 4
+2026-12-26T19:00:38.1427021Z case refine_2.«5»
+2026-12-26T19:00:38.1427267Z hj : ⟨5, ⋯⟩ ≤ 1
+2026-12-26T19:00:38.1427555Z ⊢ requirement idTuple 5
+2026-12-26T19:00:38.1427852Z case refine_2.«6»
+2026-12-26T19:00:38.1428188Z hj : ⟨6, ⋯⟩ ≤ 1
+2026-12-26T19:00:38.1428452Z ⊢ requirement idTuple 6
+2026-12-26T19:00:38.1428722Z case refine_2.«7»
+2026-12-26T19:00:38.1429053Z hj : ⟨7, ⋯⟩ ≤ 1
+2026-12-26T19:00:38.1429463Z ⊢ requirement idTuple 7
+2026-12-26T19:00:38.1429878Z warning: ././././DSDFormal/FormationB01.lean:345:4: try 'simp at hres' instead of 'simpa using hres'
+2026-12-26T19:00:38.1430784Z error: ././././DSDFormal/FormationB01.lean:368:2: unsolved goals
+2026-12-26T19:00:38.1431116Z case refine_2.«2»
+2026-12-26T19:00:38.1431395Z hj : ⟨2, ⋯⟩ < 2
+2026-12-26T19:00:38.1431647Z ⊢ ¬I ⟨2, ⋯⟩ = ∅
+2026-12-26T19:00:38.1431897Z case refine_2.«3»
+2026-12-26T19:00:38.1432154Z hj : ⟨3, ⋯⟩ < 2
+2026-12-26T19:00:38.1432417Z ⊢ ¬I ⟨3, ⋯⟩ = ∅
+2026-12-26T19:00:38.1432706Z case refine_2.«4»
+2026-12-26T19:00:38.1433004Z hj : ⟨4, ⋯⟩ < 2
+2026-12-26T19:00:38.1433239Z ⊢ ¬I ⟨4, ⋯⟩ = ∅
+2026-12-26T19:00:38.1433491Z case refine_2.«5»
+2026-12-26T19:00:38.1433772Z hj : ⟨5, ⋯⟩ < 2
+2026-12-26T19:00:38.1434011Z ⊢ ¬I ⟨5, ⋯⟩ = ∅
+2026-12-26T19:00:38.1434372Z case refine_2.«6»
+2026-12-26T19:00:38.1434617Z hj : ⟨6, ⋯⟩ < 2
+2026-12-26T19:00:38.1434876Z ⊢ ¬I ⟨6, ⋯⟩ = ∅
+2026-12-26T19:00:38.1435156Z case refine_2.«7»
+2026-12-26T19:00:38.1435401Z hj : ⟨7, ⋯⟩ < 2
+2026-12-26T19:00:38.1435628Z ⊢ ¬I ⟨7, ⋯⟩ = ∅
+2026-12-26T19:00:38.1436212Z warning: ././././DSDFormal/FormationB01.lean:375:6: Local variable 'a' resembles constructor 'DSDFormal.Formation.B01.Material.a' - write '.a' (with a dot) or 'DSDFormal.Formation.B01.Material.a' to use the constructor.
+2026-12-26T19:00:38.1437365Z error: Lean exited with code 1
+2026-12-26T19:00:38.2375569Z error: build failed
+2026-12-26T19:00:38.2387943Z - DSDFormal.FormationB01

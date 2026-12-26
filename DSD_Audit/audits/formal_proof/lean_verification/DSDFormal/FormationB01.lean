@@ -10,7 +10,7 @@ noncomputable section
 open Classical
 set_option maxHeartbeats 2000000
 
-inductive Material where | a | b deriving DecidableEq, Fintype
+inductive Material where | itemA | itemB deriving DecidableEq, Fintype
 inductive Support where | sa | sb deriving DecidableEq, Fintype
 inductive Expr where | big | small deriving DecidableEq, Fintype
 
@@ -18,18 +18,18 @@ inductive Expr where | big | small deriving DecidableEq, Fintype
 def res (left : Bool) (x y : Expr) : Prop :=
   x = y ∨ (left = true ∧ x = .big ∧ y = .small)
 def commonAnchor : Material → Support
-  | .a => .sa
-  | .b => .sb
+  | .itemA => .sa
+  | .itemB => .sb
 def eAnchor : Expr → Material → Option Support
   | .big, a => some (commonAnchor a)
-  | .small, .a => some .sa
-  | .small, .b => none
+  | .small, .itemA => some .sa
+  | .small, .itemB => none
 def cAnchor : Unit → Material → Option Support
-  | (), .a => some .sa
-  | (), .b => none
+  | (), .itemA => some .sa
+  | (), .itemB => none
 def assign : Unit → Material → Option ℝ
-  | (), .a => some 1
-  | (), .b => none
+  | (), .itemA => some 1
+  | (), .itemB => none
 abbrev DType := Formation.Premodel Expr Material Unit Unit Unit (fun _ => ℝ)
 abbrev AType := L01.AnchoredPremodel Expr Material Unit Unit Unit Support (fun _ => ℝ)
 abbrev PType := L02.PrimitiveInput Expr Material Unit Unit Unit Support (fun _ => ℝ)
@@ -43,7 +43,7 @@ def base (left : Bool) : DType where
   boundary := fun _ => True
   active := fun p a => a ∈ L01.anchorDomain (cAnchor p)
   assignment := assign
-  role := fun _ a _ _ => a = .a
+  role := fun _ a _ _ => a = .itemA
 def records : L01.MaterialInterpretation L01.emptySignature Material where
   relation := fun r => nomatch r
   annotation := fun i => nomatch i
@@ -60,12 +60,12 @@ def input (left : Bool) : PType where
   sizes := fun _ => none
 
 theorem common_anchor_exact (x : Expr) (a : Material) :
-    eAnchor x a = if x = .big ∨ a = .a then some (commonAnchor a) else none := by
+    eAnchor x a = if x = .big ∨ a = .itemA then some (commonAnchor a) else none := by
   cases x <;> cases a <;> simp [eAnchor, commonAnchor]
 theorem material_domains_exact :
     L01.anchorDomain (eAnchor .big) = Set.univ ∧
-    L01.anchorDomain (eAnchor .small) = ({Material.a} : Set Material) ∧
-    L01.anchorDomain (cAnchor ()) = ({Material.a} : Set Material) := by
+    L01.anchorDomain (eAnchor .small) = ({Material.itemA} : Set Material) ∧
+    L01.anchorDomain (cAnchor ()) = ({Material.itemA} : Set Material) := by
   refine ⟨?_, ?_, ?_⟩
   all_goals
     ext a
@@ -79,11 +79,11 @@ theorem no_negligible_kinds (left : Bool) (k : Unit) :
 theorem psi_all (left : Bool) (p : Unit) : Formation.psi (base left) p :=
   ⟨.small, .small, Or.inl rfl, rfl, rfl, trivial, trivial, trivial⟩
 theorem active_exact (p : Unit) (a : Material) :
-    (base true).active p a ↔ a = .a := by
+    (base true).active p a ↔ a = .itemA := by
   cases p
   cases a <;> simp [base, L01.anchorDomain, cAnchor]
 theorem union_exact (left : Bool) (a : Material) :
-    Formation.activeUnion (base left) a ↔ a = .a := by
+    Formation.activeUnion (base left) a ↔ a = .itemA := by
   constructor
   · rintro ⟨p, _, ha⟩
     exact (active_exact p a).mp ha
@@ -102,7 +102,9 @@ theorem axiom_II (left : Bool) : L01.primitiveII (anchored left) := by
       exact ha
     · subst H
       subst h
-      cases a <;> simp [anchored, eAnchor, commonAnchor] at ha ⊢ <;> assumption
+      cases a with
+      | itemA => exact ha
+      | itemB => cases ha
   · intro _ _ _
     trivial
   · intro _ _
@@ -128,7 +130,7 @@ theorem primitive_core (left : Bool) : L01.primitiveCore (anchored left) :=
 
 abbrev Candidate := Formation.Channel Unit Material Unit Unit (fun _ => ℝ)
 abbrev Admitted (left : Bool) := L02.Admitted (base left)
-def c : Candidate := ⟨(), .a, (), 1, ()⟩
+def c : Candidate := ⟨(), .itemA, (), 1, ()⟩
 theorem admitted_exact (left : Bool) (x : Candidate) :
     Formation.admitted (base left) x ↔ x = c := by
   constructor
@@ -137,7 +139,7 @@ theorem admitted_exact (left : Bool) (x : Candidate) :
     cases p
     cases k
     cases r
-    have ha : a = .a := hx.2.2.2
+    have ha : a = .itemA := hx.2.2.2
     subst a
     have hv : some (1 : ℝ) = some v := hx.2.2.1
     have he := Option.some.inj hv
@@ -145,7 +147,7 @@ theorem admitted_exact (left : Bool) (x : Candidate) :
     rfl
   · intro hx
     subst x
-    exact ⟨psi_all left (), (active_exact () .a).mpr rfl, rfl, rfl⟩
+    exact ⟨psi_all left (), (active_exact () .itemA).mpr rfl, rfl, rfl⟩
 def seed (left : Bool) : Admitted left := ⟨c, (admitted_exact left c).mpr rfl⟩
 def term (left : Bool) : Admitted left → ℝ := fun _ => 1
 def expansion (left : Bool) : L02.FullExpansion (input left) (term left) :=
@@ -159,38 +161,38 @@ theorem closure_IV_exact (left : Bool) :
     (closure left).psiSet = Set.univ ∧
     (closure left).cfgDes = Set.univ ∧
     (closure left).cfgClass = Set.univ ∧
-    (closure left).activeStar = ({Material.a} : Set Material) ∧
-    (closure left).activeSet = ({Material.a} : Set Material) := by
+    (closure left).activeStar = ({Material.itemA} : Set Material) ∧
+    (closure left).activeSet = ({Material.itemA} : Set Material) := by
   have hP : {p | Formation.psi (base left) p} = (Set.univ : Set Unit) := by
     ext p
     simp only [Set.mem_setOf_eq, Set.mem_univ, iff_true]
     exact psi_all left p
-  have hA : {a | Formation.activeUnion (base left) a} = ({Material.a} : Set Material) := by
+  have hA : {a | Formation.activeUnion (base left) a} = ({Material.itemA} : Set Material) := by
     ext a
     exact (union_exact left a).trans (by simp)
   exact ⟨hP, hP, hP, hA, hA⟩
 theorem assignment_domain_exact (left : Bool) (k : Unit) :
-    L02.assignmentDomain (base left) k = ({Material.a} : Set Material) := by
+    L02.assignmentDomain (base left) k = ({Material.itemA} : Set Material) := by
   cases k
   ext a
   cases a <;> simp [L02.assignmentDomain, base, assign]
 theorem assignment_graph_exact (left : Bool) (k : Unit) :
-    L02.assignmentGraph (base left) k = ({(Material.a, (1 : ℝ))} : Set (Material × ℝ)) := by
+    L02.assignmentGraph (base left) k = ({(Material.itemA, (1 : ℝ))} : Set (Material × ℝ)) := by
   cases k
   ext x
   rcases x with ⟨a,v⟩
   cases a <;> simp [L02.assignmentGraph, base, assign, eq_comm]
 theorem local_graph_exact (left : Bool) (p k : Unit) :
-    L02.localGraph (base left) p k = ({(Material.a, (1 : ℝ))} : Set (Material × ℝ)) := by
+    L02.localGraph (base left) p k = ({(Material.itemA, (1 : ℝ))} : Set (Material × ℝ)) := by
   ext x
   rcases x with ⟨a,v⟩
   change ((base left).active p a ∧ (a,v) ∈ L02.assignmentGraph (base left) k) ↔
-    (a,v) ∈ ({(Material.a, (1 : ℝ))} : Set (Material × ℝ))
+    (a,v) ∈ ({(Material.itemA, (1 : ℝ))} : Set (Material × ℝ))
   rw [assignment_graph_exact]
   constructor
   · exact And.right
   · intro h
-    have hp : (a,v) = (Material.a, (1 : ℝ)) := h
+    have hp : (a,v) = (Material.itemA, (1 : ℝ)) := h
     exact ⟨(active_exact p a).mpr (congrArg Prod.fst hp), h⟩
 theorem closure_VI_exact (left : Bool) :
     (closure left).universeSet = Set.univ ∧ (closure left).channels = ({c} : Set Candidate) := by
@@ -244,7 +246,7 @@ theorem trace_exact (left : Bool) (H h : Expr) (x : Candidate) :
     subst x
     subst h
     have hr' : res left H .small := by simpa [res, and_assoc] using hr
-    exact ⟨hr',rfl,rfl,trivial,trivial,trivial,(active_exact () .a).mpr rfl,rfl,rfl⟩
+    exact ⟨hr',rfl,rfl,trivial,trivial,trivial,(active_exact () .itemA).mpr rfl,rfl,rfl⟩
 theorem traces_L_exact :
     traces true c = ({(.big,.small,c),(.small,.small,c)} : Set TraceTuple) := by
   ext t
@@ -331,18 +333,27 @@ theorem identity_E2 : E2 idTuple :=
 theorem I0_I1_nonempty : (I 0).Nonempty ∧ (I 1).Nonempty := by
   refine ⟨⟨idTuple, ?_⟩, ⟨idTuple, ?_⟩⟩
   · intro j hj
-    fin_cases j <;> norm_num at hj ⊢
+    have hv : j.val ≤ 0 := hj
+    have he : j = 0 := Fin.ext (by omega)
+    subst j
     exact identity_E1
   · intro j hj
-    fin_cases j <;> norm_num at hj ⊢
-    · exact identity_E1
-    · exact identity_E2
+    have hv : j.val ≤ 1 := hj
+    have hc : j.val = 0 ∨ j.val = 1 := by omega
+    rcases hc with h | h
+    · have he : j = 0 := Fin.ext h
+      subst j
+      exact identity_E1
+    · have he : j = 1 := Fin.ext h
+      subst j
+      exact identity_E2
 theorem no_restriction_comparison (t : Comparison) : ¬ ERes t := by
   intro h
   have he : t.expr Expr.big = t.expr Expr.small := by
     have hres : res false (t.expr Expr.big) (t.expr Expr.small) :=
       (h .big .small).mp (Or.inr ⟨rfl,rfl,rfl⟩)
-    simpa [res] using hres
+    simp [res] at hres
+    exact hres
   have hh := t.expr.injective he
   cases hh
 theorem I2_empty : I 2 = ∅ := by
@@ -366,15 +377,21 @@ theorem first_branch_two :
     · intro ht
       exact False.elim ht
   · intro j hj
-    fin_cases j <;> norm_num at hj ⊢
-    · exact I0_I1_nonempty.1.ne_empty
-    · exact I0_I1_nonempty.2.ne_empty
+    have hv : j.val < 2 := hj
+    have hc : j.val = 0 ∨ j.val = 1 := by omega
+    rcases hc with h | h
+    · have he : j = 0 := Fin.ext h
+      subst j
+      exact I0_I1_nonempty.1.ne_empty
+    · have he : j = 1 := Fin.ext h
+      subst j
+      exact I0_I1_nonempty.2.ne_empty
 
 theorem local_domain_exact (left : Bool) (p k : Unit) :
-    L02.localDomain (base left) p k = ({Material.a} : Set Material) := by
+    L02.localDomain (base left) p k = ({Material.itemA} : Set Material) := by
   ext a
   change ((base left).active p a ∧ a ∈ L02.assignmentDomain (base left) k) ↔
-    a ∈ ({Material.a} : Set Material)
+    a ∈ ({Material.itemA} : Set Material)
   rw [assignment_domain_exact]
   constructor
   · exact And.right

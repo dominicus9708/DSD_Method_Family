@@ -12,3 +12,7 @@ Reuse L01.AnchoredPremodel and L02.PrimitiveInput/FullExpansion, canonical closu
 - **B01.7** (Audit.lean + workflow): 42 new reports registered; 140 old retained; independent cross-review and actual kernel logs pending.
 
 No claimed PASS for this commit until actual Lean run. All declarations under DSDFormal.Formation.B01. Run in lean_verification: lake build; lake env lean -DwarningAsError=true DSDFormal/FormationB01.lean; lake env lean -DwarningAsError=true Audit.lean | tee lean-audit.log; python3 check_axioms.py lean-audit.log.
+
+## First execution (candidate 800f00bb)
+
+[Hosted push run 51993523473](https://github.com/dominicus9708/DSD_Method_Family/actions/runs/51993523473) FAILED. Mathlib cache succeeded; kernel elaboration failed on two finite-index proof branches (Fin inequalities not closed by norm_num). Warnings: variable constructor name collision, unnecessary sequence, simpa lint. No logical countermodel; no success registered. Corrected the proofs by using explicit Fin.val bounds and omega, renamed constructors itemA/itemB, removed reported lint warnings. Original candidate and failure run retained; rerun required. No theorem statements weakened other than constructor renaming.
