@@ -1,0 +1,189 @@
+{
+  "bounds": {
+    "J": "identity",
+    "all_role_maps": true,
+    "all_source_subsets": true,
+    "source_roles": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "target_roles": [
+      1,
+      2,
+      3
+    ]
+  },
+  "fields": [
+    {
+      "counts": {
+        "collision_nonzero": 2172,
+        "collision_zero": 906,
+        "families": 45147,
+        "family_criterion_mismatches": 0,
+        "family_failures": 10760,
+        "injective_failures": 0,
+        "injective_maps": 483,
+        "maps_with_terms": 3561,
+        "noninjective_but_universal": 906,
+        "noninjective_maps": 3078,
+        "universal_criterion_mismatches": 0,
+        "universal_equality": 1389
+      },
+      "field": "Q",
+      "first_witnesses": {
+        "noninjective_failure": {
+          "excess": "-1",
+          "f": [
+            0,
+            0
+          ],
+          "family": [
+            0,
+            1
+          ],
+          "lhs": "-2",
+          "rhs": "-1",
+          "target_terms": [
+            "-1"
+          ]
+        },
+        "noninjective_success": {
+          "f": [
+            0,
+            0
+          ],
+          "target_terms": [
+            "0"
+          ]
+        }
+      },
+      "term_values": [
+        "-1",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "counts": {
+        "collision_nonzero": 517,
+        "collision_zero": 433,
+        "families": 13866,
+        "family_criterion_mismatches": 0,
+        "family_failures": 2191,
+        "injective_failures": 0,
+        "injective_maps": 152,
+        "maps_with_terms": 1102,
+        "noninjective_but_universal": 433,
+        "noninjective_maps": 950,
+        "universal_criterion_mismatches": 0,
+        "universal_equality": 585
+      },
+      "field": "F_2",
+      "first_witnesses": {
+        "noninjective_failure": {
+          "excess": "1",
+          "f": [
+            0,
+            0
+          ],
+          "family": [
+            0,
+            1
+          ],
+          "lhs": "0",
+          "rhs": "1",
+          "target_terms": [
+            "1"
+          ]
+        },
+        "noninjective_success": {
+          "f": [
+            0,
+            0
+          ],
+          "target_terms": [
+            "0"
+          ]
+        }
+      },
+      "term_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "counts": {
+        "collision_nonzero": 2172,
+        "collision_zero": 906,
+        "families": 45147,
+        "family_criterion_mismatches": 0,
+        "family_failures": 10692,
+        "injective_failures": 0,
+        "injective_maps": 483,
+        "maps_with_terms": 3561,
+        "noninjective_but_universal": 906,
+        "noninjective_maps": 3078,
+        "universal_criterion_mismatches": 0,
+        "universal_equality": 1389
+      },
+      "field": "F_3",
+      "first_witnesses": {
+        "noninjective_failure": {
+          "excess": "1",
+          "f": [
+            0,
+            0
+          ],
+          "family": [
+            0,
+            1
+          ],
+          "lhs": "2",
+          "rhs": "1",
+          "target_terms": [
+            "1"
+          ]
+        },
+        "noninjective_success": {
+          "f": [
+            0,
+            0
+          ],
+          "target_terms": [
+            "0"
+          ]
+        }
+      },
+      "term_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    }
+  ],
+  "locator": "6.3 Forward preservation, composition conclusion",
+  "negative_controls": {
+    "drop_F6": {
+      "J_linear": true,
+      "composite_equal": false,
+      "individual_F6": false,
+      "injective": true,
+      "lhs": "1",
+      "rhs": "2"
+    },
+    "drop_linearity": {
+      "J_zero_preserving": true,
+      "composite_equal": false,
+      "individual_F6": true,
+      "injective": true,
+      "lhs": "4",
+      "rhs": "2"
+    }
+  },
+  "obligation": "VP03/C-01",
+  "source": "FAS_EN_EDITORIAL_V2.tex",
+  "source_sha256": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7"
+}
