@@ -20,3 +20,7 @@ No claimed PASS for this commit until actual Lean run. All declarations under DS
 ## Second execution (8df888e0)
 
 [Hosted push 51993976398](https://github.com/dominicus9708/DSD_Method_Family/actions/runs/51993976398) FAILED solely on a redundant tactic after `simp [res] at hres` had already closed its goal (line 356, no goals to be solved). No earlier two Fin proof errors or lint warnings in this log. Removed the superfluous `exact hres` without touching any theorem statements. Rerun required; preserve both failed runs.
+
+## Third execution — actual hosted kernel PASS
+
+Tested commit 8012e3d5d7503ed8e5a77e8c48a1c37991c74967: [push 51994343299](https://github.com/dominicus9708/DSD_Method_Family/actions/runs/51994343299), [PR 51994353431](https://github.com/dominicus9708/DSD_Method_Family/actions/runs/51994353431) both SUCCESS. Full lake build, 8 independent warningAsError modules and 182 registered reports in both. Two job logs exact report match; prior 140 unchanged, new 42 exact names, no nonstandard axiom dependencies (new 1 none, 1 propext, 1 propext+Quot.sound, 39 all three allowed). Exact reports and result JSON in evidence. Artifact metadata/digests fetched; local ZIP access HTTP 503 so ZIP bytes not independently checked. Prior failures archived. Claude independent review remains pending; no general ZFC proof or full paper certification.
