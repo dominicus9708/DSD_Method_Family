@@ -1,0 +1,32 @@
+{
+  "schema": "dsd.fpa.vp02.p23-binding-regression.v1",
+  "adapter_sha256": "fc896591c59aedec42555e4f8eb113865d9eafc08b247e1be2f1c1edf8876582",
+  "scope": "P23 finite integer-valued grammar and fixtures only, not the real-valued FAS V2 full model",
+  "restriction_only_negative": {
+    "equal_operational_channels": true,
+    "equal_inherited_carriers": true,
+    "equal_selected_composite": true,
+    "trace_counts": [
+      2,
+      1
+    ],
+    "legacy_rejects_old_binding": true,
+    "candidate_rejects_old_binding": true,
+    "incorrect_rebind_rejected": true
+  },
+  "enumeration_order": {
+    "all_cases": 48,
+    "legacy_false_negatives": 47,
+    "candidate_accepts": 48
+  },
+  "quantity_assignment_order": {
+    "cases": 8,
+    "candidate_accepts": 8
+  },
+  "derived_tamper_rejected": true,
+  "duplicate_map_key_rejected": true,
+  "ordered_property_profile_unchanged": true,
+  "term_change_not_binding_coordinate": true,
+  "general_stage_VI_adapter_certified": false,
+  "legacy_adapter_modified": false
+}
