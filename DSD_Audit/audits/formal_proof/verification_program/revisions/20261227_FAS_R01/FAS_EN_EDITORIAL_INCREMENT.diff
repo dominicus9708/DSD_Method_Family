@@ -1,0 +1,66 @@
+--- FAS_EN_REVIEW_CANDIDATE.tex
++++ FAS_EN_REVIEW_CANDIDATE_EDITORIAL_V2.tex
+@@ -371,7 +371,7 @@
+ Indeed, a witness pair \((H,h)\) for the left-hand side supplies \(h\) for the right-hand side.
+ Conversely, \(\DesE_L(h)\) implies \(\AdmE_L(h)\), which implies \(\Res_L(h,h)\); choosing \(H=h\) gives the required pair.
+ No proper restriction or transitivity assumption is needed for this equivalence.
+-In particular, if all other primitive data are held fixed and the restriction relation varies between choices satisfying Axioms~I and II, then \(\Psi_L\), the describable configuration class and the active union remain unchanged.
++In particular, if all other primitive data are held fixed and the restriction relation varies between choices satisfying Axioms~I and II, then \(\Psi_L\), the describable-configuration class and the active union \(\mathcal A_L^{\ast}\) remain unchanged.
+ For fixed assignment and role data the admitted channels also remain unchanged; with the same supplied term space and term map, so do all finite composites.
+ The witness formula in Definition~2.1 is retained: nonidentity restrictions may still distinguish formation traces and complete formation descriptors.
+ 
+@@ -1845,7 +1845,7 @@
+ \]
+ In both regimes take one quantity-kind \(\lambda\), pointed value space \((\mathbb R,0)\), no negligible-status kinds, and one role \(\rho\).
+ The partial assignment has domain \(\{a\}\) and value \(q_\lambda(a)=1\); the sole role tuple is \((p,a,\lambda,\rho)\).
+-The material inclusions, anchor equalities, identity restrictions and realization satisfy Axioms~I--III. The identity witness \((h,h)\) makes \(p\) describable in both regimes, so Axiom~V holds because the assignment domain is contained in the active union \(\{a\}\).
++The material inclusions, anchor equalities, identity restrictions and realization satisfy Axioms~I--III. The identity witness \((h,h)\) makes \(p\) describable in both regimes, so Axiom~V holds because the assignment domain is contained in the common active union \(\mathcal A_L^{\ast}=\mathcal A_M^{\ast}=\{a\}\).
+ Clause~VI admits exactly \(c=(p,a,\lambda,1,\rho)\) in each regime.
+ Supply the common term space \(W=\mathbb R\) and term map \(T(c)=1\). Clause~VII gives
+ \[
+@@ -1853,21 +1853,21 @@
+ \]
+ All remaining primitive and derived data are as declared or determined by the closure clauses. Both models are formation-finite in the sense of Definition~2.3.
+ 
+-The identity comparison tuple satisfies (E1)--(E2), so \(\mathcal I_0(L,M)\) and \(\mathcal I_1(L,M)\) are nonempty.
++The full comparison tuple of Definition~\ref{def:stage-comparison}, with all carrier, kind, role, pointed value-space maps and the term-space map \(J\) equal to identities, satisfies (E1)--(E2), so \(\mathcal I_0(L,M)\) and \(\mathcal I_1(L,M)\) are nonempty.
+ A tuple in \(\mathcal I_2(L,M)\) would induce a bijection between the two restriction relations by preserving and reflecting them under the expression bijection.
+ Their cardinalities are three and two, so no such tuple exists. Thus
+ \[
+ b(L,M)=2.
+ \]
+-The describable configuration classes, active unions, assignment data, admitted channels and finite composites agree, but
++The describable-configuration classes, active unions \(\mathcal A_L^{\ast},\mathcal A_M^{\ast}\), assignment data, admitted channels and finite composites agree, but
+ \[
+ \begin{aligned}
+ \operatorname{Tr}_L(c)&=\{(H,h,p,a,\lambda,1,\rho),(h,h,p,a,\lambda,1,\rho)\},\\
+ \operatorname{Tr}_M(c)&=\{(h,h,p,a,\lambda,1,\rho)\}.
+ \end{aligned}
+ \]
+-The complete Stage-VI records differ because each retains its Stage-II restriction relation.
+-Equality of operational output therefore does not entail equality of the formation background.
++The Stage-6 truncations \(\mathcal F_L^{\le6}\) and \(\mathcal F_M^{\le6}\) differ because each retains its Stage-II restriction relation.
++Equality of operational output therefore does not entail strict base-fixed formation isomorphism.
+ 
+ % ---------Section 8. Discussion----------
+ \section{Discussion}
+@@ -1910,8 +1910,8 @@
+ The comparison concerns static typed models, not the physical history of their formation.
+ Equality of selected outputs is a statement about those outputs, not by itself about the information available to an observer.
+ 
+-Within a fixed formation record, the assignment domain and map remain fixed for each quantity-kind.
+-A replacement of those primitive data gives a different formation record, even if the admitted channel set happens to remain unchanged.
++Within a fixed full formation model, the assignment domain and map remain fixed for each quantity-kind.
++A replacement of those primitive data gives a different full formation model (and different Stage-5 and later truncations), even if the admitted channel set happens to remain unchanged.
+ A supplied value or label may represent time when an application specifies such an interpretation, but no temporal parameter, temporal evolution, or additional geometric time direction follows from the core formation stages alone.
+ A comparison of observations made in different models requires separately specified observation data.
+ 
+@@ -1983,7 +1983,7 @@
+ I & Expression non-admission obstructs expression describability.\\
+ II & Material and anchoring are inherited through restrictions.\\
+ II--III & Base support is inherited through realization.\\
+-I, II identity & The configuration-witness formula is equivalent to existence of a describable realizing expression with compatible configuration data (Section~3.1).\\
++I, II identity & The configuration-witness formula is equivalent to the existence of a describable expression realizing the configuration, together with the three configuration-admission predicates holding (Section~3.1).\\
+ II--VII & Restriction-level first branching can coexist with identical admitted channels and finite composites (Section~\ref{sec:restriction-branch-witness}).\\
+ I--IV & A describable configuration has a describable restricted-expression witness.\\
+ IV--V & Configuration describability and assignment remain distinct.\\
