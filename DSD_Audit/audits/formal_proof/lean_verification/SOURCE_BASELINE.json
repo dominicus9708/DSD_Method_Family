@@ -282,8 +282,8 @@
     "verified_evidence": "evidence/L01_RESULT.json",
     "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED"
   },
-  "latest_kernel_checked_commit": "9a0a9389ac2fe9a5f5decb65c95410e6c71c07ff",
-  "latest_theorem_count": 123,
+  "latest_kernel_checked_commit": "8da83373b4c4ea3cafb6ead70d124c461ff50ae9",
+  "latest_theorem_count": 140,
   "l02": {
     "status": "PREPARED_KERNEL_PENDING",
     "obligations": "L02_PROOF_OBLIGATIONS.md",
@@ -654,6 +654,101 @@
     "strict_individual_module": "PASS"
   },
   "latest_effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED",
-  "latest_effective_evidence": "evidence/L03B_RESULT.json",
-  "initial_status_note": "Historical status/kernel UNRUN fields describe registration only. Current effective status is latest_effective_status; exact per-declaration results in latest_effective_evidence, source translation remains pending."
+  "latest_effective_evidence": "evidence/L03C_RESULT.json",
+  "initial_status_note": "Historical status/kernel UNRUN fields describe registration only. Current effective status is latest_effective_status; exact per-declaration results in latest_effective_evidence, source translation remains pending.",
+  "l03c": {
+    "status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED",
+    "module": "DSDFormal/FormationL03cRestriction.lean",
+    "obligations": "L03c_PROOF_OBLIGATIONS.md",
+    "strict_individual_module": "PASS",
+    "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED",
+    "verified_evidence": "evidence/L03C_RESULT.json",
+    "registered_theorems": [
+      {
+        "name": "DSDFormal.L03c.Agenda1.psi_iff_psiS",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.psi_invariant_in_Res",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.identity_clause_needed",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.L_axioms",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.M_axioms",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.same_Psi",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.p_describable",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.no_Res_preserving_map",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.trace_L_has_Hh",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.trace_M_lacks_Hh",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.trace_both_have_hh",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.psi_iff_psiS_weak",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Agenda1.axiomI_needed",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Incoming.incoming_sufficient",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Incoming.incoming_uniform_necessary",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Incoming.incoming_not_necessary_pointwise",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.L03c.Incoming.I_IIid_implies_incoming",
+        "kernel": "CHECKED",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      }
+    ]
+  }
 }

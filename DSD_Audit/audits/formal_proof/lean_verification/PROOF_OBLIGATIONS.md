@@ -31,3 +31,5 @@ Status: bootstrap/pre-registration; all listed kernel claims initially UNRUN. A 
 8. L07 full source/proof correspondence (including hypotheses, universe/size and ZFC interpretation), independent review, EN/KR and release decisions. No global FPA closure unless every applicable obligation is discharged and reviewed.
 
 For each result record **statement translated → type checks → proof kernel checked → standard dependency audit → source correspondence reviewed → admitted in FPA**. A failure remains visible with the reason. A Lean proof of a narrower theorem never closes a broader manuscript obligation. Python/finite regressions remain separate evidence.
+
+L03c: see L03c_PROOF_OBLIGATIONS.md for 17 independent Claude logical-fragment obligations and evidence/L03C_RESULT.json; 140 registered reports passed in both CI runs. Full source translation and full comparator/witness remain open.
