@@ -1,5 +1,6 @@
 import DSDFormal
 import DSDFormal.FormationL03Comparison
+import DSDFormal.FormationL03cRestriction
 
 #print axioms DSDFormal.Formation.closureIV_unique
 #print axioms DSDFormal.Formation.closureVI_unique
@@ -128,3 +129,22 @@ import DSDFormal.FormationL03Comparison
 #print axioms DSDFormal.Formation.L03.admitted_map_injective
 #print axioms DSDFormal.Formation.L03.admitted_map_surjective
 #print axioms DSDFormal.Formation.L03.finite_composite_transport
+
+-- L03c: FAS-R01 restriction-stage obligations (Claude independent check, 2026-12-26)
+#print axioms DSDFormal.L03c.Agenda1.psi_iff_psiS
+#print axioms DSDFormal.L03c.Agenda1.psi_invariant_in_Res
+#print axioms DSDFormal.L03c.Agenda1.identity_clause_needed
+#print axioms DSDFormal.L03c.Agenda1.L_axioms
+#print axioms DSDFormal.L03c.Agenda1.M_axioms
+#print axioms DSDFormal.L03c.Agenda1.same_Psi
+#print axioms DSDFormal.L03c.Agenda1.p_describable
+#print axioms DSDFormal.L03c.Agenda1.no_Res_preserving_map
+#print axioms DSDFormal.L03c.Agenda1.trace_L_has_Hh
+#print axioms DSDFormal.L03c.Agenda1.trace_M_lacks_Hh
+#print axioms DSDFormal.L03c.Agenda1.trace_both_have_hh
+#print axioms DSDFormal.L03c.Agenda1.psi_iff_psiS_weak
+#print axioms DSDFormal.L03c.Agenda1.axiomI_needed
+#print axioms DSDFormal.L03c.Incoming.incoming_sufficient
+#print axioms DSDFormal.L03c.Incoming.incoming_uniform_necessary
+#print axioms DSDFormal.L03c.Incoming.incoming_not_necessary_pointwise
+#print axioms DSDFormal.L03c.Incoming.I_IIid_implies_incoming
