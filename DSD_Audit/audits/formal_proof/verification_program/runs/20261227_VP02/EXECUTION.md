@@ -15,3 +15,14 @@ Reproduce from repository root (Python 3.10+; tested 3.12.16):
 python DSD_Audit/audits/formal_proof/verification_program/runs/20261227_VP02/verify_p53_adapter_boundary.py --output DSD_Audit/audits/formal_proof/verification_program/runs/20261227_VP02/VP02_RESULT_REPLAY.json
 ```
 Python result SHA-256 aa905f04c724e071c13d443401c223b0628d142428b7d7a185c089aa38432c8b; script SHA-256 a0303cbf997c67f93269b9826114d78869ec80818ed71a46c956a7a622b86603.
+
+## VP02 revision 2 — exact runtime typing
+
+A second falsification test exposed Python integer/boolean aliasing: the P23 build accepts a boolean-coded 0 in the integer carrier, assignment and distinguished zero; its primitive equality and channels compare equal to the genuine integer record, while the fingerprint differs. A forged derived channel containing False rather than 0 also passes legacy valid_stage because Python dataclass/tuple equality equates them. This is an implementation type-validation gap, not a paper theorem counterexample. The first wrapper did not explicitly type-check the record (although the subsequent old fingerprint gate rejects the changed primitive); do not rely on that gate for type correctness.
+
+Revision 2 adds recursive exact runtime type validation for the declared P23 StageVI and nested FormationInput dataclass grammar before normalization/equality and derived closure validation. It rejects both primitive and derived bool-as-int cases; no runtime numeric coercion. Preserves all previous 48+8 cases and negative controls, and does not extend to general property runtime typing or arbitrary ℝ/ZFC. Two executions byte-identical. V2 script/result are new filenames; first run and legacy remain unchanged.
+
+```powershell
+python DSD_Audit/audits/formal_proof/verification_program/runs/20261227_VP02/verify_p53_adapter_boundary_v2.py --output DSD_Audit/audits/formal_proof/verification_program/runs/20261227_VP02/VP02_RESULT_V2_REPLAY.json
+```
+V2 result SHA-256 822f2a08ec8d950332a48410651b36f4e0e43cd7d93e514284347354a1f89754; script SHA-256 ffe166417d5d4afddf7c4a747aaed8a8a55a57516700a6aa2c61651773b1a9b4.
