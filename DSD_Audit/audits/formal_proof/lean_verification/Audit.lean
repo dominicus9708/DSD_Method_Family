@@ -1,4 +1,5 @@
 import DSDFormal
+import DSDFormal.FormationL03Comparison
 
 #print axioms DSDFormal.Formation.closureIV_unique
 #print axioms DSDFormal.Formation.closureVI_unique
@@ -93,3 +94,10 @@ import DSDFormal
 #print axioms DSDFormal.Formation.L02.three_role_channels_exact
 #print axioms DSDFormal.Formation.L02.noninjective_composition_witness
 #print axioms DSDFormal.Formation.L02.L01_fixture_closure
+
+#print axioms DSDFormal.Formation.L03.nested_step
+#print axioms DSDFormal.Formation.L03.first_obstruction_exists
+#print axioms DSDFormal.Formation.L03.first_obstruction_unique
+#print axioms DSDFormal.Formation.L03.no_stage_four_branch
+#print axioms DSDFormal.Formation.L03.nonempty_transport
+#print axioms DSDFormal.Formation.L03.branch_profile_transport
