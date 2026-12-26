@@ -5,3 +5,4 @@ import DSDFormal.FormationL02
 import DSDFormal.FormationL03Comparison
 import DSDFormal.FormationL03Maps
 import DSDFormal.FormationL03cRestriction
+import DSDFormal.FormationB01
