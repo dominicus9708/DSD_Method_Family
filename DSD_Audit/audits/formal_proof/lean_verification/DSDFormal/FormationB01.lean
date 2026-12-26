@@ -353,7 +353,6 @@ theorem no_restriction_comparison (t : Comparison) : ¬ ERes t := by
     have hres : res false (t.expr Expr.big) (t.expr Expr.small) :=
       (h .big .small).mp (Or.inr ⟨rfl,rfl,rfl⟩)
     simp [res] at hres
-    exact hres
   have hh := t.expr.injective he
   cases hh
 theorem I2_empty : I 2 = ∅ := by

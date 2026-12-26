@@ -16,3 +16,7 @@ No claimed PASS for this commit until actual Lean run. All declarations under DS
 ## First execution (candidate 800f00bb)
 
 [Hosted push run 51993523473](https://github.com/dominicus9708/DSD_Method_Family/actions/runs/51993523473) FAILED. Mathlib cache succeeded; kernel elaboration failed on two finite-index proof branches (Fin inequalities not closed by norm_num). Warnings: variable constructor name collision, unnecessary sequence, simpa lint. No logical countermodel; no success registered. Corrected the proofs by using explicit Fin.val bounds and omega, renamed constructors itemA/itemB, removed reported lint warnings. Original candidate and failure run retained; rerun required. No theorem statements weakened other than constructor renaming.
+
+## Second execution (8df888e0)
+
+[Hosted push 51993976398](https://github.com/dominicus9708/DSD_Method_Family/actions/runs/51993976398) FAILED solely on a redundant tactic after `simp [res] at hres` had already closed its goal (line 356, no goals to be solved). No earlier two Fin proof errors or lint warnings in this log. Removed the superfluous `exact hres` without touching any theorem statements. Rerun required; preserve both failed runs.
