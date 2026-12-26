@@ -1,0 +1,123 @@
+'DSDFormal.Formation.closureIV_unique' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.closureVI_unique' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.channel_iff_trace' does not depend on any axioms
+'DSDFormal.Formation.undefined_ne_defined' depends on axioms: [propext]
+'DSDFormal.Formation.assignment_value_unique' does not depend on any axioms
+'DSDFormal.Formation.channel_defined_zero' does not depend on any axioms
+'DSDFormal.Formation.role_obstruction' does not depend on any axioms
+'DSDFormal.Formation.distinct_roles' does not depend on any axioms
+'DSDFormal.Formation.absent_no_term_domain' does not depend on any axioms
+'DSDFormal.Formation.composite_empty' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.composite_singleton' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Property.empty_prerequisites' does not depend on any axioms
+'DSDFormal.Property.defined_implies_both' does not depend on any axioms
+'DSDFormal.Property.reduce_complete' does not depend on any axioms
+'DSDFormal.Property.complete_reduce' does not depend on any axioms
+'DSDFormal.Property.independence_I_witness' does not depend on any axioms
+'DSDFormal.Property.independence_II_witness' does not depend on any axioms
+'DSDFormal.Property.no_converse_witness' does not depend on any axioms
+'DSDFormal.Property.deps_transport' does not depend on any axioms
+'DSDFormal.Property.defined_transport' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Property.status_transport' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Property.record_transport' depends on axioms: [propext]
+'DSDFormal.Formation.L01.anchor_preserves_iff' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L01.anchor_identity_forces_domain' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L01.anchor_preserves_trans' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L01.induced_relation_inherits' does not depend on any axioms
+'DSDFormal.Formation.L01.induced_annotation_inherits' does not depend on any axioms
+'DSDFormal.Formation.L01.restriction_domain_inherits' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L01.realization_domain_inherits' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L01.restriction_chain_two' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L01.restriction_then_realize' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L01.psi_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.active_union_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.seed_admitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.admitted_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.seed_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.desc_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.restriction_anchor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.target_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.identity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.realization_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.assignment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.residual_truth_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.faultOf_injective' depends on axioms: [propext]
+'DSDFormal.Formation.L01.six_residual_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.positive_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.primitive_I_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.primitive_II_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.primitive_III_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L01.primitive_V_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L02.local_domain_exact' does not depend on any axioms
+'DSDFormal.Formation.L02.local_graph_single_valued' does not depend on any axioms
+'DSDFormal.Formation.L02.forget_family_members_admitted' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.forget_lift_family' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.forget_family_injective' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.lift_family_exact' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.canonical_satisfies' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.closure_eq_canonical' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.relative_closure_unique' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.canonical_channels_exact' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.closure_families_exact' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.closure_composite_single_valued' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.primitive_reduct_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L02.full_expansion_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L02.finite_chain_anchor' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.finite_chain_domain' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.nonadmission_obstruction' does not depend on any axioms
+'DSDFormal.Formation.L02.configuration_obstruction' does not depend on any axioms
+'DSDFormal.Formation.L02.configuration_trace_obstruction' does not depend on any axioms
+'DSDFormal.Formation.L02.channel_local_membership' does not depend on any axioms
+'DSDFormal.Formation.L02.channel_anchor_inheritance' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.undefined_local_domain' depends on axioms: [propext]
+'DSDFormal.Formation.L02.assignment_status_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L02.disabled_negligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L02.size_positive_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L02.assignment_zero_padding_loss' depends on axioms: [propext]
+'DSDFormal.Formation.L02.term_zero_extension_loss' does not depend on any axioms
+'DSDFormal.Formation.L02.one_model_describable' does not depend on any axioms
+'DSDFormal.Formation.L02.one_model_core' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.empty_no_channels' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.empty_not_universally_assigned' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.no_channels_only_empty_family' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.empty_model_only_zero_composite' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.defined_without_role' depends on axioms: [propext, Quot.sound]
+'DSDFormal.Formation.L02.nontransitive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L02.nontransitive_chain_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L02.status_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L02.role_channels_ne' does not depend on any axioms
+'DSDFormal.Formation.L02.three_role_channels_exact' does not depend on any axioms
+'DSDFormal.Formation.L02.noninjective_composition_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L02.L01_fixture_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L03.nested_step' does not depend on any axioms
+'DSDFormal.Formation.L03.first_obstruction_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L03.first_obstruction_unique' depends on axioms: [propext]
+'DSDFormal.Formation.L03.no_stage_four_branch' depends on axioms: [propext]
+'DSDFormal.Formation.L03.nonempty_transport' does not depend on any axioms
+'DSDFormal.Formation.L03.branch_profile_transport' does not depend on any axioms
+'DSDFormal.Formation.L03.forward_identity' does not depend on any axioms
+'DSDFormal.Formation.L03.reflect_identity' does not depend on any axioms
+'DSDFormal.Formation.L03.injective_identity' does not depend on any axioms
+'DSDFormal.Formation.L03.surjective_identity' does not depend on any axioms
+'DSDFormal.Formation.L03.forward_comp' does not depend on any axioms
+'DSDFormal.Formation.L03.reflect_comp' does not depend on any axioms
+'DSDFormal.Formation.L03.injective_comp' does not depend on any axioms
+'DSDFormal.Formation.L03.surjective_comp' does not depend on any axioms
+'DSDFormal.Formation.L03.channel_comp' does not depend on any axioms
+'DSDFormal.Formation.L03.forward_psi' does not depend on any axioms
+'DSDFormal.Formation.L03.forward_active_union' does not depend on any axioms
+'DSDFormal.Formation.L03.witness_reflect_of_surjective' does not depend on any axioms
+'DSDFormal.Formation.L03.forward_channel' does not depend on any axioms
+'DSDFormal.Formation.L03.embedded_psi_iff' does not depend on any axioms
+'DSDFormal.Formation.L03.embedded_channel_iff' does not depend on any axioms
+'DSDFormal.Formation.L03.embedding_identity' does not depend on any axioms
+'DSDFormal.Formation.L03.embedding_comp' does not depend on any axioms
+'DSDFormal.Formation.L03.graph_domain_iff' does not depend on any axioms
+'DSDFormal.Formation.L03.strict_fragment_embedding' does not depend on any axioms
+'DSDFormal.Formation.L03.strict_fragment_iff_bijective_embedding' does not depend on any axioms
+'DSDFormal.Formation.L03.stage_three_psi_iff' does not depend on any axioms
+'DSDFormal.Formation.L03.candidate_channel_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L03.candidate_channel_surjective' depends on axioms: [propext]
+'DSDFormal.Formation.L03.admitted_map_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.Formation.L03.admitted_map_surjective' depends on axioms: [propext]
+'DSDFormal.Formation.L03.finite_composite_transport' depends on axioms: [propext, Quot.sound]

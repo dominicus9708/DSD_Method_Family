@@ -1,0 +1,659 @@
+{
+  "date": "2026-12-25",
+  "stage": "L00",
+  "status": "PREPARED_KERNEL_RUN_PENDING",
+  "full_fpa": "OPEN",
+  "base_commit": "6a450f3fd4251b91c3b9784a6e934feef0e75e56",
+  "formation": {
+    "source": "DSD_Formation_Axiom_System_EN.pdf",
+    "date": "2026-11-09",
+    "pages": 34,
+    "project_pdf_sha256": "ce7cf295a1581154a4d5d2d125affbd6ffc1041f34c9687711fcebd5b8240bec",
+    "p13_binary_sha256": "40f322e5da7f7d93739a034042947890e54c2c0ebc7ee1bd351d24863486ba2d",
+    "notion": "https://app.notion.com/p/41281f51e7fa81ccbf72ff94c0a9a0d4"
+  },
+  "property": {
+    "p0_pdf_sha256": "03a7e5693b73f0332e71a5eb83483e4f3539fc940d5368d5eec1523867e3d79c",
+    "active": "EN P53 A WORKING",
+    "p53_git_blob": "e863eeced17c4a5a8a21f75432d5aedf51879ffd",
+    "p53_ci_run": 48318214481,
+    "notion": "https://app.notion.com/p/43181f51e7fa81bf925ddb2f6628bc20"
+  },
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "registered_theorems": [
+    {
+      "name": "DSDFormal.Formation.closureIV_unique",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.closureVI_unique",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.channel_iff_trace",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.undefined_ne_defined",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.assignment_value_unique",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.channel_defined_zero",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.role_obstruction",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.distinct_roles",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.absent_no_term_domain",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.composite_empty",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Formation.composite_singleton",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.empty_prerequisites",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.defined_implies_both",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.reduce_complete",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.complete_reduce",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.independence_I_witness",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.independence_II_witness",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.no_converse_witness",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.deps_transport",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.defined_transport",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.status_transport",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    },
+    {
+      "name": "DSDFormal.Property.record_transport",
+      "kernel": "UNRUN",
+      "source_translation": "FRAGMENT_REVIEW_PENDING"
+    }
+  ],
+  "l00_verified_evidence": "evidence/L00_RESULT.json",
+  "l01": {
+    "status": "PREPARED_KERNEL_PENDING",
+    "obligations": "L01_PROOF_OBLIGATIONS.md",
+    "registered_theorems": [
+      {
+        "name": "DSDFormal.Formation.L01.anchor_preserves_iff",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.anchor_identity_forces_domain",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.anchor_preserves_trans",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.induced_relation_inherits",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.induced_annotation_inherits",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.restriction_domain_inherits",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.realization_domain_inherits",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.restriction_chain_two",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.restriction_then_realize",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.psi_exact",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.active_union_exact",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.seed_admitted",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.admitted_unique",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.seed_composite",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.desc_iff",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.restriction_anchor_iff",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.target_iff",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.identity_iff",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.realization_iff",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.assignment_iff",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.residual_truth_table",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.faultOf_injective",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.six_residual_independent",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.positive_core",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.primitive_I_only",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.primitive_II_only",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.primitive_III_only",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L01.primitive_V_only",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      }
+    ],
+    "verified_evidence": "evidence/L01_RESULT.json",
+    "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED"
+  },
+  "latest_kernel_checked_commit": "9a0a9389ac2fe9a5f5decb65c95410e6c71c07ff",
+  "latest_theorem_count": 123,
+  "l02": {
+    "status": "PREPARED_KERNEL_PENDING",
+    "obligations": "L02_PROOF_OBLIGATIONS.md",
+    "registered_theorems": [
+      {
+        "name": "DSDFormal.Formation.L02.local_domain_exact",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.local_graph_single_valued",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.forget_family_members_admitted",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.forget_lift_family",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.forget_family_injective",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.lift_family_exact",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.canonical_satisfies",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.closure_eq_canonical",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.relative_closure_unique",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.canonical_channels_exact",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.closure_families_exact",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.closure_composite_single_valued",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.primitive_reduct_exact",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.full_expansion_unique",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.finite_chain_anchor",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.finite_chain_domain",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.nonadmission_obstruction",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.configuration_obstruction",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.configuration_trace_obstruction",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.channel_local_membership",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.channel_anchor_inheritance",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.undefined_local_domain",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.assignment_status_disjoint",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.disabled_negligible",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.size_positive_nonzero",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.assignment_zero_padding_loss",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.term_zero_extension_loss",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.one_model_describable",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.one_model_core",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.empty_no_channels",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.empty_not_universally_assigned",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.no_channels_only_empty_family",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.empty_model_only_zero_composite",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.defined_without_role",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.nontransitive_witness",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.nontransitive_chain_witness",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.status_positive",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.role_channels_ne",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.three_role_channels_exact",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.noninjective_composition_witness",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L02.L01_fixture_closure",
+        "kernel": "UNRUN",
+        "source_translation": "REVIEW_PENDING"
+      }
+    ],
+    "verified_evidence": "evidence/L02_RESULT.json",
+    "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED"
+  },
+  "l03a": {
+    "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED",
+    "strict_individual_module": "PASS_AT_9a0a9389ac2fe9a5f5decb65c95410e6c71c07ff",
+    "verified_evidence": "evidence/L03A_RESULT.json"
+  },
+  "l03b": {
+    "status": "PREPARED_KERNEL_PENDING",
+    "obligations": "L03_PROOF_OBLIGATIONS.md",
+    "registered_theorems": [
+      {
+        "name": "DSDFormal.Formation.L03.forward_identity",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.reflect_identity",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.injective_identity",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.surjective_identity",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.forward_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.reflect_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.injective_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.surjective_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.channel_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.forward_psi",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.forward_active_union",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.witness_reflect_of_surjective",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.forward_channel",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.embedded_psi_iff",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.embedded_channel_iff",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.embedding_identity",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.embedding_comp",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.graph_domain_iff",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.strict_fragment_embedding",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.strict_fragment_iff_bijective_embedding",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.stage_three_psi_iff",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.candidate_channel_injective",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.candidate_channel_surjective",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.admitted_map_injective",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.admitted_map_surjective",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      },
+      {
+        "name": "DSDFormal.Formation.L03.finite_composite_transport",
+        "kernel": "UNRUN",
+        "source_translation": "FRAGMENT_REVIEW_PENDING"
+      }
+    ],
+    "first_failed_run": {
+      "commit": "f71525c1a8fccabac754d80295d4df89b77d5bd5",
+      "run": 51921672909,
+      "job": 160530121448,
+      "stage": "BUILD",
+      "diagnostics": "evidence/L03B_FIRST_BUILD_DIAGNOSTICS.txt",
+      "strict_gate": "NOT_RUN",
+      "repair": "explicit equality hypothesis introduction in injective_identity proof only",
+      "pr_run": 51921676440,
+      "pr_job": 160530132804,
+      "pr_diagnostics": "evidence/L03B_FIRST_PR_BUILD_DIAGNOSTICS.txt"
+    },
+    "verified_evidence": "evidence/L03B_RESULT.json",
+    "effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED",
+    "strict_individual_module": "PASS"
+  },
+  "latest_effective_status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED",
+  "latest_effective_evidence": "evidence/L03B_RESULT.json",
+  "initial_status_note": "Historical status/kernel UNRUN fields describe registration only. Current effective status is latest_effective_status; exact per-declaration results in latest_effective_evidence, source translation remains pending."
+}

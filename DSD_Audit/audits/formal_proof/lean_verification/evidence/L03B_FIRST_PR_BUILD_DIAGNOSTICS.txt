@@ -1,0 +1,31 @@
+2026-12-26T08:28:41.0739568Z error: ././././DSDFormal/FormationL03Maps.lean:103:29: tactic 'assumption' failed
+2026-12-26T08:28:41.0739848Z case expr
+2026-12-26T08:28:41.0739991Z E M P R K : Type u
+2026-12-26T08:28:41.0740179Z V : K → Type u
+2026-12-26T08:28:41.0740377Z ⊢ Function.Injective MapData.ident.expr
+2026-12-26T08:28:41.0740665Z error: ././././DSDFormal/FormationL03Maps.lean:103:29: tactic 'assumption' failed
+2026-12-26T08:28:41.0741621Z case mat
+2026-12-26T08:28:41.0741774Z E M P R K : Type u
+2026-12-26T08:28:41.0741944Z V : K → Type u
+2026-12-26T08:28:41.0742132Z ⊢ Function.Injective MapData.ident.mat
+2026-12-26T08:28:41.0742405Z error: ././././DSDFormal/FormationL03Maps.lean:103:29: tactic 'assumption' failed
+2026-12-26T08:28:41.0742671Z case cfg
+2026-12-26T08:28:41.0742801Z E M P R K : Type u
+2026-12-26T08:28:41.0742957Z V : K → Type u
+2026-12-26T08:28:41.0743138Z ⊢ Function.Injective MapData.ident.cfg
+2026-12-26T08:28:41.0743403Z error: ././././DSDFormal/FormationL03Maps.lean:103:29: tactic 'assumption' failed
+2026-12-26T08:28:41.0743671Z case roleMap
+2026-12-26T08:28:41.0744015Z E M P R K : Type u
+2026-12-26T08:28:41.0744173Z V : K → Type u
+2026-12-26T08:28:41.0744363Z ⊢ Function.Injective MapData.ident.roleMap
+2026-12-26T08:28:41.0744644Z error: ././././DSDFormal/FormationL03Maps.lean:103:29: tactic 'assumption' failed
+2026-12-26T08:28:41.0744905Z case valMap
+2026-12-26T08:28:41.0745051Z E M P R K : Type u
+2026-12-26T08:28:41.0745207Z V : K → Type u
+2026-12-26T08:28:41.0745354Z k✝ : K
+2026-12-26T08:28:41.0746190Z ⊢ Function.Injective (MapData.ident.valMap k✝)
+2026-12-26T08:28:41.0746414Z error: Lean exited with code 1
+2026-12-26T08:28:41.1736254Z error: build failed
+2026-12-26T08:28:41.1736600Z Some required builds logged failures:
+2026-12-26T08:28:41.1767570Z - DSDFormal.FormationL03Maps
+2026-12-26T08:28:41.2036421Z ##[error]Process completed with exit code 1.

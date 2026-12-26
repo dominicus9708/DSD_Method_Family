@@ -1,0 +1,17 @@
+L02 retry push 51639426024, job 159618185373, commit d414aee23e4638ab901b6779e69723b4b1f6b1a9
+2026-12-24T18:01:11.0483559Z ✔ [6653/6658] Built DSDFormal.Formation
+2026-12-24T18:01:13.5496239Z ✔ [6654/6658] Built DSDFormal.Property
+2026-12-24T18:01:25.1706674Z ✔ [6655/6658] Built DSDFormal.FormationL01
+2026-12-24T18:01:28.3759137Z error: build failed
+2026-12-24T18:01:28.3759839Z ✖ [6656/6658] Building DSDFormal.FormationL02
+2026-12-24T18:01:28.3762379Z trace: .> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib/lean:././.lake/packages/batteries/.lake/build/lib/lean:././.lake/packages/Qq/.lake/build/lib/lean:././.lake/packages/aesop/.lake/build/lib/lean:././.lake/packages/proofwidgets/.lake/build/lib/lean:././.lake/packages/importGraph/.lake/build/lib/lean:././.lake/packages/LeanSearchClient/.lake/build/lib/lean:././.lake/packages/plausible/.lake/build/lib/lean:././.lake/packages/mathlib/.lake/build/lib/lean:././.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.19.0/bin/lean ././././DSDFormal/FormationL02.lean -R ./././. -o ././.lake/build/lib/lean/DSDFormal/FormationL02.olean -i ././.lake/build/lib/lean/DSDFormal/FormationL02.ilean -c ././.lake/build/ir/DSDFormal/FormationL02.c --json
+2026-12-24T18:01:28.3764493Z warning: ././././DSDFormal/FormationL02.lean:49:8: unused variable `b1`
+2026-12-24T18:01:28.3764889Z note: this linter can be disabled with `set_option linter.unusedVariables false`
+2026-12-24T18:01:28.3765291Z warning: ././././DSDFormal/FormationL02.lean:49:11: unused variable `b2`
+2026-12-24T18:01:28.3765672Z note: this linter can be disabled with `set_option linter.unusedVariables false`
+2026-12-24T18:01:28.3766036Z error: ././././DSDFormal/FormationL02.lean:475:2: unsolved goals
+2026-12-24T18:01:28.3766299Z case refine_2
+2026-12-24T18:01:28.3766501Z ⊢ |1 / 2| ≤ 1
+2026-12-24T18:01:28.3766674Z error: Lean exited with code 1
+2026-12-24T18:01:28.3766886Z Some required builds logged failures:
+2026-12-24T18:01:28.3767109Z - DSDFormal.FormationL02
