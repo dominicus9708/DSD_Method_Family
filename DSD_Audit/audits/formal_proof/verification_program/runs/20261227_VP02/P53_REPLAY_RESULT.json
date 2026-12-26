@@ -1,0 +1,15 @@
+{
+  "schema": "dsd.pa.p53.finite-comparison-audit.v1",
+  "scope": "2 inputs; 1 kind; 1 prerequisite; values {0,1}; plus 2-kind label negative control",
+  "valid_models": 36,
+  "ordered_pairs": 1296,
+  "ordered_triples": 46656,
+  "strict_pairs": 66,
+  "first_stage_3_branches": 1092,
+  "first_stage_4_branches": 138,
+  "I4_equals_I5_for_every_pair": true,
+  "strict_isomorphism_symmetric_transitive": true,
+  "unindexed_value_set_collision_detected": true,
+  "zero_prerequisite_case": "PASS",
+  "general_set_theoretic_proof_certified": false
+}

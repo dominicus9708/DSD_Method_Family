@@ -26,3 +26,7 @@ Revision 2 adds recursive exact runtime type validation for the declared P23 Sta
 python DSD_Audit/audits/formal_proof/verification_program/runs/20261227_VP02/verify_p53_adapter_boundary_v2.py --output DSD_Audit/audits/formal_proof/verification_program/runs/20261227_VP02/VP02_RESULT_V2_REPLAY.json
 ```
 V2 result SHA-256 822f2a08ec8d950332a48410651b36f4e0e43cd7d93e514284347354a1f89754; script SHA-256 ffe166417d5d4afddf7c4a747aaed8a8a55a57516700a6aa2c61651773b1a9b4.
+
+## Retained P53 A-core comparison replay
+
+Ran original verify_p53_active_comparisons.py, Git blob d782a7510a61531398bb05c188cfc92e1f4167bd, against exact P53 A-working TeX blob e863eeced17c4a5a8a21f75432d5aedf51879ffd (both locally git-hash-object matched). Python 3.12.16. 36 models, 1,296 ordered pairs, 46,656 ordered triples; 66 strict, 1,092 Stage-3 branches, 138 Stage-4 branches. I4=I5, symmetry/transitivity, indexed-label negative control and zero-prerequisite guard pass; agrees with P53_INDEXED_COMPARISON_EVIDENCE_LEDGER.json blob 4605dbc73d1cf9651ae859e999b93d14b83838b9. P53_REPLAY_RESULT.json SHA-256 aefa705a68c6f25966890a85515fd358361345874317ff3965eac16e18445308. This is independent from the VP02 adapter regression and does not certify full P53 or the present property paper.
