@@ -12,3 +12,4 @@ import DSDFormal.FormationB05
 import DSDFormal.FormationB04
 import DSDFormal.FormationB06
 import DSDFormal.FormationB03
+import DSDFormal.FormationB07
