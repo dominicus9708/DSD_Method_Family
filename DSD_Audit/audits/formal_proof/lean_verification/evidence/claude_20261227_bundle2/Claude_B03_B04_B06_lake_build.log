@@ -1,0 +1,20 @@
+✔ [6653/6668] Built DSDFormal.FormationL03cRestriction
+✔ [6654/6668] Built DSDFormal.FormationL03Comparison
+✔ [6655/6668] Built DSDFormal.Formation
+✔ [6656/6668] Built DSDFormal.Property
+✔ [6657/6668] Built DSDFormal.FormationL01
+✔ [6658/6668] Built DSDFormal.FormationL02
+✔ [6659/6668] Built DSDFormal.FormationL03Maps
+✔ [6660/6668] Built DSDFormal.FormationB01
+✔ [6661/6668] Built DSDFormal.FormationB02
+✔ [6662/6668] Built DSDFormal.FormationB023
+✔ [6663/6668] Built DSDFormal.FormationB05
+✔ [6664/6668] Built DSDFormal.FormationB06
+✔ [6665/6668] Built DSDFormal.FormationB04
+✔ [6666/6668] Built DSDFormal.FormationB03
+✔ [6667/6668] Built DSDFormal
+Build completed successfully.
+
+real	0m59.154s
+user	1m14.089s
+sys	0m11.048s

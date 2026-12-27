@@ -9,3 +9,6 @@ import DSDFormal.FormationB01
 import DSDFormal.FormationB02
 import DSDFormal.FormationB023
 import DSDFormal.FormationB05
+import DSDFormal.FormationB04
+import DSDFormal.FormationB06
+import DSDFormal.FormationB03
