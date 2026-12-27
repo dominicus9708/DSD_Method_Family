@@ -1,0 +1,26 @@
+2026-12-27T06:04:37.6004120Z error: ././././DSDFormal/FormationB023.lean:203:10: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+2026-12-27T06:04:37.6005372Z   (fun G => Finset.map e.toEmbedding G) G
+2026-12-27T06:04:37.6005732Z case left.h.mp
+2026-12-27T06:04:37.6006135Z X Y : Type u
+2026-12-27T06:04:37.6006513Z e : X ≃ Y
+2026-12-27T06:04:37.6006762Z G H : Finset X
+2026-12-27T06:04:37.6007207Z he : (fun G => Finset.map e.toEmbedding G) G = (fun G => Finset.map e.toEmbedding G) H
+2026-12-27T06:04:37.6007666Z c : X
+2026-12-27T06:04:37.6007964Z hc : c ∈ G
+2026-12-27T06:04:37.6008336Z hm : e c ∈ Finset.map e.toEmbedding G
+2026-12-27T06:04:37.6008688Z ⊢ c ∈ H
+2026-12-27T06:04:37.6009907Z error: ././././DSDFormal/FormationB023.lean:209:10: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+2026-12-27T06:04:37.6010555Z   (fun G => Finset.map e.toEmbedding G) H
+2026-12-27T06:04:37.6010973Z case left.h.mpr
+2026-12-27T06:04:37.6011277Z X Y : Type u
+2026-12-27T06:04:37.6011578Z e : X ≃ Y
+2026-12-27T06:04:37.6011864Z G H : Finset X
+2026-12-27T06:04:37.6012261Z he : (fun G => Finset.map e.toEmbedding G) G = (fun G => Finset.map e.toEmbedding G) H
+2026-12-27T06:04:37.6012717Z c : X
+2026-12-27T06:04:37.6013031Z hc : c ∈ H
+2026-12-27T06:04:37.6013493Z hm : e c ∈ Finset.map e.toEmbedding H
+2026-12-27T06:04:37.6013856Z ⊢ c ∈ G
+2026-12-27T06:04:37.6014148Z error: Lean exited with code 1
+2026-12-27T06:04:37.6014813Z Some required builds logged failures:
+2026-12-27T06:04:37.6015236Z - DSDFormal.FormationB023
+2026-12-27T06:04:37.6152828Z ##[error]Process completed with exit code 1.

@@ -1,6 +1,6 @@
 # B02.2–B02.3 — cross-kind strict transport and linear terms
 
-Status: CANDIDATE / KERNEL_RUN_PENDING / CLAUDE_REVIEW_PENDING.
+Status: KERNEL_CHECKED_FRAGMENT / CLAUDE_REVIEW_PENDING.
 Pinned EN V2 SHA256: 9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7.
 Prior B02.1 evidence: b5b87b321789865de8f5f37ce44b5b472b8d0db8.
 
@@ -33,4 +33,13 @@ OPEN: arbitrary nonbijective forward maps/embedding with different K/V, identity
 Expected 193 old registrations + 15 new = 208. Actual success only after strict kernel and dependency gate. Preserve failures.
 
 ## Candidate attempt 1
-Commit `230bf329d51eb30362d76b41a3fa42087466e582`, PR run 52066289242 job 160990531346: build FAIL, two rewrite errors in finite_family_bijective, lambda application not exposed as Finset.map. No mathematical changes, hypotheses or theorem statements changed; normalize the equality hypothesis before rewriting. See evidence/B023_attempt1_failure.txt. Push counterpart separately tracked. Attempt 2 remains KERNEL_RUN_PENDING.
+Commit `230bf329d51eb30362d76b41a3fa42087466e582`, PR run 52066289242 job 160990531346: build FAIL, two rewrite errors in finite_family_bijective, lambda application not exposed as Finset.map. No mathematical changes, hypotheses or theorem statements changed; normalize the equality hypothesis before rewriting. See evidence/B023_attempt1_failure.txt. Push counterpart separately tracked. Attempt 2 actual kernel PASS (see below).
+
+## Actual executed results
+Tested source commit 4b8248af050c545b6fccd3e59a54520e548f2c4e; module exact Git readback and source SHA256 0387edb0fefd387b702f71774529bc7b03fd4f7d591589b22c5d30c6c13dd2da.
+- Push 52066530255/job 160991315040 SUCCESS; PR 52066536932/job 160991334303 SUCCESS. 10 strict modules, Audit.lean and check_axioms.py gate passed. Two actual direct job logs retrieved. 208 dependency lines byte-identical; prior 193 exact prefix, 15 new names in registration order. No nonstandard dependencies.
+- Report SHA256 b8ca058f5aa09be4d319adf8c9e4638ff6f028afebefec23cfbc3b747464e46d. Counts total: none 69 / propext 11 / propext+Quot.sound 37 / standard three 91. New: none 0 / propext 1 / propext+Quot.sound 2 / standard three 12. Counts are registrations, not paper theorems.
+- Both first runs failed with the same two rewrite errors; preserve PR and push excerpts. Artifact metadata obtained (two different ZIP digests); ZIP bytes not retrieved/compared. Direct report comparison, not artifact-level equality.
+- Related independent finite controls VP05 commit 4d6e88a53eb5b5e13ce494e6d004aca7202792e7: first graph reflection counterexample when fibre surjectivity removed; 258 assignment pairs and 16 toy families (E9 mutation 8 failures).
+- Source correspondence: A original 182-row snapshot remains immutable; B02.1 11 and B023 15 are supplemental. Cor 6.12 admitted and finite-family bijections plus linear sum equality are proved under explicit typed hypotheses. Def 6.10 E5–E8 derivation strengthened, Prop 6.11 only E5 recovery and strict fragment, not bidirectional full-equivalence theorem. No formerly zero-pointer row declared closed by these results; all 80 reverse records retain previous status pending integrated source review.
+- Claude handoff: build/test exact commit 4b8248af050c545b6fccd3e59a54520e548f2c4e; reproduce 208-line report, review E1 active_exact/anchors, kind fibre dependent projection and E5 recovery, E7 exact status, E9 definition and finite-family map. Independently rerun VP05. Then propose proof obligations for Def 6.10/Prop 6.11 full equivalence, Thm 6.14, stages and §7; preserve any source mismatches. No V2 / main changes.
