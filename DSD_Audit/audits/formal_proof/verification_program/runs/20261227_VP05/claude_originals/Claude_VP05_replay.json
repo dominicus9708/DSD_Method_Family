@@ -1,0 +1,72 @@
+{
+  "assignment_domains": {
+    "bounds": {
+      "all_option_assignment_pairs": true,
+      "source_sizes": [
+        1,
+        2,
+        3
+      ],
+      "target_sizes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zero_preserving_injective_maps": true
+    },
+    "counts": {
+      "assignment_pairs": 258,
+      "graph_iff_pairs": 78,
+      "maps": 18,
+      "proper_injection_domain_failure": 20,
+      "proper_injection_graph_iff": 65,
+      "proper_injections": 14,
+      "surjective_domain_failure": 0,
+      "surjective_graph_iff": 13,
+      "surjective_maps": 4
+    },
+    "first_counterexample": {
+      "domain_iff": false,
+      "graph_iff": true,
+      "source_assignment": null,
+      "source_size": 1,
+      "target_assignment": 1,
+      "target_size": 2,
+      "value_map": [
+        0
+      ]
+    }
+  },
+  "cross_kind_control": {
+    "J": "Q^2 -> Q^2; (x,y) -> (x+y,x-y); determinant -2",
+    "admitted_source": 4,
+    "admitted_target": 4,
+    "candidate_source": 40,
+    "candidate_target": 40,
+    "family_composite_failures": 0,
+    "finite_families_checked": 16,
+    "mutated_E9_family_failures": 8,
+    "scope": "finite primitive-coordinate toy, not full anchored FAS model",
+    "source_fibre_cardinalities": [
+      2,
+      3
+    ],
+    "source_kind_names": [
+      "flag",
+      "temp"
+    ],
+    "target_kind_names": [
+      "alpha",
+      "beta"
+    ]
+  },
+  "locators": [
+    "Def 6.10 E5/E6",
+    "Prop 6.11",
+    "Cor 6.12 E9"
+  ],
+  "obligation": "VP05/C-02 and B02.2/3 finite control",
+  "source": "FAS_EN_EDITORIAL_V2.tex",
+  "source_sha256": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7"
+}

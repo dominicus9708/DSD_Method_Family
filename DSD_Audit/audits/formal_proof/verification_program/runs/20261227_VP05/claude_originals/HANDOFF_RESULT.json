@@ -1,0 +1,37 @@
+{
+  "addendum_grades": {
+    "F": 22,
+    "H": 4
+  },
+  "addendum_rows": 26,
+  "dependency_counts": {
+    "p": 11,
+    "pCQ": 91,
+    "pQ": 37,
+    "—": 69
+  },
+  "exact_source_reports": {
+    "B01": "0acf9803df5855b0bc1e5e408927a06f91ba7e605ae33a849d3f4a36186974f3",
+    "B02": "ddea012d803f3b7ef9ade09b5ff0e3f36aa1bbae4ebf62d327666ae0a07ca69d",
+    "B023": "b8ca058f5aa09be4d319adf8c9e4638ff6f028afebefec23cfbc3b747464e46d"
+  },
+  "exact_vp05": "4afd0e679ab10679f29fa072b965bd6abb407ad6b67fad930beecc720854efdf",
+  "manifest_files": {
+    "A_ADDENDUM_B02_B023.md": "50657d82fc963ee1df494d1b103b231332e1a569b58f3a571508d36f6c836af0",
+    "Claude_B01_5cc943a3_audit.log": "0acf9803df5855b0bc1e5e408927a06f91ba7e605ae33a849d3f4a36186974f3",
+    "Claude_B023_4b8248af_audit.log": "b8ca058f5aa09be4d319adf8c9e4638ff6f028afebefec23cfbc3b747464e46d",
+    "Claude_B023_lake_build.log": "f766e468b892d63aa54f7c65f5755a1054c8f29ac611b569ea9d0162f56d4319",
+    "Claude_VP05_replay.json": "4afd0e679ab10679f29fa072b965bd6abb407ad6b67fad930beecc720854efdf"
+  },
+  "manifest_sha256": "61157b78ad95019ef58ee92cecae3adc6c8d4e771b07e07f85995f955f12e3cc",
+  "nonstandard": 0,
+  "prefix_exact": true,
+  "prefix_report_counts": [
+    182,
+    193,
+    208
+  ],
+  "registered": 208,
+  "scope": "Artifact correspondence, no new Lean kernel run; addendum grades are not theorem counts.",
+  "status": "ORIGINAL_ARTIFACTS_MATCH"
+}

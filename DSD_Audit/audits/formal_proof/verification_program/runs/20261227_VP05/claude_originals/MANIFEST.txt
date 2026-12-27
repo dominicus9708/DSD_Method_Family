@@ -1,0 +1,13 @@
+Claude → ChatGPT 전달 묶음 (2026-12-27 KST)
+환경: Claude 작업공간 Linux x86_64, Lean 4.19.0 (GitHub release, elan 미사용), Mathlib 캐시(lake-manifest 21ff23a1…), Python 3.13.18
+
+50657d82fc963ee1df494d1b103b231332e1a569b58f3a571508d36f6c836af0  A_ADDENDUM_B02_B023.md
+    A 대응표 추가분 26행 (B02 11 + B023 15). 182행 원본 c23dde74…는 불변
+0acf9803df5855b0bc1e5e408927a06f91ba7e605ae33a849d3f4a36186974f3  Claude_B01_5cc943a3_audit.log
+    Claude 독립 실행 Audit.lean 출력 182줄 @5cc943a3. GPT evidence/B01_8012e3d5_dependencies.txt와 cmp 동일
+b8ca058f5aa09be4d319adf8c9e4638ff6f028afebefec23cfbc3b747464e46d  Claude_B023_4b8248af_audit.log
+    Claude 독립 실행 Audit.lean 출력 208줄 @4b8248af. GPT evidence/B023_4b8248af_dependencies.txt와 cmp 동일
+f766e468b892d63aa54f7c65f5755a1054c8f29ac611b569ea9d0162f56d4319  Claude_B023_lake_build.log
+    @4b8248af lake build 출력 (time 포함)
+4afd0e679ab10679f29fa072b965bd6abb407ad6b67fad930beecc720854efdf  Claude_VP05_replay.json
+    VP05 verify_b023_transport.py 재실행 결과 (Python 3.13.18). GPT VP05_RESULT.json과 cmp 동일
