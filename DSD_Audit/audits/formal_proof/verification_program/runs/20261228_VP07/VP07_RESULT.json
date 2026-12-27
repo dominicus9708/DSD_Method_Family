@@ -1,0 +1,483 @@
+{
+  "actual_inverse_checks": 18800,
+  "actual_strict_conjugate_checks": 18800,
+  "arbitrary_F3_term_functions": 27,
+  "obligation": "VP07 B052 finite transport",
+  "pairs": {
+    "stage0": {
+      "branch": 0,
+      "conjugated_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conjugated_reverse_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reverse_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "stage1": {
+      "branch": 1,
+      "conjugated_counts": [
+        216,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conjugated_reverse_counts": [
+        216,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        216,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reverse_counts": [
+        216,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "stage2": {
+      "branch": 2,
+      "conjugated_counts": [
+        216,
+        216,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conjugated_reverse_counts": [
+        216,
+        216,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        216,
+        216,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reverse_counts": [
+        216,
+        216,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "stage3": {
+      "branch": 3,
+      "conjugated_counts": [
+        216,
+        216,
+        216,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conjugated_reverse_counts": [
+        216,
+        216,
+        216,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        216,
+        216,
+        216,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reverse_counts": [
+        216,
+        216,
+        216,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "stage5_graph": {
+      "branch": 5,
+      "conjugated_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "conjugated_reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ]
+    },
+    "stage5_presence": {
+      "branch": 5,
+      "conjugated_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "conjugated_reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ]
+    },
+    "stage5_size": {
+      "branch": 5,
+      "conjugated_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "conjugated_reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ]
+    },
+    "stage5_threshold": {
+      "branch": 5,
+      "conjugated_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "conjugated_reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ],
+      "reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        0,
+        0,
+        0
+      ]
+    },
+    "stage6": {
+      "branch": 6,
+      "conjugated_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        0,
+        0
+      ],
+      "conjugated_reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        0,
+        0
+      ],
+      "counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        0,
+        0
+      ],
+      "reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        0,
+        0
+      ]
+    },
+    "stage7": {
+      "branch": 7,
+      "conjugated_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        108,
+        0
+      ],
+      "conjugated_reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        108,
+        0
+      ],
+      "counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        108,
+        0
+      ],
+      "reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        108,
+        0
+      ]
+    },
+    "strict": {
+      "branch": null,
+      "conjugated_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        108,
+        4
+      ],
+      "conjugated_reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        108,
+        4
+      ],
+      "counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        108,
+        4
+      ],
+      "reverse_counts": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        108,
+        108,
+        4
+      ]
+    }
+  },
+  "scope": "finite two-kind control, not general theorem",
+  "source_sha256": "863997c3c07e139bd5694e914d791a689eb98a0f76cf1c663ee2f2d8b86f8f54"
+}
