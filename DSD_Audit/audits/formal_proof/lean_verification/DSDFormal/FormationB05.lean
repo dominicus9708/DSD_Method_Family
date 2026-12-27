@@ -92,6 +92,25 @@ def StageSix (θ : Comparison A B W W') : Prop :=
     B.input.anchored.base.role (θ.index.cfg p) (θ.index.mat a)
       (θ.index.kind k) (θ.index.roleMap r)
 
+theorem stage_zero_of_strict {θ : Comparison A B W W'}
+    (h : StrictCoordinates A B θ.index) : StageZero θ :=
+  ⟨h.relation,h.annotation,h.exprAnchor,h.exprAnchorReflect,h.cfgAnchor,h.cfgAnchorReflect⟩
+
+theorem stage_four_of_strict {θ : Comparison A B W W'}
+    (h : StrictCoordinates A B θ.index) : StageFour θ := by
+  refine ⟨B023.psi_iff h,?_⟩
+  ext y
+  constructor
+  · rintro ⟨p,hp,rfl⟩
+    exact (B023.psi_iff h p).mp hp
+  · intro hy
+    obtain ⟨p,rfl⟩ := θ.index.cfg.surjective y
+    exact ⟨p,(B023.psi_iff h p).mpr hy,rfl⟩
+
+theorem stage_five_of_strict {θ : Comparison A B W W'}
+    (h : StrictCoordinates A B θ.index) : StageFive θ :=
+  ⟨B023.assignment_domain_iff h,h.graph,B023.size_presence_iff h,h.sizeForward⟩
+
 variable (𝕜 : Type u) [Field 𝕜]
 variable [AddCommGroup W] [Module 𝕜 W] [AddCommGroup W'] [Module 𝕜 W']
 variable (T : Admitted A.input.anchored.base → W)
@@ -149,11 +168,23 @@ theorem early_term_irrelevant (θ : Comparison A B W W') (g : W → W')
   change Requirements 𝕜 T T' θ k ↔ Requirements 𝕜 T T' (θ.withTerm g) k
   constructor
   · intro h
-    exact ⟨h.base,h.one,h.two,h.three,h.four,h.five,h.six,
-      fun hn => False.elim (Nat.not_lt_of_ge hn hk)⟩
+    exact ⟨⟨h.base.relation,h.base.annotation,h.base.exprAnchor,h.base.exprAnchorReflect,
+        h.base.cfgAnchor,h.base.cfgAnchorReflect⟩,
+      fun n => ⟨(h.one n).exprAdm,(h.one n).exprDes⟩,
+      h.two,
+      fun n => ⟨(h.three n).realization,(h.three n).cfgAdm,(h.three n).coherent,(h.three n).boundary⟩,
+      fun n => ⟨(h.four n).psi,(h.four n).cfgClass⟩,
+      fun n => ⟨(h.five n).domain,(h.five n).graph,(h.five n).sizePresence,(h.five n).sizeForward⟩,
+      h.six,fun hn => False.elim (Nat.not_lt_of_ge hn hk)⟩
   · intro h
-    exact ⟨h.base,h.one,h.two,h.three,h.four,h.five,h.six,
-      fun hn => False.elim (Nat.not_lt_of_ge hn hk)⟩
+    exact ⟨⟨h.base.relation,h.base.annotation,h.base.exprAnchor,h.base.exprAnchorReflect,
+        h.base.cfgAnchor,h.base.cfgAnchorReflect⟩,
+      fun n => ⟨(h.one n).exprAdm,(h.one n).exprDes⟩,
+      h.two,
+      fun n => ⟨(h.three n).realization,(h.three n).cfgAdm,(h.three n).coherent,(h.three n).boundary⟩,
+      fun n => ⟨(h.four n).psi,(h.four n).cfgClass⟩,
+      fun n => ⟨(h.five n).domain,(h.five n).graph,(h.five n).sizePresence,(h.five n).sizeForward⟩,
+      h.six,fun hn => False.elim (Nat.not_lt_of_ge hn hk)⟩
 
 theorem coordinates_of_requirements {θ : Comparison A B W W'} {k : Fin 8}
     (h : Requirements 𝕜 T T' θ k) (hk : 6 ≤ k.val) :
@@ -167,25 +198,6 @@ theorem coordinates_of_requirements {θ : Comparison A B W W'} {k : Fin 8}
     h.base.cfgAnchor,h.base.cfgAnchorReflect,h1.exprAdm,h1.exprDes,h2,h3.realization,
     h3.cfgAdm,h3.coherent,h3.boundary,h5.graph,θ.zero,h5.sizeForward,
     fun k => (h5.sizePresence k).mpr,h6⟩
-
-theorem stage_zero_of_strict {θ : Comparison A B W W'}
-    (h : StrictCoordinates A B θ.index) : StageZero θ :=
-  ⟨h.relation,h.annotation,h.exprAnchor,h.exprAnchorReflect,h.cfgAnchor,h.cfgAnchorReflect⟩
-
-theorem stage_four_of_strict {θ : Comparison A B W W'}
-    (h : StrictCoordinates A B θ.index) : StageFour θ := by
-  refine ⟨B023.psi_iff h,?_⟩
-  ext y
-  constructor
-  · rintro ⟨p,hp,rfl⟩
-    exact (B023.psi_iff h p).mp hp
-  · intro hy
-    obtain ⟨p,rfl⟩ := θ.index.cfg.surjective y
-    exact ⟨p,(B023.psi_iff h p).mpr hy,rfl⟩
-
-theorem stage_five_of_strict {θ : Comparison A B W W'}
-    (h : StrictCoordinates A B θ.index) : StageFive θ :=
-  ⟨B023.assignment_domain_iff h,h.graph,B023.size_presence_iff h,h.sizeForward⟩
 
 /- StrictWitness is defined separately from I_7, via B023 coordinates
    and actual LinearEquiv + E9. B04 may use the same data. -/
