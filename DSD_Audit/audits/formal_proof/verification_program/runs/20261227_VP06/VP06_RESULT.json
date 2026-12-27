@@ -1,0 +1,314 @@
+{
+  "arbitrary_term_functions": 27,
+  "field": "F3",
+  "linear_term_equivalences": 2,
+  "obligation": "VP06 B05.1 staged finite controls",
+  "pairs": {
+    "stage0": {
+      "forward": {
+        "I3_I4_equal": true,
+        "branch": 0,
+        "comparison_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 2
+      },
+      "reverse": {
+        "I3_I4_equal": true,
+        "branch": 0,
+        "comparison_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 2
+      }
+    },
+    "stage1": {
+      "forward": {
+        "I3_I4_equal": true,
+        "branch": 1,
+        "comparison_counts": [
+          54,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 0
+      },
+      "reverse": {
+        "I3_I4_equal": true,
+        "branch": 1,
+        "comparison_counts": [
+          54,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 0,
+        "target_channels": 2
+      }
+    },
+    "stage2": {
+      "forward": {
+        "I3_I4_equal": true,
+        "branch": 2,
+        "comparison_counts": [
+          108,
+          108,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 2
+      },
+      "reverse": {
+        "I3_I4_equal": true,
+        "branch": 2,
+        "comparison_counts": [
+          108,
+          108,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 2
+      }
+    },
+    "stage3": {
+      "forward": {
+        "I3_I4_equal": true,
+        "branch": 3,
+        "comparison_counts": [
+          54,
+          54,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 0
+      },
+      "reverse": {
+        "I3_I4_equal": true,
+        "branch": 3,
+        "comparison_counts": [
+          54,
+          54,
+          54,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 0,
+        "target_channels": 2
+      }
+    },
+    "stage5": {
+      "forward": {
+        "I3_I4_equal": true,
+        "branch": 5,
+        "comparison_counts": [
+          54,
+          54,
+          54,
+          54,
+          54,
+          0,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 2
+      },
+      "reverse": {
+        "I3_I4_equal": true,
+        "branch": 5,
+        "comparison_counts": [
+          54,
+          54,
+          54,
+          54,
+          54,
+          0,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 2
+      }
+    },
+    "stage6": {
+      "forward": {
+        "I3_I4_equal": true,
+        "branch": 6,
+        "comparison_counts": [
+          54,
+          54,
+          54,
+          54,
+          54,
+          54,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 1
+      },
+      "reverse": {
+        "I3_I4_equal": true,
+        "branch": 6,
+        "comparison_counts": [
+          54,
+          54,
+          54,
+          54,
+          54,
+          54,
+          0,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 1,
+        "target_channels": 2
+      }
+    },
+    "stage7": {
+      "forward": {
+        "I3_I4_equal": true,
+        "branch": 7,
+        "comparison_counts": [
+          54,
+          54,
+          54,
+          54,
+          54,
+          54,
+          54,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 2
+      },
+      "reverse": {
+        "I3_I4_equal": true,
+        "branch": 7,
+        "comparison_counts": [
+          54,
+          54,
+          54,
+          54,
+          54,
+          54,
+          54,
+          0
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 2
+      }
+    },
+    "strict": {
+      "forward": {
+        "I3_I4_equal": true,
+        "branch": null,
+        "comparison_counts": [
+          54,
+          54,
+          54,
+          54,
+          54,
+          54,
+          54,
+          2
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 2
+      },
+      "reverse": {
+        "I3_I4_equal": true,
+        "branch": null,
+        "comparison_counts": [
+          54,
+          54,
+          54,
+          54,
+          54,
+          54,
+          54,
+          2
+        ],
+        "early_term_independence": true,
+        "nested": true,
+        "source_channels": 2,
+        "target_channels": 2
+      }
+    }
+  },
+  "scope": "finite typed controls, no general theorem or B03 Lean witness claim",
+  "source_sha256": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7"
+}
