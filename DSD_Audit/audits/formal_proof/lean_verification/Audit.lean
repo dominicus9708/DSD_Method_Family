@@ -221,3 +221,18 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B023.admitted_family_bijective
 #print axioms DSDFormal.Formation.B023.linear_composite_transport
 #print axioms DSDFormal.Formation.B023.graph_iff_without_surjectivity_not_domain
+
+#print axioms DSDFormal.Formation.B05.stage_zero_iff
+#print axioms DSDFormal.Formation.B05.nested
+#print axioms DSDFormal.Formation.B05.early_term_irrelevant
+#print axioms DSDFormal.Formation.B05.coordinates_of_requirements
+#print axioms DSDFormal.Formation.B05.stage_zero_of_strict
+#print axioms DSDFormal.Formation.B05.stage_four_of_strict
+#print axioms DSDFormal.Formation.B05.stage_five_of_strict
+#print axioms DSDFormal.Formation.B05.stage_seven_iff_strict
+#print axioms DSDFormal.Formation.B05.strict_nonempty_iff
+#print axioms DSDFormal.Formation.B05.final_empty_iff_not_strict
+#print axioms DSDFormal.Formation.B05.first_branch_exists_unique
+#print axioms DSDFormal.Formation.B05.branch_excludes_strict
+#print axioms DSDFormal.Formation.B05.branch_exists_iff_not_strict
+#print axioms DSDFormal.Formation.B05.branch_zero_iff
