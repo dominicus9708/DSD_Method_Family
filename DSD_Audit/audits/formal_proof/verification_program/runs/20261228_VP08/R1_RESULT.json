@@ -1,0 +1,50 @@
+{
+  "counterexamples": {
+    "without_forward": {
+      "a": [
+        null,
+        0
+      ],
+      "b": [
+        null,
+        1,
+        null
+      ],
+      "conditions": {
+        "forward": false,
+        "image_equal": true,
+        "injective": true,
+        "reflect": false
+      },
+      "f": [
+        0,
+        1
+      ]
+    },
+    "without_injectivity": {
+      "a": [
+        null,
+        0
+      ],
+      "b": [
+        0,
+        null,
+        null
+      ],
+      "conditions": {
+        "forward": true,
+        "image_equal": true,
+        "injective": false,
+        "reflect": false
+      },
+      "f": [
+        0,
+        0
+      ]
+    }
+  },
+  "equivalence_failures": 0,
+  "premises_met": 450,
+  "scope": "2 source materials, 3 target materials, optional 2 labels; finite evidence only",
+  "total": 2187
+}
