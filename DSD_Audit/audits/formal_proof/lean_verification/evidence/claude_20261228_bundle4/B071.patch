@@ -1,0 +1,172 @@
+From 128fec0ad9549ca63d52ff6bd505c8ba9e5da55d Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 28 Dec 2026 05:14:09 +0900
+Subject: [PATCH] Claude draft B071: Def 6.4 (R1) form equivalence, full
+ embedding with injective J, Thm 6.5 identity/composition, zero-term control
+ (6 reports, 326->332)
+
+---
+ .github/workflows/dsd_lean_formal_audit.yml   |   1 +
+ .../formal_proof/lean_verification/Audit.lean |   7 ++
+ .../lean_verification/DSDFormal.lean          |   1 +
+ .../DSDFormal/FormationB071.lean              | 112 ++++++++++++++++++
+ 4 files changed, 121 insertions(+)
+ create mode 100644 DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB071.lean
+
+diff --git a/.github/workflows/dsd_lean_formal_audit.yml b/.github/workflows/dsd_lean_formal_audit.yml
+index 23a34e8e..7be8fc7f 100644
+--- a/.github/workflows/dsd_lean_formal_audit.yml
++++ b/.github/workflows/dsd_lean_formal_audit.yml
+@@ -58,6 +58,7 @@ jobs:
+           lake env lean -DwarningAsError=true DSDFormal/FormationB03.lean
+           lake env lean -DwarningAsError=true DSDFormal/FormationB07.lean
+           lake env lean -DwarningAsError=true DSDFormal/FormationB052.lean
++          lake env lean -DwarningAsError=true DSDFormal/FormationB071.lean
+           lake env lean -DwarningAsError=true Audit.lean | tee lean-audit.log
+           python3 check_axioms.py lean-audit.log
+       - uses: actions/upload-artifact@v4
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean b/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean
+index 422ec526..8f44bfab 100644
+--- a/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean
++++ b/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean
+@@ -346,3 +346,10 @@ import DSDFormal.FormationL03cRestriction
+ #print axioms DSDFormal.Formation.B052.branch_index_symm
+ #print axioms DSDFormal.Formation.B052.branch_defined_strict_invariant
+ #print axioms DSDFormal.Formation.B052.branch_index_strict_invariant
++
++#print axioms DSDFormal.Formation.B071.reflect_of_image_eq
++#print axioms DSDFormal.Formation.B071.image_eq_iff_reflect
++#print axioms DSDFormal.Formation.B071.full_embedding_id
++#print axioms DSDFormal.Formation.B071.full_embedding_comp
++#print axioms DSDFormal.Formation.B071.full_embedding_composite
++#print axioms DSDFormal.Formation.B071.zero_term_control
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean
+index 1075a9bf..373c1a73 100644
+--- a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean
++++ b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean
+@@ -14,3 +14,4 @@ import DSDFormal.FormationB06
+ import DSDFormal.FormationB03
+ import DSDFormal.FormationB07
+ import DSDFormal.FormationB052
++import DSDFormal.FormationB071
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB071.lean b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB071.lean
+new file mode 100644
+index 00000000..2a05c28b
+--- /dev/null
++++ b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB071.lean
+@@ -0,0 +1,112 @@
++import DSDFormal.FormationB07
++
++/- B07.1a (Claude draft): two B07 follow-up obligations recorded by GPT.
++   (1) Def 6.4 (R1) converse: the source image-equality form, together with
++       forward anchors and injective f_M, gives the anchor-reflection field
++       used by B07.EmbeddingCoordinates. With B07.embedding_expr_material this
++       makes the two (R1) forms equivalent under (F1) + injectivity.
++   (2) Full Def 6.4 embedding with term data: coordinates + an injective
++       𝕜-linear J satisfying (F6); identity and composition (Thm 6.5).
++       Without injectivity of J the identity coordinates with T = 0 and
++       J = 0 satisfy (F6), so the hypothesis cannot be dropped.
++   Typed common-S/Sig fragment. -/
++namespace DSDFormal.Formation.B071
++
++universe u
++noncomputable section
++open L01 L02 B02 B023 B07
++
++section R1
++
++variable {M M' S : Type u}
++
++/- (R1) image-equality form ⇒ anchor reflection, given forward anchors and
++   injectivity of the material map. -/
++theorem reflect_of_image_eq (f : M → M') (hf : Function.Injective f)
++    (a : M → Option S) (b : M' → Option S) (hfw : AnchorForward f a b)
++    (himg : f '' anchorDomain a = anchorDomain b ∩ Set.range f) : AnchorReflect f a b := by
++  intro x s hs
++  have hmem : f x ∈ anchorDomain b ∩ Set.range f := ⟨⟨s,hs⟩,x,rfl⟩
++  rw [← himg] at hmem
++  obtain ⟨y,⟨t,ht⟩,hyx⟩ := hmem
++  have hy : y = x := hf hyx
++  subst hy
++  have h2 := hfw y t ht
++  rw [hs] at h2
++  cases h2
++  exact ht
++
++/- The two forms of (R1) are equivalent under (F1) and injectivity. -/
++theorem image_eq_iff_reflect (f : M → M') (hf : Function.Injective f)
++    (a : M → Option S) (b : M' → Option S) (hfw : AnchorForward f a b) :
++    f '' anchorDomain a = anchorDomain b ∩ Set.range f ↔ AnchorReflect f a b := by
++  refine ⟨reflect_of_image_eq f hf a b hfw,?_⟩
++  intro hr
++  ext y
++  constructor
++  · rintro ⟨x,⟨s,hs⟩,rfl⟩
++    exact ⟨⟨s,hfw x s hs⟩,x,rfl⟩
++  · rintro ⟨⟨s,hs⟩,x,rfl⟩
++    exact ⟨x,⟨s,hr x s hs⟩,rfl⟩
++
++end R1
++
++section Full
++
++variable {E M P K R E' M' P' K' R' E'' M'' P'' K'' R'' S : Type u}
++variable {V : K → Type u} {V' : K' → Type u} {V'' : K'' → Type u}
++variable {Sig : MaterialSignature.{u}}
++variable {A : FixedInput E M P K R S V Sig}
++variable {B : FixedInput E' M' P' K' R' S V' Sig}
++variable {C : FixedInput E'' M'' P'' K'' R'' S V'' Sig}
++variable (𝕜 : Type u) [Field 𝕜] {W W' W'' : Type u}
++variable [AddCommGroup W] [Module 𝕜 W] [AddCommGroup W'] [Module 𝕜 W']
++variable [AddCommGroup W''] [Module 𝕜 W'']
++
++/- Def 6.4 in full: coordinates, injective 𝕜-linear J and (F6). -/
++def FullEmbedding (A : FixedInput E M P K R S V Sig) (B : FixedInput E' M' P' K' R' S V' Sig)
++    (T : Admitted A.input.anchored.base → W) (T' : Admitted B.input.anchored.base → W')
++    (f : DepMap E M P K R E' M' P' K' R' V V') (J : W →ₗ[𝕜] W') : Prop :=
++  ∃ h : EmbeddingCoordinates A B f, Function.Injective J ∧ TermCompatible h.forward J T T'
++
++theorem full_embedding_id (T : Admitted A.input.anchored.base → W) :
++    FullEmbedding 𝕜 A A T T DepMap.idMap LinearMap.id :=
++  ⟨embedding_id,Function.injective_id,term_id T⟩
++
++theorem full_embedding_comp {T : Admitted A.input.anchored.base → W}
++    {T' : Admitted B.input.anchored.base → W'} {T'' : Admitted C.input.anchored.base → W''}
++    {f : DepMap E M P K R E' M' P' K' R' V V'}
++    {g : DepMap E' M' P' K' R' E'' M'' P'' K'' R'' V' V''}
++    {J : W →ₗ[𝕜] W'} {J' : W' →ₗ[𝕜] W''}
++    (h1 : FullEmbedding 𝕜 A B T T' f J) (h2 : FullEmbedding 𝕜 B C T' T'' g J') :
++    FullEmbedding 𝕜 A C T T'' (f.comp g) (J'.comp J) := by
++  obtain ⟨hf,hJ,ht⟩ := h1
++  obtain ⟨hg,hJ',ht'⟩ := h2
++  exact ⟨embedding_comp hf hg,hJ'.comp hJ,term_comp ht ht'⟩
++
++/- Thm 6.8 composite statement for a full embedding. -/
++theorem full_embedding_composite {T : Admitted A.input.anchored.base → W}
++    {T' : Admitted B.input.anchored.base → W'} {f : DepMap E M P K R E' M' P' K' R' V V'}
++    {J : W →ₗ[𝕜] W'} (h : FullEmbedding 𝕜 A B T T' f J)
++    (G : Finset (Admitted A.input.anchored.base)) :
++    ∃ e : Admitted A.input.anchored.base ↪ Admitted B.input.anchored.base,
++      J (Formation.compose A.input.anchored.base T G) =
++        Formation.compose B.input.anchored.base T' (G.map e) := by
++  obtain ⟨hc,_,ht⟩ := h
++  exact ⟨_,embedding_composite hc J T T' ht G⟩
++
++/- Why the injectivity of J is a genuine hypothesis of Def 6.4: with
++   identity coordinates, zero terms and J = 0, (F6) holds although J is not
++   injective as soon as W is nontrivial. -/
++theorem zero_term_control [Nontrivial W] :
++    TermCompatible (forward_id (A := A)) (0 : W →ₗ[𝕜] W) (fun _ => 0) (fun _ => 0) ∧
++      ¬ Function.Injective (0 : W →ₗ[𝕜] W) := by
++  refine ⟨fun _ => rfl,?_⟩
++  intro hinj
++  obtain ⟨x,y,hxy⟩ := exists_pair_ne W
++  exact hxy (hinj (by simp))
++
++end Full
++
++end
++end DSDFormal.Formation.B071
+-- 
+2.43.0
+

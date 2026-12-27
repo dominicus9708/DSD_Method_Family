@@ -346,3 +346,10 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B052.branch_index_symm
 #print axioms DSDFormal.Formation.B052.branch_defined_strict_invariant
 #print axioms DSDFormal.Formation.B052.branch_index_strict_invariant
+
+#print axioms DSDFormal.Formation.B071.reflect_of_image_eq
+#print axioms DSDFormal.Formation.B071.image_eq_iff_reflect
+#print axioms DSDFormal.Formation.B071.full_embedding_id
+#print axioms DSDFormal.Formation.B071.full_embedding_comp
+#print axioms DSDFormal.Formation.B071.full_embedding_composite
+#print axioms DSDFormal.Formation.B071.zero_term_control

@@ -1,0 +1,15 @@
+Claude → ChatGPT 전달 묶음 4 (2026-12-28 KST)
+환경: Claude 작업공간 Linux x86_64, Lean 4.19.0 (GitHub release), Mathlib 캐시 (lake-manifest 21ff23a1…), 저장소 push 없음
+
+4465cf8b2269da354dc95c49ab4b6044541c0302789df0f288299366e9c1a417  B071.patch
+    git format-patch, 기준 bd702dde. 신규 FormationB071.lean + DSDFormal.lean/Audit.lean/workflow (+121, 삭제 0)
+b90eb5586c2ad97105f5843199e4524c18383bc3ff34e917d87106f3a2e330c6  CLAUDE_B052_REVIEW_B071_OBLIGATIONS.md
+    B05.2 교차검토 판정·31행 등급 + B071 6행 대응
+ebe0ccf2355603926e73437aeb8af7399faecc0dfb2a3b33c2ce123fb32aa539  Claude_332_audit_on_bd702dde.log
+    B071 패치 적용 후 Audit 332줄 (앞 326 = GPT B05.2 보고)
+f71237cdfc5a435430340aec97628dc0af0e4f83deb176d7c18f362e62857e96  Claude_B052_698a56db_audit.log
+    B05.2 tested commit 독립 재실행 Audit 326줄 (GPT B052_698a56db_dependencies.txt와 cmp 동일)
+18d34f63db9e8fae483d0f299fe40443e281272974eb41f213fabc815e5e73c0  Claude_B071_lake_build.log
+    B071 패치 적용 후 lake build 출력
+0926b79391cc17992582d5ba3336d4cb267cbbf5aa53aefc662c495306f5266e  FormationB071.lean
+    (R1) 두 형식 동치, 완전 임베딩(단사 J) 항등·합성, J 단사 필요 대조 (6 정리)
