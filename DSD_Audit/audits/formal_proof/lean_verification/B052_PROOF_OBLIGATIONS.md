@@ -1,5 +1,5 @@
 # B05.2 candidate — Thm 6.19 actual stage comparison
-2026-12-28 KST; KERNEL_RUN_PENDING / CLAUDE_REVIEW_PENDING.
+2026-12-28 KST; KERNEL_PASS / CLAUDE_REVIEW_PENDING.
 V2 source SHA256 9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7.
 Previously verified 295 declarations (B07), prior evidence commit 79449ae8d6c47ab038bac9f96db5432e5436f78c.
 
@@ -11,7 +11,7 @@ Previously verified 295 declarations (B07), prior evidence commit 79449ae8d6c47a
 - empty_iff_of_nonempty_iff: helper.
 - first_branch_symm/strict_invariant + branch_defined/index consequences: Thm 6.19 actual FirstBranch, same definedness and same index.
 - Type interpretation common S, Sig, scalar field externally fixed; whole ZFC/open full descriptor encoding still OPEN.
-- Expected 295+31=326; no success asserted until CI. No V2/main modification.
+- Observed 295+31=326 in two independent CI runs; identical complete reports. No Lean warnings; GitHub Actions runner emitted Node deprecation warnings only. No V2/main modification.
 
 ## Preregistered declarations
 - DSDFormal.Formation.B052.reverse_zero
