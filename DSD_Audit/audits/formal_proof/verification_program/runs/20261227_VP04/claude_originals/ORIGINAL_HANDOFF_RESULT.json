@@ -1,0 +1,27 @@
+{
+  "Claude_D2_replay_sha256": "1695ca8fbf48e2c55239feb1c8fb48eecf1e31ecc4afbcdfcca32c73b7210468",
+  "D2_original_retains_historical_source_sha": "8856fc426941c0facc8dcf63e35e9a4630ebd0b05e5e25e4165c1e260d26b93a",
+  "D2_repeat_identical": true,
+  "GPT_fields_match": 21,
+  "all_declarations_order_and_dependencies_match": true,
+  "extra_D2_result_fields": [
+    "bc_computed_from_annotations",
+    "v2_exact_annotation_6_blocked_30_transmissive"
+  ],
+  "grade_counts": {
+    "C": 53,
+    "Cx": 22,
+    "F": 64,
+    "H": 7,
+    "P": 13,
+    "S": 23
+  },
+  "notion_snapshot_sha256": "6f5a64435a692d3b17c86232a3474563b69d964611cd639147c5fdb61cfbdfed",
+  "old_fields_match": 34,
+  "original_A_sha256": "c23dde74403bff4bf4ead340c5a7f9f0389a6ab661dec607d704673c7d4fa9dc",
+  "original_D2_sha256": "edad106e33fdf6841a7a81c27fcfb45c5c10e4ff4886803c663605c5f861e43f",
+  "original_vs_notion_locator_mismatches": [],
+  "original_vs_notion_note_format_differences": [],
+  "report_sha256": "0acf9803df5855b0bc1e5e408927a06f91ba7e605ae33a849d3f4a36186974f3",
+  "rows": 182
+}

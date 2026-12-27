@@ -1,0 +1,7 @@
+# Claude original handoff — 2026-12-27 KST
+
+Author supplied both original files. Preserve bytes under this directory, do not overwrite previous Notion snapshot or GPT independent checker. A SHA256 c23dde74403bff4bf4ead340c5a7f9f0389a6ab661dec607d704673c7d4fa9dc / D2 script SHA256 edad106e33fdf6841a7a81c27fcfb45c5c10e4ff4886803c663605c5f861e43f; both match Claude's reported hashes.
+
+A: 182 rows, names/order/dependencies match B01 report; normalized locators/grades/notes identical to previously saved Notion snapshot. 80 reverse rows/21 zero-link rows; prior corrections retained. Semantic review pending where indicated in VP04 ledger.
+
+D2: execute from this directory or pass an explicit output, e.g. `python -I verify_sec73_d2_V2exact_claude.py CLAUDE_D2_REPLAY.json`. Actual two executions byte identical, SHA256 1695ca8fbf48e2c55239feb1c8fb48eecf1e31ecc4afbcdfcca32c73b7210468 matches Claude report. 34 legacy fields identical (incl historical source hash), two additional V2 flags; 21 substantive overlapping fields of GPT independent V2 checker identical. The original script retains historical September PDF source hash and historical diagnostic fields, and some stage checks/counterfactual assignments are stipulated rather than all recomputed. Do not treat the old hash as V2 source lock or claim full model/formal certification. GPT independent checker separately pins V2 TeX hash and computes the identity record checks / counterfactual first branch. No original bytes changed. No manuscript or main changes.
