@@ -1,0 +1,87 @@
+{
+  "date_kst": "2026-12-27",
+  "tested_commit": "c93a62451d32d0b82b9d2ee768d2608697b77272",
+  "base_commit": "c85e187a624971297f9e9af1ab1242086b054677",
+  "source_sha256": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7",
+  "source_status": "V2_UNCHANGED",
+  "main_changed": false,
+  "original_files": 9,
+  "manifest_hash_checks": 8,
+  "patch_applied_exact": true,
+  "patched_lean_modules_match_separate_originals": 3,
+  "github_readback_exact_files": 15,
+  "B05_1": {
+    "status": "CLAUDE_INDEPENDENT_REPLAY_PASS / SOURCE_FIDELITY_ACCEPTED_TYPED_FRAGMENT",
+    "claude_222_exact_gpt": true,
+    "sha256": "c9a93e34e2e13237a8551e738bcf3aa843588e5ae170e9e0ba8f7007fb724931"
+  },
+  "B03_B04_B06": {
+    "status": "KERNEL_CHECKED_FRAGMENT / CROSS_REPLAY_MATCH",
+    "claude_local_build_log_success": true,
+    "CI": [
+      {
+        "event": "push",
+        "run": 52115960032,
+        "job": 161149490762,
+        "conclusion": "success"
+      },
+      {
+        "event": "pull_request",
+        "run": 52115968397,
+        "job": 161149516588,
+        "conclusion": "success"
+      }
+    ],
+    "strict_modules": 14,
+    "audit_warning_as_error": true,
+    "new_module_warnings": 0,
+    "total_registered": 265,
+    "exact_222_prefix": true,
+    "exact_claude_log_and_both_CI": true,
+    "report_sha256": "67e2d71f6accc513d0342da617bb98b694823760b265df9a24138159efb60346",
+    "nonstandard_dependencies": 0,
+    "new_by_module": {
+      "B03": 20,
+      "B04": 13,
+      "B06": 10
+    },
+    "new_dependency_counts": {
+      "none": 6,
+      "Q": 5,
+      "pQ": 2,
+      "pCQ": 30
+    }
+  },
+  "A": {
+    "rows_checked": 57,
+    "registered_names_order_dependencies_match": true,
+    "prior_reverse_rows": 80,
+    "prior_unlinked": 21,
+    "current_unlinked": 17,
+    "new_locators": [
+      "Prop 2.5",
+      "Countermodel 4.9",
+      "Thm 6.14",
+      "Cor 7.4"
+    ],
+    "grade_adjustment": "GPT H rather than Claude C for B03.const_preserves, generic helper; original table preserved",
+    "total_grade_counts_GPT": {
+      "C": 66,
+      "Cx": 22,
+      "F": 117,
+      "P": 14,
+      "S": 27,
+      "H": 19
+    }
+  },
+  "open": [
+    "B05.2 Thm 6.19 actual staged symmetry/invariance (design reviewed only)",
+    "Thm 6.17(i) complete truncation determinacy",
+    "Def 2.4/Prop 2.5 full record scope",
+    "Cor 7.4 arbitrary assignment/role data",
+    "Prop 6.11 exact general anchored/cross-kind forward and reverse",
+    "B07–B10 remaining",
+    "full base/field object identification and ZFC",
+    "b=7 candidate author decision"
+  ]
+}
