@@ -313,3 +313,36 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B07.strict_embedding
 #print axioms DSDFormal.Formation.B07.embedding_strict
 #print axioms DSDFormal.Formation.B07.strictIso_iff_bijective_embedding
+
+-- B05.2: actual staged symmetry and strict invariance
+#print axioms DSDFormal.Formation.B052.reverse_zero
+#print axioms DSDFormal.Formation.B052.reverse_stage_zero
+#print axioms DSDFormal.Formation.B052.reverse_stage_one
+#print axioms DSDFormal.Formation.B052.reverse_stage_two
+#print axioms DSDFormal.Formation.B052.reverse_stage_three
+#print axioms DSDFormal.Formation.B052.stage_four_of_psi
+#print axioms DSDFormal.Formation.B052.reverse_stage_four
+#print axioms DSDFormal.Formation.B052.reverse_stage_five
+#print axioms DSDFormal.Formation.B052.reverse_stage_six
+#print axioms DSDFormal.Formation.B052.comp_stage_zero
+#print axioms DSDFormal.Formation.B052.comp_stage_one
+#print axioms DSDFormal.Formation.B052.comp_stage_two
+#print axioms DSDFormal.Formation.B052.comp_stage_three
+#print axioms DSDFormal.Formation.B052.comp_stage_four
+#print axioms DSDFormal.Formation.B052.comp_stage_five
+#print axioms DSDFormal.Formation.B052.comp_stage_six
+#print axioms DSDFormal.Formation.B052.early_inverse_membership
+#print axioms DSDFormal.Formation.B052.stage_nonempty_symm
+#print axioms DSDFormal.Formation.B052.early_comp_membership
+#print axioms DSDFormal.Formation.B052.stage_nonempty_comp
+#print axioms DSDFormal.Formation.B052.strict_at_stage
+#print axioms DSDFormal.Formation.B052.stage_nonempty_left_invariant
+#print axioms DSDFormal.Formation.B052.stage_nonempty_right_invariant
+#print axioms DSDFormal.Formation.B052.stage_nonempty_strict_invariant
+#print axioms DSDFormal.Formation.B052.empty_iff_of_nonempty_iff
+#print axioms DSDFormal.Formation.B052.first_branch_symm
+#print axioms DSDFormal.Formation.B052.first_branch_strict_invariant
+#print axioms DSDFormal.Formation.B052.branch_defined_symm
+#print axioms DSDFormal.Formation.B052.branch_index_symm
+#print axioms DSDFormal.Formation.B052.branch_defined_strict_invariant
+#print axioms DSDFormal.Formation.B052.branch_index_strict_invariant

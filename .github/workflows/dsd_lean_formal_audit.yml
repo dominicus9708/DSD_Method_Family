@@ -57,6 +57,7 @@ jobs:
           lake env lean -DwarningAsError=true DSDFormal/FormationB06.lean
           lake env lean -DwarningAsError=true DSDFormal/FormationB03.lean
           lake env lean -DwarningAsError=true DSDFormal/FormationB07.lean
+          lake env lean -DwarningAsError=true DSDFormal/FormationB052.lean
           lake env lean -DwarningAsError=true Audit.lean | tee lean-audit.log
           python3 check_axioms.py lean-audit.log
       - uses: actions/upload-artifact@v4
