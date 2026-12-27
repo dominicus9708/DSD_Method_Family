@@ -1,0 +1,76 @@
+{
+  "date_kst": "2026-12-28",
+  "tested_commit": "cfb9ffb85e490edb6d4df523c934db2c4b11d471",
+  "prior": "4fd250e95bb81b2151196090604c6022da6ebf8d",
+  "source_sha256": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7",
+  "module_sha256": "79b29dbd0d40765c94b992f8fac08b2d30fe0b472233c32d42c4a0fc604057de",
+  "status": "KERNEL_CHECKED_FRAGMENT / CROSS_REPLAY_MATCH",
+  "manifest_hash_checks": 5,
+  "original_files": 6,
+  "patch_exact": true,
+  "github_readback_exact_files": 10,
+  "CI": [
+    {
+      "event": "push",
+      "run": 52150862056,
+      "job": 161261216178,
+      "conclusion": "success"
+    },
+    {
+      "event": "pull_request",
+      "run": 52150868921,
+      "job": 161261236925,
+      "conclusion": "success"
+    }
+  ],
+  "strict_modules": 15,
+  "audit_warning_as_error": true,
+  "B07_warnings": 0,
+  "prior_reports": 265,
+  "new_reports": 30,
+  "total_registered": 295,
+  "exact_prior_prefix": true,
+  "exact_claude_and_both_CI_reports": true,
+  "report_sha256": "d9d015db80e5617531773443540f38734d4d24da48b2527d67c4ac7571b36dad",
+  "new_dependencies": {
+    "none": 4,
+    "Q": 2,
+    "CQ": 1,
+    "pCQ": 23
+  },
+  "nonstandard_dependencies": 0,
+  "A": {
+    "rows_reviewed": 30,
+    "matched_names_order_and_dependencies": true,
+    "reverse_rows": 80,
+    "unlinked": 17,
+    "new_grades": {
+      "F": 25,
+      "H": 5
+    },
+    "total_grades": {
+      "C": 66,
+      "Cx": 22,
+      "F": 142,
+      "P": 14,
+      "S": 27,
+      "H": 24
+    },
+    "const_preserves_H": "Claude agreed"
+  },
+  "scope": {
+    "Prop_6_11": "two-direction typed fragment incl E9 and bijective J",
+    "Def_6_4": "coordinate embedding; full bundled linear-injective J identity/composition not separately registered",
+    "R1": "anchor reflection -> image equation, reverse theorem not separately registered",
+    "Prop_6_3": "proof wording refinement; no hypotheses or conclusions changed",
+    "Cor_6_6_7": "componentwise only"
+  },
+  "open": [
+    "B05.2 actual stage transport",
+    "B08–B10",
+    "ZFC and full base/field encoding",
+    "remaining source correspondence obligations"
+  ],
+  "V2_changed": false,
+  "main_changed": false
+}
