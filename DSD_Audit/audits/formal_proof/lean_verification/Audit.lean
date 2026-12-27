@@ -205,3 +205,19 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B02.strict_size_presence
 #print axioms DSDFormal.Formation.B02.strict_embedded
 #print axioms DSDFormal.Formation.B02.strict_admitted_bijective
+
+#print axioms DSDFormal.Formation.B023.candidate_injective
+#print axioms DSDFormal.Formation.B023.candidate_surjective
+#print axioms DSDFormal.Formation.B023.candidate_bijective
+#print axioms DSDFormal.Formation.B023.expr_material_image
+#print axioms DSDFormal.Formation.B023.active_iff
+#print axioms DSDFormal.Formation.B023.active_material_image
+#print axioms DSDFormal.Formation.B023.psi_iff
+#print axioms DSDFormal.Formation.B023.assignment_domain_iff
+#print axioms DSDFormal.Formation.B023.size_presence_iff
+#print axioms DSDFormal.Formation.B023.admitted_iff
+#print axioms DSDFormal.Formation.B023.admitted_bijective
+#print axioms DSDFormal.Formation.B023.finite_family_bijective
+#print axioms DSDFormal.Formation.B023.admitted_family_bijective
+#print axioms DSDFormal.Formation.B023.linear_composite_transport
+#print axioms DSDFormal.Formation.B023.graph_iff_without_surjectivity_not_domain
