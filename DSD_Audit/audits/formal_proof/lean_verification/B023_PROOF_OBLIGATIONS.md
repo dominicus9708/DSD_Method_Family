@@ -31,3 +31,6 @@ Negative control is a single assignment coordinate: source Unit, target Bool, ze
 OPEN: arbitrary nonbijective forward maps/embedding with different K/V, identity and composition for the full generalized anchored maps, strict equivalence symmetry/transitivity, arbitrary stages 0–7, full descriptors and same-base object identity beyond shared support/signature, general §7 realizations, ZFC encoding / universe correspondence, independent source-fidelity review. No full Def 6.10 / Prop 6.11 certification on all full-model inputs yet. No changes to paper V2 or main.
 
 Expected 193 old registrations + 15 new = 208. Actual success only after strict kernel and dependency gate. Preserve failures.
+
+## Candidate attempt 1
+Commit `230bf329d51eb30362d76b41a3fa42087466e582`, PR run 52066289242 job 160990531346: build FAIL, two rewrite errors in finite_family_bijective, lambda application not exposed as Finset.map. No mathematical changes, hypotheses or theorem statements changed; normalize the equality hypothesis before rewriting. See evidence/B023_attempt1_failure.txt. Push counterpart separately tracked. Attempt 2 remains KERNEL_RUN_PENDING.

@@ -196,6 +196,7 @@ theorem finite_family_bijective {X Y : Type u} (e : X ≃ Y) :
     Function.Bijective (fun G : Finset X => G.map e.toEmbedding) := by
   constructor
   · intro G H he
+    change G.map e.toEmbedding = H.map e.toEmbedding at he
     ext c
     constructor
     · intro hc
