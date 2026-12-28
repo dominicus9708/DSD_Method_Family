@@ -373,3 +373,9 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B08.card_M
 #print axioms DSDFormal.Formation.B08.dM_ne
 #print axioms DSDFormal.Formation.B08.prop_6_22
+
+#print axioms DSDFormal.Formation.B081.channel_cardinal_eq
+#print axioms DSDFormal.Formation.B081.channel_cardinal_obstruction
+#print axioms DSDFormal.Formation.B081.full_forward_id
+#print axioms DSDFormal.Formation.B081.full_forward_comp
+#print axioms DSDFormal.Formation.B081.static_closure_iv_full
