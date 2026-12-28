@@ -1,0 +1,17 @@
+# A source correspondence addendum — B081 / B09 (provisional pending independent review)
+
+V2 EN actual SHA-256: 9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7.
+
+B081: source anchor remains 80 rows, no new locator; 5 declarations.
+- Cor 6.26: channel_cardinal_eq (H, supporting cardinal identity); channel_cardinal_obstruction (F, source-level typed fragment, general cardinal same universe). Original B08 Nat.card obstruction stays P as a standalone theorem. Do not alter old report.
+- Thm 6.20(iv): full_forward_id, full_forward_comp, static_closure_iv_full (F each, actual linear map and term compatibility, complete full-embedding/forward and iso laws in wrapper). Original B08 standalone wrapper remains P; source coverage combines related verified results.
+- Proposed delta F4/H1; existing B08 classification differences remain to be reconciled by Claude. Under previous provisional B08 totals: C74/Cx22/F185/P18/S27/H30=356.
+
+B09: candidate source locator §7.3 and §7.4; 23 D2 declarations, 32 Grid declarations after one arithmetic helper. Grade suggestions contingent on kernel and source review:
+- §7.3 D2: grid_cardinality through retained_exact: actual finite common material and records. boundary_iff through primitive_core: actual BC and primitive anchors, assignment, active union. full_models through composites: actual typed full expansions and admitted channels with terms. identity_in_two through not_strict: all stage-3 comparisons excluded, not just identity. C23 (concrete witness declarations). Source Ψ cardinality and geometric derivation of internal slots explicit enough for witness, but exact cardinality wrapper planned in B091; verify orientation of incidence/annotation and typed support.
+- §7.4 3×3: carrier_counts/active_site/active_carrier/psi_all/assign_carrier_iff/primitive_core/full_models/candidate_admitted/admitted_bijective/domain_bijective/allowed_count_G/H/domain_counts/admitted_counts: actual global assigned and admitted subtypes, not asserted numbers. identity_in_four/five_empty/first_branch_five/not_strict: actual comparison stage obstruction for arbitrary candidate map. family_exact/family_sum/role_set_G/H/composite_G/H/role_agree_iff/vertical_only_iff/mismatch_coincidence_iff/mismatch_count/vertical_only_count/mismatch_coincidence_count: actual family membership and sums, local role-set structure count. three_role_sum and card_of_iff: H support. Proposal C30/H2. B09 candidate delta C53/H2, source §7.4 P until exact mask/subset bijection and normalized raw channel structure correspondence (B091), not a failure of the existing numerical witness. Counts do not establish all physical models or ZFC.
+- If both B09 modules pass: 411 registered. Proposed totals (not confirmed): C127/Cx22/F185/P18/S27/H32=411. Two new reverse locators linked (even if partial), historical 80 total/10 unlinked → 8; do not confuse linked with complete proof.
+
+B091 next candidate (not yet assumed checked): explicit rowMajor bijective, mask reencoding + bijective subset mapping, exact Ψ counts, rawLocal normalized across different Admitted subtypes and precise full-channel agreement and mismatch coincidence. This addresses independent scope concerns, not a manuscript correction.
+
+Open: Claude B10 Thm 7.1, 7.3; Def 6.1 and Thm 6.17(i); Cor 6.6/6.7, Prop 2.5 entire, Cor 7.2 ZFC etc.; existing manuscript editorial candidates only. Preserve V2/main/public unchanged; cross-review and source correspondence remain separate from CI.
