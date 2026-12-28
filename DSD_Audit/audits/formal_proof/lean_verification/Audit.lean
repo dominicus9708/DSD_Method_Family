@@ -474,3 +474,25 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B11.inclusion_term_range
 #print axioms DSDFormal.Formation.B11.inclusion_other_ranges
 #print axioms DSDFormal.Formation.B11.inclusion_value_range
+
+#print axioms DSDFormal.Formation.B12.reduce_refl
+#print axioms DSDFormal.Formation.B12.reduce_comp
+#print axioms DSDFormal.Formation.B12.reduce_header
+#print axioms DSDFormal.Formation.B12.reduce_field
+#print axioms DSDFormal.Formation.B12.partial_term_admitted
+#print axioms DSDFormal.Formation.B12.partial_term_absent
+#print axioms DSDFormal.Formation.B12.partial_composite_admitted
+#print axioms DSDFormal.Formation.B12.partial_composite_absent
+#print axioms DSDFormal.Formation.B12.truncation_header
+#print axioms DSDFormal.Formation.B12.truncation_field
+#print axioms DSDFormal.Formation.B12.full_reduce_truncation
+#print axioms DSDFormal.Formation.B12.stage_zero_domains
+#print axioms DSDFormal.Formation.B12.stage_four_actual
+#print axioms DSDFormal.Formation.B12.stage_five_actual
+#print axioms DSDFormal.Formation.B12.stage_six_actual
+#print axioms DSDFormal.Formation.B12.stage_seven_term
+#print axioms DSDFormal.Formation.B12.stage_five_sizes
+#print axioms DSDFormal.Formation.B12.stage_seven_domain
+#print axioms DSDFormal.Formation.B12.stage_seven_composite
+#print axioms DSDFormal.Formation.B12.prop_2_5_full
+#print axioms DSDFormal.Formation.B12.static_closure_ii_full
