@@ -1,0 +1,8 @@
+# B11 — V2 Cor 6.6/6.7, category and formation submodel preorder (candidate)
+
+Reference exact V2 EN SHA256 9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7, lines 1080–1102. Build on B07/B071/B081, avoid Claude's assigned Def6.1/Thm6.17(i)/Thm7.1/7.3 work.
+
+1. Object package contains full FixedInput, arbitrary field module and actual term map, valid FullExpansion. ForwardHom contains DepMap, actual linear map and FullForward predicate, not mere existence. Identity, composition, associativity as equalities of actual morphisms, Mathlib Category instance.
+2. EmbHom contains forward morphism + FullEmbedding, actual identity/composition/assoc, Mathlib Category on one-field EmbModel wrapper; inclusion functor bijective on objects and injective on each hom; its image iff FullEmbedding. Wide subcategory up to canonical object identification, not only laws on disconnected pieces.
+3. Located objects injectively identify all coordinate carriers, dependent kind/value sigma carrier and term space into common ambient CarrierPack, not necessarily full model. IsInclusion iff actual EmbHom commutes with label maps; explicitly show inclusion of all ambient image carriers. Submodel is existence of that inclusion embedding and Mathlib Preorder instance from reflexivity/transitivity. This is the shared-carrier typed interpretation of literal inclusions, not the arbitrary embedding preorder. No totality/antisymmetry claimed. Original ZFC set-coded class not formalized.
+4. 23 registered statements, candidate total 447. All prior reports retained. No change to manuscript/main; source grades proposed after CI and independent review.

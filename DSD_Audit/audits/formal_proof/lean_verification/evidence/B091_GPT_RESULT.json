@@ -1,0 +1,34 @@
+{
+  "status": "KERNEL_CHECKED_FRAGMENT_CROSS_REPLAY_MATCH",
+  "tested_commit": "71b3560c15e5dea11cd3055ca640f5cd429c9412",
+  "push_run": 52366577690,
+  "pr_run": 52366594150,
+  "strict_modules": 22,
+  "registered": 424,
+  "previous_prefix": 411,
+  "new_declarations": 13,
+  "dual_reports_equal": true,
+  "previous_prefix_equal": true,
+  "nonstandard_axiom_dependencies": 0,
+  "lean_warnings": 0,
+  "report_sha256": "8a8a33361f783be997abec249209fb63b34ad82919bee72f31eabef3cb1850e5",
+  "grades_provisional": {
+    "B091": {
+      "C": 10,
+      "H": 3
+    },
+    "combined": {
+      "C": 137,
+      "Cx": 22,
+      "F": 185,
+      "P": 18,
+      "S": 27,
+      "H": 35
+    },
+    "reverse_total": 80,
+    "reverse_unlinked": 8
+  },
+  "claude_review": "pending",
+  "main_modified": false,
+  "manuscript_modified": false
+}

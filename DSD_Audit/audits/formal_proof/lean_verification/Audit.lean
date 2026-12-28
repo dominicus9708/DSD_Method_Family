@@ -450,3 +450,27 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B091.actual_local_agreement
 #print axioms DSDFormal.Formation.B091.actual_mismatch_count
 #print axioms DSDFormal.Formation.B091.actual_mismatch_coincidences
+
+#print axioms DSDFormal.Formation.B11.forward_hom_ext
+#print axioms DSDFormal.Formation.B11.forward_id_comp
+#print axioms DSDFormal.Formation.B11.forward_comp_id
+#print axioms DSDFormal.Formation.B11.forward_assoc
+#print axioms DSDFormal.Formation.B11.category_id_coords
+#print axioms DSDFormal.Formation.B11.category_comp_coords
+#print axioms DSDFormal.Formation.B11.category_comp_terms
+#print axioms DSDFormal.Formation.B11.emb_hom_ext
+#print axioms DSDFormal.Formation.B11.emb_id_comp
+#print axioms DSDFormal.Formation.B11.emb_comp_id
+#print axioms DSDFormal.Formation.B11.emb_assoc
+#print axioms DSDFormal.Formation.B11.embedding_inclusion_objects
+#print axioms DSDFormal.Formation.B11.embedding_inclusion_hom_injective
+#print axioms DSDFormal.Formation.B11.embedding_inclusion_exact
+#print axioms DSDFormal.Formation.B11.inclusion_id
+#print axioms DSDFormal.Formation.B11.inclusion_comp
+#print axioms DSDFormal.Formation.B11.submodel_refl
+#print axioms DSDFormal.Formation.B11.submodel_trans
+#print axioms DSDFormal.Formation.B11.submodel_iff_le
+#print axioms DSDFormal.Formation.B11.inclusion_material_range
+#print axioms DSDFormal.Formation.B11.inclusion_term_range
+#print axioms DSDFormal.Formation.B11.inclusion_other_ranges
+#print axioms DSDFormal.Formation.B11.inclusion_value_range
