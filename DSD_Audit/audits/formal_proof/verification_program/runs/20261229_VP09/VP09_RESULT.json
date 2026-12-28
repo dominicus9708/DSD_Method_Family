@@ -1,0 +1,49 @@
+{
+  "d2": {
+    "blocked": 6,
+    "boundary_obstruction_single_configuration": true,
+    "describable_configuration_counts": [
+      1,
+      0
+    ],
+    "exposed": 6,
+    "material": 57,
+    "retained": 9,
+    "transmissive": 30
+  },
+  "grid": {
+    "admitted_count": {
+      "G": 1536,
+      "H": 768
+    },
+    "assignment_domain": {
+      "G": 1536,
+      "H": 768
+    },
+    "configurations": 512,
+    "distinct_indices": 512,
+    "domain_cardinality_obstruction": true,
+    "material": 1545,
+    "mismatch": 387,
+    "mismatch_composite_coincidence": 127,
+    "role_count": {
+      "G": {
+        "D": 512,
+        "H": 512,
+        "V": 512
+      },
+      "H": {
+        "D": 125,
+        "H": 450,
+        "V": 193
+      }
+    },
+    "roundtrip_pass": 512,
+    "subsets": 512,
+    "vertical_only": 62
+  },
+  "scope": "finite independent encoding replay; not Lean or general proof",
+  "script_sha256": "7f1704a680ef7a679eeb45e7e7da9e02cc346d550b66dfb7eb0853856a98fcac",
+  "status": "PASS",
+  "v2_en_sha256": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7"
+}
