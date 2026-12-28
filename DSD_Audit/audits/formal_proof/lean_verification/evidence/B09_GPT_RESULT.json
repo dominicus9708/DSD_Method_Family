@@ -1,0 +1,45 @@
+{
+  "status": "KERNEL_CHECKED_FRAGMENT_CROSS_REPLAY_MATCH",
+  "tested_commit": "23ef9e064f333edc318b6760dc3ff7bc17642a94",
+  "previous_tested_commit": "d16fcf0943b00ea4aaacec592a378dd8b70d043a",
+  "push_run": 52365824066,
+  "pr_run": 52365832525,
+  "strict_modules": 21,
+  "registered": 411,
+  "previous_prefix": 356,
+  "new_declarations": 55,
+  "dual_reports_equal": true,
+  "previous_prefix_equal": true,
+  "nonstandard_axiom_dependencies": 0,
+  "lean_warnings": 0,
+  "report_sha256": "9a71da2ca274e4348b80a18c5710fc2b163f950c2c9ec00424a62f9c98e5ae48",
+  "grades_provisional": {
+    "B081": {
+      "F": 4,
+      "H": 1
+    },
+    "B09": {
+      "C": 53,
+      "H": 2
+    },
+    "combined": {
+      "C": 127,
+      "Cx": 22,
+      "F": 185,
+      "P": 18,
+      "S": 27,
+      "H": 32
+    },
+    "reverse_total": 80,
+    "reverse_unlinked": 8
+  },
+  "b091": {
+    "first_build_pass": true,
+    "strict_first_attempt_failed_due_to_prior_B09_warning": true,
+    "reintroduced_commit": "71b3560c15e5dea11cd3055ca640f5cd429c9412",
+    "strict_retest": "pending"
+  },
+  "manuscript_modified": false,
+  "main_modified": false,
+  "claude_review": "pending"
+}
