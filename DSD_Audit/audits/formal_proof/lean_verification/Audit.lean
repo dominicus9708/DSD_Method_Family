@@ -436,3 +436,17 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B09Grid.mismatch_count
 #print axioms DSDFormal.Formation.B09Grid.vertical_only_count
 #print axioms DSDFormal.Formation.B09Grid.mismatch_coincidence_count
+
+#print axioms DSDFormal.Formation.B091.row_major_bijective
+#print axioms DSDFormal.Formation.B091.mask_decode_membership
+#print axioms DSDFormal.Formation.B091.mask_reencode
+#print axioms DSDFormal.Formation.B091.mask_decode_injective
+#print axioms DSDFormal.Formation.B091.mask_decode_surjective
+#print axioms DSDFormal.Formation.B091.mask_bijection
+#print axioms DSDFormal.Formation.B091.d2_config_counts
+#print axioms DSDFormal.Formation.B091.grid_config_counts
+#print axioms DSDFormal.Formation.B091.raw_local_family
+#print axioms DSDFormal.Formation.B091.raw_local_iff
+#print axioms DSDFormal.Formation.B091.actual_local_agreement
+#print axioms DSDFormal.Formation.B091.actual_mismatch_count
+#print axioms DSDFormal.Formation.B091.actual_mismatch_coincidences
