@@ -1,0 +1,6 @@
+warning: ././././DSDFormal/FormationB12.lean:132:0: automatically included section variable(s) unused in theorem 'DSDFormal.Formation.B12.partial_term_admitted':
+warning: ././././DSDFormal/FormationB12.lean:137:0: automatically included section variable(s) unused in theorem 'DSDFormal.Formation.B12.partial_term_absent':
+error: ././././DSDFormal/FormationB12.lean:176:67: unexpected identifier; expected '}'
+error: ././././DSDFormal/FormationB12.lean:223:2: type mismatch
+error: ././././DSDFormal/FormationB12.lean:229:65: type mismatch
+error: ././././DSDFormal/FormationB12.lean:234:2: 'change' tactic failed, pattern

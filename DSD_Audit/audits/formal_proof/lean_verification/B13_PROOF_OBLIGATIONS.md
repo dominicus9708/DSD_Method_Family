@@ -1,0 +1,3 @@
+# B13 — Remark 6.9 induced subsets counterexample
+
+Base B12 verified b091ff9cf5b32929491157af8881b24db6f4d602, 468 registered. B13 seven new declarations, 475 candidate. Restrict only original B01 expression carrier to nonempty {big}; all other primitive data retained, including assignment itemA→1. Original model has actual Psi witness small, induced data have none; retained assigned item outside activeUnion, primitive V fails, no FullExpansion for any term map. This is a typed source-specific counterexample, no ZFC equivalence. Strict CI pending. Four editorial remark locator links remain provisional; see evidence/A_REMARKS_GPT_REVIEW.md. V2 unchanged.

@@ -496,3 +496,11 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B12.stage_seven_composite
 #print axioms DSDFormal.Formation.B12.prop_2_5_full
 #print axioms DSDFormal.Formation.B12.static_closure_ii_full
+
+#print axioms DSDFormal.Formation.B13.kept_expression_exists
+#print axioms DSDFormal.Formation.B13.induced_predicates
+#print axioms DSDFormal.Formation.B13.reduced_psi_absent
+#print axioms DSDFormal.Formation.B13.induced_witness_lost
+#print axioms DSDFormal.Formation.B13.assigned_item_outside_active_union
+#print axioms DSDFormal.Formation.B13.induced_soundV_fails
+#print axioms DSDFormal.Formation.B13.induced_not_full
