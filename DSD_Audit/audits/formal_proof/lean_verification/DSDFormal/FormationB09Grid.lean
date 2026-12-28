@@ -308,17 +308,11 @@ theorem family_sum (g : Bool) (i : Idx) :
   unfold Formation.compose family
   calc
     _ = (localRoles g i).attach.sum (fun r => term g (localEmbedding g i r)) := by
-      first
-      | exact Finset.sum_map _ _ _
-      | exact Finset.sum_map _ _
-      | simp only [Finset.sum_map]
+      exact Finset.sum_map _ _ _
     _ = _ := by
       change (localRoles g i).attach.sum (fun r => qVal g i r.val) =
         (localRoles g i).sum (qVal g i)
-      first
-      | exact Finset.sum_attach _ _
-      | exact (Finset.sum_attach _ _).symm
-      | rw [Finset.sum_attach]
+      exact Finset.sum_attach _ _
 
 theorem role_set_G (i : Idx) : localRoles true i = {0,1,2} := by
   ext r
