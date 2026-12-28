@@ -315,7 +315,10 @@ theorem family_sum (g : Bool) (i : Idx) :
     _ = _ := by
       change (localRoles g i).attach.sum (fun r => qVal g i r.val) =
         (localRoles g i).sum (qVal g i)
-      simp
+      first
+      | exact Finset.sum_attach _ _
+      | exact (Finset.sum_attach _ _).symm
+      | rw [Finset.sum_attach]
 
 theorem role_set_G (i : Idx) : localRoles true i = {0,1,2} := by
   ext r
@@ -350,7 +353,9 @@ theorem three_role_sum :
   have h0 : (0 : Role) ∉ ({1,2} : Finset Role) := by decide
   have h1 : (1 : Role) ∉ ({2} : Finset Role) := by decide
   rw [Finset.sum_insert h0,Finset.sum_insert h1,Finset.sum_singleton]
-  norm_num
+  have hn0 : (0 : Role) ≠ 2 := by decide
+  have hn1 : (1 : Role) ≠ 2 := by decide
+  norm_num [hn0,hn1]
 
 theorem composite_G (i : Idx) : Formation.compose (base true) (term true) (family true i) = 0 := by
   rw [family_sum,role_set_G]
