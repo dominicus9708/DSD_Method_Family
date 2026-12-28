@@ -353,3 +353,23 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B071.full_embedding_comp
 #print axioms DSDFormal.Formation.B071.full_embedding_composite
 #print axioms DSDFormal.Formation.B071.zero_term_control
+
+#print axioms DSDFormal.Formation.B08.coordinates_of_conditions
+#print axioms DSDFormal.Formation.B08.strictIso_iff_all_conditions
+#print axioms DSDFormal.Formation.B08.layerwise_obstruction
+#print axioms DSDFormal.Formation.B08.assignment_domain_obstruction
+#print axioms DSDFormal.Formation.B08.role_obstruction
+#print axioms DSDFormal.Formation.B08.channel_cardinality_obstruction
+#print axioms DSDFormal.Formation.B08.static_closure_i
+#print axioms DSDFormal.Formation.B08.static_closure_ii
+#print axioms DSDFormal.Formation.B08.static_closure_iii
+#print axioms DSDFormal.Formation.B08.static_closure_iv
+#print axioms DSDFormal.Formation.B08.static_closure_v
+#print axioms DSDFormal.Formation.B08.l_core
+#print axioms DSDFormal.Formation.B08.l_admitted_unique
+#print axioms DSDFormal.Formation.B08.l_full
+#print axioms DSDFormal.Formation.B08.m_full
+#print axioms DSDFormal.Formation.B08.card_L
+#print axioms DSDFormal.Formation.B08.card_M
+#print axioms DSDFormal.Formation.B08.dM_ne
+#print axioms DSDFormal.Formation.B08.prop_6_22
