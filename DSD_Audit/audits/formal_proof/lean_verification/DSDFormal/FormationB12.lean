@@ -129,11 +129,13 @@ def partialComposite (X : FullExpansion A.input T) :
     some (X.derived.composite (liftFamily A.input.anchored.base F h))
     else none
 
+omit [AddCommGroup W] in
 theorem partial_term_admitted (c : Admitted A.input.anchored.base) :
     partialTerm A T c.val = some (T c) := by
   classical
   simp [partialTerm,c.property]
 
+omit [AddCommGroup W] in
 theorem partial_term_absent (c : Formation.Channel P M K R V)
     (h : ¬ Formation.admitted A.input.anchored.base c) :
     partialTerm A T c = none := by
@@ -173,8 +175,12 @@ def fullFields (X : FullExpansion A.input T) :
       X.derived.graphs,A.input.sizes,X.derived.localDomains,X.derived.localGraphs⟩⟩
   | 6 => ⟨⟨A.input.anchored.base.role,X.derived.universeSet,
       X.derived.channelPred,X.derived.channels⟩⟩
-  | 7 => { W := W, addW := inferInstance, moduleW := inferInstance,
-      term := partialTerm A T, families := X.derived.families,
+  | 7 =>
+    { W := W
+      addW := inferInstance
+      moduleW := inferInstance
+      term := partialTerm A T
+      families := X.derived.families
       composite := partialComposite A X }
   | _ + 8 => ⟨()⟩
 
@@ -220,7 +226,7 @@ theorem stage_six_actual (X : FullExpansion A.input T) :
 theorem stage_seven_term (X : FullExpansion A.input T)
     (c : Admitted A.input.anchored.base) :
     (fullFields (𝕜 := 𝕜) A X 7).term c.val = some (T c) :=
-  partial_term_admitted A c
+  partial_term_admitted (T := T) A c
 
 theorem stage_five_sizes (X : FullExpansion A.input T) :
     (fullFields (𝕜 := 𝕜) A X 5).down.sizes = A.input.sizes := rfl

@@ -1,0 +1,38 @@
+2026-12-28T23:29:12.6877626Z warning: ././././DSDFormal/FormationB12.lean:132:0: automatically included section variable(s) unused in theorem 'DSDFormal.Formation.B12.partial_term_admitted':
+2026-12-28T23:29:12.6897995Z   [AddCommGroup W]
+2026-12-28T23:29:12.6907868Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-28T23:29:12.6909029Z   omit [AddCommGroup W] in theorem ...
+2026-12-28T23:29:12.6922426Z note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-28T23:29:12.6924098Z warning: ././././DSDFormal/FormationB12.lean:137:0: automatically included section variable(s) unused in theorem 'DSDFormal.Formation.B12.partial_term_absent':
+2026-12-28T23:29:12.6925517Z   [AddCommGroup W]
+2026-12-28T23:29:12.6926562Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-28T23:29:12.6927528Z   omit [AddCommGroup W] in theorem ...
+2026-12-28T23:29:12.6928271Z note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-28T23:29:12.6929253Z error: ././././DSDFormal/FormationB12.lean:176:67: unexpected identifier; expected '}'
+2026-12-28T23:29:12.6930146Z error: ././././DSDFormal/FormationB12.lean:223:2: type mismatch
+2026-12-28T23:29:12.6930759Z   partial_term_admitted A c
+2026-12-28T23:29:12.6931194Z has type
+2026-12-28T23:29:12.6931857Z   partialTerm A ?m.38156 ↑c = some (?m.38156 c) : Prop
+2026-12-28T23:29:12.6932409Z but is expected to have type
+2026-12-28T23:29:12.6932965Z   (fullFields A X 7).term ↑c = some (T c) : Prop
+2026-12-28T23:29:12.6933600Z error: ././././DSDFormal/FormationB12.lean:229:65: type mismatch
+2026-12-28T23:29:12.6956677Z   rfl
+2026-12-28T23:29:12.6986668Z has type
+2026-12-28T23:29:12.7002259Z   ?m.41125 = ?m.41125 : Prop
+2026-12-28T23:29:12.7016767Z but is expected to have type
+2026-12-28T23:29:12.7046820Z   (fullFields A X 7).families = X.derived.families : Prop
+2026-12-28T23:29:12.7076947Z error: ././././DSDFormal/FormationB12.lean:234:2: 'change' tactic failed, pattern
+2026-12-28T23:29:12.7105709Z   partialComposite A X (forgetFamily A.input.anchored.base G) = some (G.sum T)
+2026-12-28T23:29:12.7106839Z is not definitionally equal to target
+2026-12-28T23:29:12.7136945Z   (fullFields A X 7).composite (forgetFamily A.input.anchored.base G) = some (G.sum T)
+2026-12-28T23:29:12.7166713Z error: Lean exited with code 1
+2026-12-28T23:29:13.7790493Z ✔ [6671/6678] Built DSDFormal.FormationB09D2
+2026-12-28T23:29:14.1801254Z ✔ [6672/6678] Built DSDFormal.FormationB08
+2026-12-28T23:29:18.0907917Z ✔ [6673/6678] Built DSDFormal.FormationB081
+2026-12-28T23:29:22.5971609Z ✔ [6674/6678] Built DSDFormal.FormationB11
+2026-12-28T23:29:22.6973188Z ✔ [6675/6678] Built DSDFormal.FormationB09Grid
+2026-12-28T23:29:29.1047559Z error: build failed
+2026-12-28T23:29:29.1048622Z ✔ [6676/6678] Built DSDFormal.FormationB091
+2026-12-28T23:29:29.1049489Z Some required builds logged failures:
+2026-12-28T23:29:29.1049988Z - DSDFormal.FormationB12
+2026-12-28T23:29:29.1158145Z ##[error]Process completed with exit code 1.
