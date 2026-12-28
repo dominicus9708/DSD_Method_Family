@@ -1,0 +1,65 @@
+2026-12-28T19:01:23.6047896Z ✖ [6670/6675] Building DSDFormal.FormationB09D2
+2026-12-28T19:01:23.6049807Z trace: .> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib/lean:././.lake/packages/batteries/.lake/build/lib/lean:././.lake/packages/Qq/.lake/build/lib/lean:././.lake/packages/aesop/.lake/build/lib/lean:././.lake/packages/proofwidgets/.lake/build/lib/lean:././.lake/packages/importGraph/.lake/build/lib/lean:././.lake/packages/LeanSearchClient/.lake/build/lib/lean:././.lake/packages/plausible/.lake/build/lib/lean:././.lake/packages/mathlib/.lake/build/lib/lean:././.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.19.0/bin/lean ././././DSDFormal/FormationB09D2.lean -R ./././. -o ././.lake/build/lib/lean/DSDFormal/FormationB09D2.olean -i ././.lake/build/lib/lean/DSDFormal/FormationB09D2.ilean -c ././.lake/build/ir/DSDFormal/FormationB09D2.c --json
+2026-12-28T19:01:23.6051856Z error: ././././DSDFormal/FormationB09D2.lean:103:74: failed to synthesize
+2026-12-28T19:01:23.6052164Z   Decidable ((records.annotation () fun x => slot (s0, 0)) = true)
+2026-12-28T19:01:23.6052512Z (deterministic) timeout at `typeclass`, maximum number of heartbeats (20000) has been reached
+2026-12-28T19:01:23.6052859Z Use `set_option synthInstance.maxHeartbeats <num>` to set the limit.
+2026-12-28T19:01:23.6053039Z 
+2026-12-28T19:01:23.6053216Z Additional diagnostic information may be available using the `set_option diagnostics true` command.
+2026-12-28T19:01:23.6053460Z 
+2026-12-28T19:01:23.6053666Z Additional diagnostic information may be available using the `set_option diagnostics true` command.
+2026-12-28T19:01:23.6053962Z error: Lean exited with code 1
+2026-12-28T19:01:24.1047698Z ✔ [6671/6675] Built DSDFormal.FormationB08
+2026-12-28T19:01:27.4127417Z ✔ [6672/6675] Built DSDFormal.FormationB081
+2026-12-28T19:01:28.6169621Z ✖ [6673/6675] Building DSDFormal.FormationB09Grid
+2026-12-28T19:01:28.6172058Z trace: .> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib/lean:././.lake/packages/batteries/.lake/build/lib/lean:././.lake/packages/Qq/.lake/build/lib/lean:././.lake/packages/aesop/.lake/build/lib/lean:././.lake/packages/proofwidgets/.lake/build/lib/lean:././.lake/packages/importGraph/.lake/build/lib/lean:././.lake/packages/LeanSearchClient/.lake/build/lib/lean:././.lake/packages/plausible/.lake/build/lib/lean:././.lake/packages/mathlib/.lake/build/lib/lean:././.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.19.0/bin/lean ././././DSDFormal/FormationB09Grid.lean -R ./././. -o ././.lake/build/lib/lean/DSDFormal/FormationB09Grid.olean -i ././.lake/build/lib/lean/DSDFormal/FormationB09Grid.ilean -c ././.lake/build/ir/DSDFormal/FormationB09Grid.c --json
+2026-12-28T19:01:28.6174407Z error: ././././DSDFormal/FormationB09Grid.lean:183:67: maximum recursion depth has been reached
+2026-12-28T19:01:28.6174815Z use `set_option maxRecDepth <num>` to increase limit
+2026-12-28T19:01:28.6175133Z use `set_option diagnostics true` to get diagnostic information
+2026-12-28T19:01:28.6175556Z error: ././././DSDFormal/FormationB09Grid.lean:184:67: maximum recursion depth has been reached
+2026-12-28T19:01:28.6175960Z use `set_option maxRecDepth <num>` to increase limit
+2026-12-28T19:01:28.6176397Z use `set_option diagnostics true` to get diagnostic information
+2026-12-28T19:01:28.6176922Z error: ././././DSDFormal/FormationB09Grid.lean:296:6: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+2026-12-28T19:01:28.6177525Z   ∑ x ∈ Finset.map ?e ?s, ?f x
+2026-12-28T19:01:28.6177725Z g : Bool
+2026-12-28T19:01:28.6177885Z i : Idx
+2026-12-28T19:01:28.6178295Z ⊢ (Finset.map (localEmbedding g i) (localRoles g i).attach).sum (term g) = (localRoles g i).sum (qVal g i)
+2026-12-28T19:01:28.6178758Z error: ././././DSDFormal/FormationB09Grid.lean:329:97: unsolved goals
+2026-12-28T19:01:28.6179054Z i : Idx
+2026-12-28T19:01:28.6179292Z ⊢ (∑ x ∈ {0, 1, 2}, if x = 2 then -2 else 1) = 0
+2026-12-28T19:01:28.6179603Z error: ././././DSDFormal/FormationB09Grid.lean:337:2: unsolved goals
+2026-12-28T19:01:28.6180375Z case pos
+2026-12-28T19:01:28.6180535Z i : Idx
+2026-12-28T19:01:28.6180713Z h1 : ↑i < 125
+2026-12-28T19:01:28.6180898Z h4 : ↑i < 252
+2026-12-28T19:01:28.6181129Z ⊢ (∑ x ∈ {0, 1, 2}, if x = 2 then -2 else 1) = 0
+2026-12-28T19:01:28.6181615Z error: ././././DSDFormal/FormationB09Grid.lean:358:39: application type mismatch
+2026-12-28T19:01:28.6181929Z   h1 hn
+2026-12-28T19:01:28.6182081Z argument
+2026-12-28T19:01:28.6182238Z   hn
+2026-12-28T19:01:28.6182394Z has type
+2026-12-28T19:01:28.6182552Z   False : Prop
+2026-12-28T19:01:28.6182736Z but is expected to have type
+2026-12-28T19:01:28.6182959Z   ↑i < 125 : Prop
+2026-12-28T19:01:28.6183235Z error: ././././DSDFormal/FormationB09Grid.lean:366:41: application type mismatch
+2026-12-28T19:01:28.6183547Z   h1 hn
+2026-12-28T19:01:28.6183699Z argument
+2026-12-28T19:01:28.6183847Z   hn
+2026-12-28T19:01:28.6183995Z has type
+2026-12-28T19:01:28.6184149Z   False : Prop
+2026-12-28T19:01:28.6184330Z but is expected to have type
+2026-12-28T19:01:28.6184563Z   ↑i < 125 : Prop
+2026-12-28T19:01:28.6184832Z error: ././././DSDFormal/FormationB09Grid.lean:373:41: application type mismatch
+2026-12-28T19:01:28.6185148Z   h1 hn
+2026-12-28T19:01:28.6185299Z argument
+2026-12-28T19:01:28.6185460Z   hn
+2026-12-28T19:01:28.6185608Z has type
+2026-12-28T19:01:28.6185766Z   False : Prop
+2026-12-28T19:01:28.6185943Z but is expected to have type
+2026-12-28T19:01:28.6186269Z   ↑i < 125 : Prop
+2026-12-28T19:01:28.6186452Z error: Lean exited with code 1
+2026-12-28T19:01:28.7170954Z error: build failed
+2026-12-28T19:01:28.7171395Z Some required builds logged failures:
+2026-12-28T19:01:28.7180513Z - DSDFormal.FormationB09D2
+2026-12-28T19:01:28.7180885Z - DSDFormal.FormationB09Grid
+2026-12-28T19:01:28.7483513Z ##[error]Process completed with exit code 1.

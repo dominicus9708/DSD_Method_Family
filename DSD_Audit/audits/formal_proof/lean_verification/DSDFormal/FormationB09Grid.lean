@@ -180,8 +180,21 @@ def domainEquiv (g : Bool) : Allowed g ≃ Dom g :=
 
 /- Compute only the finite, decidable role/index selection; no Real
    equality/quantification or native_decide is used in this count. -/
-theorem allowed_count_G : Fintype.card (Allowed true) = 1536 := by decide
-theorem allowed_count_H : Fintype.card (Allowed false) = 768 := by decide
+theorem allowed_count_G : Fintype.card (Allowed true) = 1536 := by
+  let e : Allowed true ≃ Pair :=
+    ⟨Subtype.val,fun x => ⟨x,Or.inl rfl⟩,fun x => Subtype.ext rfl,fun _ => rfl⟩
+  rw [Fintype.card_congr e]
+  simp [Pair,Idx,Role]
+
+theorem allowed_count_H : Fintype.card (Allowed false) = 768 := by
+  let e : Allowed false ≃ (Σ r : Role, {i : Idx // allowed false i r}) :=
+    ⟨fun x => ⟨x.val.2,⟨x.val.1,x.property⟩⟩,
+      fun x => ⟨(x.2.val,x.1),x.2.property⟩,
+      fun x => Subtype.ext rfl,fun x => by cases x; rfl⟩
+  have h0 : Fintype.card {i : Idx // allowed false i (0 : Role)} = 450 := by decide
+  have h1 : Fintype.card {i : Idx // allowed false i (1 : Role)} = 193 := by decide
+  have h2 : Fintype.card {i : Idx // allowed false i (2 : Role)} = 125 := by decide
+  rw [Fintype.card_congr e,Fintype.card_sigma,Fin.sum_univ_three,h0,h1,h2]
 
 theorem domain_counts :
     Nat.card (Dom false) = 768 ∧ Nat.card (Dom true) = 1536 := by
@@ -293,10 +306,16 @@ theorem family_sum (g : Bool) (i : Idx) :
       (localRoles g i).sum (qVal g i) := by
   classical
   unfold Formation.compose family
-  rw [Finset.sum_map]
-  change (localRoles g i).attach.sum (fun r => qVal g i r.val) =
-    (localRoles g i).sum (qVal g i)
-  simp
+  calc
+    _ = (localRoles g i).attach.sum (fun r => term g (localEmbedding g i r)) := by
+      first
+      | exact Finset.sum_map _ _ _
+      | exact Finset.sum_map _ _
+      | simp only [Finset.sum_map]
+    _ = _ := by
+      change (localRoles g i).attach.sum (fun r => qVal g i r.val) =
+        (localRoles g i).sum (qVal g i)
+      simp
 
 theorem role_set_G (i : Idx) : localRoles true i = {0,1,2} := by
   ext r
@@ -326,16 +345,23 @@ theorem role_set_H (i : Idx) :
         ext r
         fin_cases r <;> simp [localRoles,allowed,h1,h1',h2,h2',h3,h3']
 
+theorem three_role_sum :
+    ({0,1,2} : Finset Role).sum (fun r => if r = 2 then (-2 : ℝ) else 1) = 0 := by
+  have h0 : (0 : Role) ∉ ({1,2} : Finset Role) := by decide
+  have h1 : (1 : Role) ∉ ({2} : Finset Role) := by decide
+  rw [Finset.sum_insert h0,Finset.sum_insert h1,Finset.sum_singleton]
+  norm_num
+
 theorem composite_G (i : Idx) : Formation.compose (base true) (term true) (family true i) = 0 := by
   rw [family_sum,role_set_G]
-  norm_num [qVal,Finset.sum_insert]
+  simpa [qVal] using three_role_sum
 
 theorem composite_H (i : Idx) : Formation.compose (base false) (term false) (family false i) =
     if i.val < 252 then 0 else if i.val < 506 then 1 else 2 := by
   rw [family_sum,role_set_H]
   by_cases h1 : i.val < 125
   · have h4 : i.val < 252 := by omega
-    norm_num [h1,h4,qVal,Finset.sum_insert]
+    simpa [h1,h4,qVal] using three_role_sum
   · by_cases h2 : i.val < 187
     · have h4 : i.val < 252 := by omega
       norm_num [h1,h2,h4,qVal,Finset.sum_insert]
@@ -355,7 +381,7 @@ theorem role_agree_iff (i : Idx) : localRoles false i = localRoles true i ↔ i.
         have hm : (2 : Role) ∈ ({0,1,2} : Finset Role) := by decide
         rw [← h] at hm
         exact False.elim ((by decide : (2 : Role) ∉ ({1} : Finset Role)) hm)
-      · exact fun hn => False.elim (h1 hn)
+      · exact fun hn => False.elim hn
     · by_cases h3 : i.val < 506
       · simp only [h1,h2,h3,if_false,if_true]
         constructor
@@ -363,14 +389,14 @@ theorem role_agree_iff (i : Idx) : localRoles false i = localRoles true i ↔ i.
           have hm : (2 : Role) ∈ ({0,1,2} : Finset Role) := by decide
           rw [← h] at hm
           exact False.elim ((by decide : (2 : Role) ∉ ({0} : Finset Role)) hm)
-        · exact fun hn => False.elim (h1 hn)
+        · exact fun hn => False.elim hn
       · simp only [h1,h2,h3,if_false]
         constructor
         · intro h
           have hm : (2 : Role) ∈ ({0,1,2} : Finset Role) := by decide
           rw [← h] at hm
           exact False.elim ((by decide : (2 : Role) ∉ ({0,1} : Finset Role)) hm)
-        · exact fun hn => False.elim (h1 hn)
+        · exact fun hn => False.elim hn
 
 theorem vertical_only_iff (i : Idx) : (1 : Role) ∈ localRoles false i ∧
     (0 : Role) ∉ localRoles false i ↔ 125 ≤ i.val ∧ i.val < 187 := by

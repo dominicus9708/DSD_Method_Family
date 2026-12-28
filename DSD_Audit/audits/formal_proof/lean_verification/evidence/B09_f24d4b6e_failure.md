@@ -1,0 +1,5 @@
+# B09 first candidate rejected by Lean
+- Candidate f24d4b6e2b3d7213d1d52b95b143b67e29ffb46c, PR run 52363641583, job 161961709903 failed at build (no 410-row audit produced). See preserved exact excerpt of GitHub Actions log.
+- D2: typeclass reduction of dependent annotation equality exceeded instance heartbeat limit. Expose the actual Bool annotation before ordinary decide.
+- Grid: whole product subtype cardinality reduction exceeded recursion limit. Replace with explicit equivalence for G and sigma-by-role partition H (450+193+125), no change in intended statement. For family_sum use explicit map-sum equality and attach-sum conversion. Expose three-role sum with explicit distinctness witness; fix False elimination after simp.
+- This is a proof implementation failure, not a counterexample to either source witness. Keep the 356-row B081 as latest passed baseline. All 54 candidate statement signatures are retained; one helper three_role_sum registered (candidate total 411). CI retest required.

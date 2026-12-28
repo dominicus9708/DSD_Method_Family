@@ -426,6 +426,7 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B09Grid.family_sum
 #print axioms DSDFormal.Formation.B09Grid.role_set_G
 #print axioms DSDFormal.Formation.B09Grid.role_set_H
+#print axioms DSDFormal.Formation.B09Grid.three_role_sum
 #print axioms DSDFormal.Formation.B09Grid.composite_G
 #print axioms DSDFormal.Formation.B09Grid.composite_H
 #print axioms DSDFormal.Formation.B09Grid.role_agree_iff

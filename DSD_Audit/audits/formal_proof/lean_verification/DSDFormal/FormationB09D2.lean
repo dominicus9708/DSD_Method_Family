@@ -100,7 +100,9 @@ theorem boundary_iff (plus : Bool) : boundaryPolicy plus ↔ plus = true := by
   · rintro (h | h)
     · exact h
     · have hx := h (s0,0) (by decide)
-      have hb : records.annotation () (fun _ => slot (s0,0)) = true := by decide
+      have hb : records.annotation () (fun _ => slot (s0,0)) = true := by
+        change marked (slot (s0,0)) = true
+        decide
       rw [hb] at hx
       cases hx
   · exact Or.inl
