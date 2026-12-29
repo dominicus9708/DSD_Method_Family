@@ -553,3 +553,14 @@ import DSDFormal.FormationB10D
 #print axioms DSDFormal.Formation.B101.admitted_role_card
 #print axioms DSDFormal.Formation.B101.assignment_exact
 #print axioms DSDFormal.Formation.B101.standard_witness_certificate
+#print axioms DSDFormal.Formation.B102.record_congr_heq
+#print axioms DSDFormal.Formation.B102.record_succ_eq
+#print axioms DSDFormal.Formation.B102.config_field_heq
+#print axioms DSDFormal.Formation.B102.channel_field_heq
+#print axioms DSDFormal.Formation.B102.term_field_heq
+#print axioms DSDFormal.Formation.B102.stage_three_inputs
+#print axioms DSDFormal.Formation.B102.stage_four_record_eq
+#print axioms DSDFormal.Formation.B102.stage_five_assignment_eq
+#print axioms DSDFormal.Formation.B102.stage_six_record_eq
+#print axioms DSDFormal.Formation.B102.premodel_eq_of_inputs
+#print axioms DSDFormal.Formation.B102.stage_seven_record_eq
