@@ -1,0 +1,763 @@
+From 2348818d5fa8bd5afdd191bf6f37a36788e50ce0 Mon Sep 17 00:00:00 2001
+From: claude <claude@local>
+Date: Tue, 29 Dec 2026 21:27:00 +0900
+Subject: [PATCH] B10/B10D: Thm 7.1, Thm 7.3, Thm 6.17(i), Def 6.1
+ correspondence (518 reports)
+
+---
+ .github/workflows/dsd_lean_formal_audit.yml   |   2 +
+ .../formal_proof/lean_verification/Audit.lean |  45 +++
+ .../B10_PROOF_OBLIGATIONS.md                  |  47 +++
+ .../lean_verification/DSDFormal.lean          |   2 +
+ .../DSDFormal/FormationB10.lean               | 381 ++++++++++++++++++
+ .../DSDFormal/FormationB10D.lean              | 213 ++++++++++
+ 6 files changed, 690 insertions(+)
+ create mode 100644 DSD_Audit/audits/formal_proof/lean_verification/B10_PROOF_OBLIGATIONS.md
+ create mode 100644 DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB10.lean
+ create mode 100644 DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB10D.lean
+
+diff --git a/.github/workflows/dsd_lean_formal_audit.yml b/.github/workflows/dsd_lean_formal_audit.yml
+index 5f653489..9d9c0dd8 100644
+--- a/.github/workflows/dsd_lean_formal_audit.yml
++++ b/.github/workflows/dsd_lean_formal_audit.yml
+@@ -67,6 +67,8 @@ jobs:
+           lake env lean -DwarningAsError=true DSDFormal/FormationB11.lean
+           lake env lean -DwarningAsError=true DSDFormal/FormationB12.lean
+           lake env lean -DwarningAsError=true DSDFormal/FormationB13.lean
++          lake env lean -DwarningAsError=true DSDFormal/FormationB10.lean
++          lake env lean -DwarningAsError=true DSDFormal/FormationB10D.lean
+           lake env lean -DwarningAsError=true Audit.lean | tee lean-audit.log
+           python3 check_axioms.py lean-audit.log
+       - uses: actions/upload-artifact@v4
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean b/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean
+index f4a30ba8..a2c2dfc8 100644
+--- a/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean
++++ b/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean
+@@ -1,6 +1,8 @@
+ import DSDFormal
+ import DSDFormal.FormationL03Comparison
+ import DSDFormal.FormationL03cRestriction
++import DSDFormal.FormationB10
++import DSDFormal.FormationB10D
+ 
+ #print axioms DSDFormal.Formation.closureIV_unique
+ #print axioms DSDFormal.Formation.closureVI_unique
+@@ -504,3 +506,46 @@ import DSDFormal.FormationL03cRestriction
+ #print axioms DSDFormal.Formation.B13.assigned_item_outside_active_union
+ #print axioms DSDFormal.Formation.B13.induced_soundV_fails
+ #print axioms DSDFormal.Formation.B13.induced_not_full
++#print axioms DSDFormal.Formation.B10.one_no_negligible
++#print axioms DSDFormal.Formation.B10.one_anchor_domain
++#print axioms DSDFormal.Formation.B10.one_psi
++#print axioms DSDFormal.Formation.B10.one_active_star
++#print axioms DSDFormal.Formation.B10.one_preserves
++#print axioms DSDFormal.Formation.B10.one_primitive_core
++#print axioms DSDFormal.Formation.B10.one_admitted_exact
++#print axioms DSDFormal.Formation.B10.one_admitted_unique
++#print axioms DSDFormal.Formation.B10.one_full_model
++#print axioms DSDFormal.Formation.B10.one_closure_exact
++#print axioms DSDFormal.Formation.B10.one_families_exact
++#print axioms DSDFormal.Formation.B10.one_composites
++#print axioms DSDFormal.Formation.B10.one_formation_finite
++#print axioms DSDFormal.Formation.B10.one_zero_space
++#print axioms DSDFormal.Formation.B10.thm_7_1
++#print axioms DSDFormal.Formation.B10.anch_domain
++#print axioms DSDFormal.Formation.B10.std_no_negligible
++#print axioms DSDFormal.Formation.B10.std_active
++#print axioms DSDFormal.Formation.B10.anch_preserves
++#print axioms DSDFormal.Formation.B10.std_psi
++#print axioms DSDFormal.Formation.B10.std_active_star
++#print axioms DSDFormal.Formation.B10.std_assign_domain
++#print axioms DSDFormal.Formation.B10.std_primitive_core
++#print axioms DSDFormal.Formation.B10.std_admitted_exact
++#print axioms DSDFormal.Formation.B10.std_admitted_mk
++#print axioms DSDFormal.Formation.B10.channelKey_injective
++#print axioms DSDFormal.Formation.B10.std_formation_finite
++#print axioms DSDFormal.Formation.B10.std_term_basis
++#print axioms DSDFormal.Formation.B10.std_term_injective
++#print axioms DSDFormal.Formation.B10.std_composite
++#print axioms DSDFormal.Formation.B10.std_closure_exact
++#print axioms DSDFormal.Formation.B10.thm_7_3
++#print axioms DSDFormal.Formation.B10D.psi_congr
++#print axioms DSDFormal.Formation.B10D.stage_four_determined
++#print axioms DSDFormal.Formation.B10D.stage_five_determined
++#print axioms DSDFormal.Formation.B10D.stage_six_determined
++#print axioms DSDFormal.Formation.B10D.lift_sum
++#print axioms DSDFormal.Formation.B10D.stage_seven_determined
++#print axioms DSDFormal.Formation.B10D.term_is_restriction
++#print axioms DSDFormal.Formation.B10D.descriptor_carriers
++#print axioms DSDFormal.Formation.B10D.descriptor_desc_iff
++#print axioms DSDFormal.Formation.B10D.descriptor_components
++#print axioms DSDFormal.Formation.B10D.descriptor_unique
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/B10_PROOF_OBLIGATIONS.md b/DSD_Audit/audits/formal_proof/lean_verification/B10_PROOF_OBLIGATIONS.md
+new file mode 100644
+index 00000000..b092b62a
+--- /dev/null
++++ b/DSD_Audit/audits/formal_proof/lean_verification/B10_PROOF_OBLIGATIONS.md
+@@ -0,0 +1,47 @@
++# B10 / B10D proof obligations (Claude, 2026-12-29)
++
++Base commit: 8699be0b66b21105283bffb1356cddb9629a2a1c (B13 candidate, 475 reports).
++New modules: DSDFormal/FormationB10.lean, DSDFormal/FormationB10D.lean (strict, no sorry,
++no native_decide, standard axioms only). Registered reports: 475 -> 518 (+43); first 475
++lines byte-identical to B13 report 06ca9c56….
++
++## B10 — V2 §7.1 Thm 7.1 (15 declarations)
++Typed witness for an arbitrary field 𝕜 and an arbitrary support type S with an element s:
++singleton E, M, P, Λ, R (PUnit), V_λ = {0}, Λ^δ = ∅ (sizes = none), empty material
++signature in universe u, anchors a ↦ s, all admission/describability/configuration
++predicates true, Res(h,h), Realize(h,p), Role(p,a,λ,ρ), W = PUnit (zero 𝕜-space), T = 0.
++`thm_7_1`: ∃ W (AddCommGroup, Module 𝕜) A T, Nonempty (FullExpansion A.input T).
++Exactness: Ψ = univ, DesCfg = univ, A* = A = univ, channels = {c}, families ∅ / {c},
++both composites 0, rank W = 0, finiteness of carriers / admitted channels / families.
++Proposed: C11 / H3 / F1.
++Not claimed: ZFC set coding (Cor 7.2 — VP10/VP11 track); the base is modelled only by its
++support type, as in the whole typed fragment.
++
++## B10 — V2 §7.2 Thm 7.3 (17 declarations)
++`Seed`: arbitrary Sig-records on M, α : M → S, pointed V_λ, D_λ ⊆ M, q_λ : D_λ → V_λ,
++R₀ ⊆ 𝒫(M)×M×Λ×R with (A,a,λ,ρ) ∈ R₀ → a ∈ A ∩ D_λ.
++E = P = Set M, anch(A) = α|_A, Res(e_A,e_B) ⇔ B ⊆ A, Realize(e_A,p_B) ⇔ B ⊆ A,
++Role(p_A,a,λ,ρ) ⇔ (A,a,λ,ρ) ∈ R₀, W = (admitted →₀ 𝕜), T(c) = basis vector.
++`std_admitted_exact`: admitted c ⇔ key ∈ R₀ ∧ value = q_λ(a) (Clause VI exact set).
++`std_formation_finite`: M, Set M, Λ, R, admitted channels, every D_λ finite
++(Def 2.3 list: M, E, P, Λ, R, 𝔠, Q_λ).
++`thm_7_3`: FixedInput + T + FullExpansion + records/anchors/activity/sizes/channel set exact.
++Proposed: F12 / H5.
++Scope note: Sig is arbitrary (relations and annotations), more general than "relational";
++induced per-subset records are the existing L01.inducedRel of the global records (no
++separate field in the typed fragment).
++
++## B10D — V2 Thm 6.17(i) (7 declarations) and Def 6.1 (4 declarations)
++Two full models with the same typed carriers, possibly different primitive data, W, T:
++`stage_four_determined` (Stage ≤3 data used by Ψ and act agree ⇒ all five Stage-4 fields
++equal), `stage_five_determined` (act + assignment ⇒ Stage-5 derived fields),
++`stage_six_determined` (Stage ≤3 + assignment + Role ⇒ U, Chan, 𝔠 and Role equal),
++`stage_seven_determined` (equal base data and T the restriction of one candidate-level J ⇒
++partial term, family domain and every partial composite equal), `term_is_restriction`
++(every T is such a restriction), helpers `psi_congr`, `lift_sum`.
++Def 6.1: `descriptor` := Stage-7 record of the actual expansion; carriers retained
++(full 𝒫 including non-describable configurations, `descriptor_desc_iff`),
++`descriptor_components`, `descriptor_unique` (function of input and T).
++Proposed: F6 / H5.
++
++Totals proposed: C11 / F19 / H13 = 43.
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean
+index d26327c8..6222a6f0 100644
+--- a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean
++++ b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean
+@@ -24,3 +24,5 @@ import DSDFormal.FormationB091
+ import DSDFormal.FormationB11
+ import DSDFormal.FormationB12
+ import DSDFormal.FormationB13
++import DSDFormal.FormationB10
++import DSDFormal.FormationB10D
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB10.lean b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB10.lean
+new file mode 100644
+index 00000000..219cab26
+--- /dev/null
++++ b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB10.lean
+@@ -0,0 +1,381 @@
++import DSDFormal.FormationB02
++
++/- B10 — V2 §7.1 Thm 7.1 (existence of a full formation model) and
++   §7.2 Thm 7.3 (standard finite-data realization), in the existing typed
++   Lean interpretation (Premodel / PrimitiveInput / FullExpansion).
++   Thm 7.1: arbitrary field 𝕜 and arbitrary support type S with an element;
++   all formation sorts are singletons, V = {0}, Λ^δ = ∅, W = the zero
++   𝕜-vector space and T = 0.
++   Thm 7.3: arbitrary finite material type with arbitrary Sig-records,
++   arbitrary anchor α, finite Λ and R, pointed V_λ, domains D_λ, maps q_λ,
++   and a role seed R₀ satisfying the stated typing condition; expressions and
++   configurations are indexed by Set M; W = 𝕜^(𝔠) (Finsupp) with T = basis.
++   Not a ZFC set-code theorem (Cor 7.2 is handled separately, VP10/VP11). -/
++namespace DSDFormal.Formation.B10
++
++universe u
++noncomputable section
++open Classical L01 L02 B02
++
++/-! ## Thm 7.1 -/
++section Existence
++
++/-- empty material-record signature in universe `u` -/
++def emptySig : MaterialSignature.{u} where
++  Rel := PEmpty
++  RelArgs := fun r => PEmpty.elim r
++  Ann := PEmpty
++  AnnArgs := fun i => PEmpty.elim i
++  AnnValue := fun i => PEmpty.elim i
++
++def emptyRecords (M : Type u) : MaterialInterpretation emptySig.{u} M where
++  relation := fun r => PEmpty.elim r
++  annotation := fun i => PEmpty.elim i
++
++abbrev One := PUnit.{u+1}
++
++variable {S : Type u} (s : S)
++
++/-- both anchors send the unique material item `a` to `s` -/
++def oneAnchor : One.{u} → One.{u} → Option S := fun _ _ => some s
++
++def oneBase : Formation.Premodel One.{u} One.{u} One.{u} One.{u} One.{u} (fun _ => One.{u}) where
++  exprAdm := fun _ => True
++  exprDes := fun _ => True
++  restriction := fun _ _ => True
++  realization := fun _ _ => True
++  cfgAdm := fun _ => True
++  coherent := fun _ => True
++  boundary := fun _ => True
++  active := fun p a => a ∈ anchorDomain (oneAnchor s p)
++  assignment := fun _ _ => some PUnit.unit
++  role := fun _ _ _ _ => True
++
++def oneAnchored : AnchoredPremodel One.{u} One.{u} One.{u} One.{u} One.{u} S (fun _ => One.{u}) where
++  base := oneBase s
++  signature := emptySig
++  records := emptyRecords One.{u}
++  exprAnchor := oneAnchor s
++  cfgAnchor := oneAnchor s
++  active_exact := fun _ _ => Iff.rfl
++  zero := fun _ => PUnit.unit
++
++def oneInput : PrimitiveInput One.{u} One.{u} One.{u} One.{u} One.{u} S (fun _ => One.{u}) where
++  anchored := oneAnchored s
++  sizes := fun _ => none
++
++def oneFixed : FixedInput One.{u} One.{u} One.{u} One.{u} One.{u} S (fun _ => One.{u}) emptySig where
++  input := oneInput s
++  signature_eq := rfl
++
++theorem one_no_negligible (k : One.{u}) : (oneInput s).sizes k = none := rfl
++
++theorem one_anchor_domain (x : One.{u}) : anchorDomain (oneAnchor s x) = Set.univ := by
++  ext a
++  exact ⟨fun _ => trivial, fun _ => ⟨s, rfl⟩⟩
++
++theorem one_psi (p : One.{u}) : Formation.psi (oneBase s) p :=
++  ⟨PUnit.unit, PUnit.unit, trivial, trivial, trivial, trivial, trivial, trivial⟩
++
++theorem one_active_star (a : One.{u}) : Formation.activeUnion (oneBase s) a :=
++  ⟨PUnit.unit, one_psi s _, ⟨s, rfl⟩⟩
++
++theorem one_preserves (x y : One.{u}) : AnchorPreserves (oneAnchor s x) (oneAnchor s y) := by
++  funext a
++  rfl
++
++theorem one_primitive_core : primitiveCore (oneAnchored s) :=
++  ⟨fun _ _ => trivial,
++   ⟨fun H h _ => one_preserves s H h, fun _ _ _ => trivial, fun _ _ => trivial⟩,
++   fun h p _ => one_preserves s h p,
++   fun _ a _ _ => one_active_star s a⟩
++
++abbrev OneAdmitted := Admitted (oneBase s)
++
++/-- the single channel c = (p,a,λ,0,ρ) -/
++def oneChannel : Formation.Channel One.{u} One.{u} One.{u} One.{u} (fun _ => One.{u}) :=
++  ⟨PUnit.unit, PUnit.unit, PUnit.unit, PUnit.unit, PUnit.unit⟩
++
++theorem one_admitted_exact (x : Formation.Channel One.{u} One.{u} One.{u} One.{u} (fun _ => One.{u})) :
++    Formation.admitted (oneBase s) x ↔ x = oneChannel :=
++  ⟨fun _ => rfl, fun h => h ▸ ⟨one_psi s _, ⟨s, rfl⟩, rfl, trivial⟩⟩
++
++def oneSeed : OneAdmitted s := ⟨oneChannel, (one_admitted_exact s _).mpr rfl⟩
++
++theorem one_admitted_unique (x : OneAdmitted s) : x = oneSeed s :=
++  Subtype.ext ((one_admitted_exact s x.val).mp x.property)
++
++/-- T(c) = 0 in the zero space -/
++def oneTerm : OneAdmitted s → One.{u} := fun _ => 0
++
++def oneExpansion : FullExpansion (oneInput s) (oneTerm s) :=
++  expandCore (oneInput s) (oneTerm s) (one_primitive_core s)
++
++theorem one_full_model :
++    primitiveCore (oneInput s).anchored ∧
++      ClosureRules (oneBase s) (oneTerm s) (oneExpansion s).derived :=
++  ⟨(oneExpansion s).core, (oneExpansion s).rules⟩
++
++theorem one_closure_exact :
++    (oneExpansion s).derived.psiSet = Set.univ ∧
++    (oneExpansion s).derived.cfgDes = Set.univ ∧
++    (oneExpansion s).derived.activeStar = Set.univ ∧
++    (oneExpansion s).derived.activeSet = Set.univ ∧
++    (oneExpansion s).derived.channels = {oneChannel} := by
++  have R := (oneExpansion s).rules
++  have hpsi : (oneExpansion s).derived.psiSet = Set.univ := by
++    rw [R.psi_eq]; ext p; exact ⟨fun _ => trivial, fun _ => one_psi s p⟩
++  have hdes : (oneExpansion s).derived.cfgDes = Set.univ := R.desc_eq.trans hpsi
++  refine ⟨hpsi, hdes, ?_, ?_, ?_⟩
++  · rw [R.star_eq, hpsi]
++    ext a; exact ⟨fun _ => trivial, fun _ => ⟨PUnit.unit, trivial, ⟨s, rfl⟩⟩⟩
++  · rw [R.active_eq, R.class_eq, hdes]
++    ext a; exact ⟨fun _ => trivial, fun _ => ⟨PUnit.unit, trivial, ⟨s, rfl⟩⟩⟩
++  · ext x
++    exact (canonical_channels_exact (oneBase s) (oneTerm s) x).trans (one_admitted_exact s x)
++
++theorem one_families_exact (F : Finset (OneAdmitted s)) : F = ∅ ∨ F = {oneSeed s} := by
++  by_cases h : oneSeed s ∈ F
++  · right
++    ext x
++    rw [one_admitted_unique s x]
++    simp [h]
++  · left
++    ext x
++    rw [one_admitted_unique s x]
++    simp [h]
++
++theorem one_composites :
++    (oneExpansion s).derived.composite ∅ = 0 ∧
++    (oneExpansion s).derived.composite {oneSeed s} = 0 := by
++  have R := (oneExpansion s).rules
++  exact ⟨by rw [R.composite_eq], by rw [R.composite_eq]⟩
++
++theorem one_formation_finite :
++    Finite One.{u} ∧ Finite (OneAdmitted s) ∧ Finite (Finset (OneAdmitted s)) := by
++  haveI : Finite (OneAdmitted s) := Finite.of_injective (fun _ : OneAdmitted s => PUnit.unit.{u+1})
++    (fun x y _ => (one_admitted_unique s x).trans (one_admitted_unique s y).symm)
++  haveI := Fintype.ofFinite (OneAdmitted s)
++  exact ⟨inferInstance, inferInstance, inferInstance⟩
++
++/-- W_L = {0} is the zero 𝕜-vector space -/
++theorem one_zero_space (𝕜 : Type u) [Field 𝕜] :
++    (∀ w : One.{u}, w = 0) ∧ Module.rank 𝕜 One.{u} = 0 :=
++  ⟨fun _ => rfl, rank_subsingleton' 𝕜 One.{u}⟩
++
++/-- Thm 7.1: for every field 𝕜 and support type with an element there is a
++    full formation model whose term space is a 𝕜-vector space. -/
++theorem thm_7_1 (𝕜 : Type u) [Field 𝕜] (S : Type u) [Nonempty S] :
++    ∃ (W : Type u) (iW : AddCommGroup W) (_ : Module 𝕜 W)
++      (A : FixedInput One.{u} One.{u} One.{u} One.{u} One.{u} S (fun _ => One.{u}) emptySig)
++      (T : Admitted A.input.anchored.base → W),
++      Nonempty (@FullExpansion _ _ _ _ _ _ _ W A.input iW.toAddCommMonoid T) := by
++  obtain ⟨s⟩ := (inferInstance : Nonempty S)
++  exact ⟨One.{u}, inferInstance, inferInstance, oneFixed s, oneTerm s, ⟨oneExpansion s⟩⟩
++
++end Existence
++
++/-! ## Thm 7.3 -/
++section Realization
++
++variable {S : Type u} {Sig : MaterialSignature.{u}} {M Λ R : Type u} {V : Λ → Type u}
++
++/-- the finite data of Thm 7.3 -/
++structure Seed (S : Type u) (Sig : MaterialSignature.{u}) (M Λ R : Type u) (V : Λ → Type u) where
++  records : MaterialInterpretation Sig M
++  alpha : M → S
++  zero : (l : Λ) → V l
++  dom : Λ → Set M
++  q : (l : Λ) → dom l → V l
++  roleSeed : Set (Set M × M × Λ × R)
++  typed : ∀ A a l r, (A, a, l, r) ∈ roleSeed → a ∈ A ∧ a ∈ dom l
++
++variable (X : Seed S Sig M Λ R V)
++
++/-- anch_{e_A} = anch_{p_A} = α|_A -/
++def anch (A : Set M) : M → Option S := fun a => if a ∈ A then some (X.alpha a) else none
++
++theorem anch_domain (A : Set M) : anchorDomain (anch X A) = A := by
++  ext a
++  by_cases h : a ∈ A
++  · exact ⟨fun _ => h, fun _ => ⟨X.alpha a, by simp [anch, h]⟩⟩
++  · refine ⟨?_, fun h' => absurd h' h⟩
++    rintro ⟨t, ht⟩
++    simp [anch, h] at ht
++
++def assignQ (l : Λ) (a : M) : Option (V l) :=
++  if h : a ∈ X.dom l then some (X.q l ⟨a, h⟩) else none
++
++def stdBase : Formation.Premodel (Set M) M (Set M) Λ R V where
++  exprAdm := fun _ => True
++  exprDes := fun _ => True
++  restriction := fun A B => B ⊆ A
++  realization := fun A B => B ⊆ A
++  cfgAdm := fun _ => True
++  coherent := fun _ => True
++  boundary := fun _ => True
++  active := fun p a => a ∈ anchorDomain (anch X p)
++  assignment := assignQ X
++  role := fun p a l r => (p, a, l, r) ∈ X.roleSeed
++
++def stdAnchored : AnchoredPremodel (Set M) M (Set M) Λ R S V where
++  base := stdBase X
++  signature := Sig
++  records := X.records
++  exprAnchor := anch X
++  cfgAnchor := anch X
++  active_exact := fun _ _ => Iff.rfl
++  zero := X.zero
++
++def stdInput : PrimitiveInput (Set M) M (Set M) Λ R S V where
++  anchored := stdAnchored X
++  sizes := fun _ => none
++
++def stdFixed : FixedInput (Set M) M (Set M) Λ R S V Sig where
++  input := stdInput X
++  signature_eq := rfl
++
++theorem std_no_negligible (l : Λ) : (stdInput X).sizes l = none := rfl
++
++theorem std_active (p : Set M) (a : M) : (stdBase X).active p a ↔ a ∈ p := by
++  change a ∈ anchorDomain (anch X p) ↔ a ∈ p
++  rw [anch_domain]
++
++theorem anch_preserves {A B : Set M} (h : B ⊆ A) : AnchorPreserves (anch X A) (anch X B) := by
++  funext a
++  unfold restrictAnchor anch
++  by_cases hb : a ∈ B
++  · simp [hb, h hb]
++  · simp [hb]
++
++/-- every configuration has the witness (e_A, e_A) -/
++theorem std_psi (p : Set M) : Formation.psi (stdBase X) p :=
++  ⟨p, p, subset_rfl, trivial, subset_rfl, trivial, trivial, trivial⟩
++
++theorem std_active_star (a : M) : Formation.activeUnion (stdBase X) a :=
++  ⟨Set.univ, std_psi X _, (std_active X _ _).mpr trivial⟩
++
++theorem std_assign_domain (l : Λ) (a : M) :
++    a ∈ assignmentDomain (stdBase X) l ↔ a ∈ X.dom l := by
++  unfold assignmentDomain
++  constructor
++  · rintro ⟨v, hv⟩
++    by_contra h
++    change assignQ X l a = some v at hv
++    simp [assignQ, h] at hv
++  · intro h
++    exact ⟨X.q l ⟨a, h⟩, by simp [stdBase, assignQ, h]⟩
++
++theorem std_primitive_core : primitiveCore (stdAnchored X) :=
++  ⟨fun _ _ => trivial,
++   ⟨fun _ _ h => anch_preserves X h, fun _ _ _ => trivial, fun _ _ => subset_rfl⟩,
++   fun _ _ h => anch_preserves X h,
++   fun _ a _ _ => std_active_star X a⟩
++
++abbrev StdChannel := Formation.Channel (Set M) M Λ R V
++abbrev StdAdmitted := Admitted (stdBase X)
++
++/-- Clause VI gives exactly {(p_A,a,λ,q_λ(a),ρ) : (A,a,λ,ρ) ∈ R₀} -/
++theorem std_admitted_exact (c : StdChannel (M := M) (Λ := Λ) (R := R) (V := V)) :
++    Formation.admitted (stdBase X) c ↔
++      (c.config, c.material, c.kind, c.role) ∈ X.roleSeed ∧
++      ∃ h : c.material ∈ X.dom c.kind, X.q c.kind ⟨c.material, h⟩ = c.value := by
++  rcases c with ⟨A, a, l, v, r⟩
++  constructor
++  · rintro ⟨_, _, hv, hr⟩
++    refine ⟨hr, ?_⟩
++    have hd := (X.typed A a l r hr).2
++    refine ⟨hd, ?_⟩
++    change assignQ X l a = some v at hv
++    simpa [assignQ, hd] using hv
++  · rintro ⟨hr, hd, hq⟩
++    refine ⟨std_psi X A, (std_active X A a).mpr (X.typed A a l r hr).1, ?_, hr⟩
++    change assignQ X l a = some v
++    simp [assignQ, hd, hq]
++
++theorem std_admitted_mk (A : Set M) (a : M) (l : Λ) (r : R) (hr : (A, a, l, r) ∈ X.roleSeed) :
++    Formation.admitted (stdBase X)
++      (⟨A, a, l, X.q l ⟨a, (X.typed A a l r hr).2⟩, r⟩ : StdChannel) :=
++  (std_admitted_exact X _).mpr ⟨hr, (X.typed A a l r hr).2, rfl⟩
++
++def channelKey (c : StdAdmitted X) : Set M × M × Λ × R :=
++  (c.val.config, c.val.material, c.val.kind, c.val.role)
++
++theorem channelKey_injective : Function.Injective (channelKey X) := by
++  rintro ⟨⟨A, a, l, v, r⟩, hc⟩ ⟨⟨A', a', l', v', r'⟩, hc'⟩ h
++  simp only [channelKey, Prod.mk.injEq] at h
++  obtain ⟨rfl, rfl, rfl, rfl⟩ := h
++  obtain ⟨h1, e1⟩ := ((std_admitted_exact X _).mp hc).2
++  obtain ⟨h2, e2⟩ := ((std_admitted_exact X _).mp hc').2
++  have : v = v' := e1.symm.trans e2
++  subst this
++  rfl
++
++theorem std_formation_finite [Finite M] [Finite Λ] [Finite R] :
++    Finite M ∧ Finite (Set M) ∧ Finite Λ ∧ Finite R ∧ Finite (StdAdmitted X) ∧
++      ∀ l, Finite (X.dom l) :=
++  ⟨inferInstance, inferInstance, inferInstance, inferInstance,
++    Finite.of_injective _ (channelKey_injective X), fun _ => inferInstance⟩
++
++/-- W_L = 𝕜^(𝔠_L) and T_L(c) = e_c -/
++abbrev StdW (𝕜 : Type u) [Field 𝕜] := StdAdmitted X →₀ 𝕜
++
++def stdTerm (𝕜 : Type u) [Field 𝕜] : StdAdmitted X → StdW X 𝕜 := fun c => Finsupp.single c 1
++
++def stdExpansion (𝕜 : Type u) [Field 𝕜] : FullExpansion (stdInput X) (stdTerm X 𝕜) :=
++  expandCore (stdInput X) (stdTerm X 𝕜) (std_primitive_core X)
++
++theorem std_term_basis (𝕜 : Type u) [Field 𝕜] :
++    ∀ c, stdTerm X 𝕜 c = (Finsupp.basisSingleOne : Basis (StdAdmitted X) 𝕜 (StdW X 𝕜)) c := by
++  intro c
++  simp [stdTerm]
++
++theorem std_term_injective (𝕜 : Type u) [Field 𝕜] : Function.Injective (stdTerm X 𝕜) := by
++  intro c d h
++  by_contra hne
++  have := congrArg (fun f => f c) h
++  simp [stdTerm, Finsupp.single_apply, Ne.symm hne] at this
++
++theorem std_composite (𝕜 : Type u) [Field 𝕜] (G : Finset (StdAdmitted X)) :
++    (stdExpansion X 𝕜).derived.composite G = G.sum (stdTerm X 𝕜) :=
++  (stdExpansion X 𝕜).rules.composite_eq G
++
++theorem std_closure_exact (𝕜 : Type u) [Field 𝕜] :
++    (stdExpansion X 𝕜).derived.psiSet = Set.univ ∧
++    (stdExpansion X 𝕜).derived.cfgDes = Set.univ ∧
++    (stdExpansion X 𝕜).derived.activeStar = Set.univ ∧
++    (stdExpansion X 𝕜).derived.domains = X.dom ∧
++    (stdExpansion X 𝕜).derived.channels = {c | Formation.admitted (stdBase X) c} := by
++  have R := (stdExpansion X 𝕜).rules
++  have hpsi : (stdExpansion X 𝕜).derived.psiSet = Set.univ := by
++    rw [R.psi_eq]; ext p; exact ⟨fun _ => trivial, fun _ => std_psi X p⟩
++  refine ⟨hpsi, R.desc_eq.trans hpsi, ?_, ?_, ?_⟩
++  · rw [R.star_eq, hpsi]
++    ext a; exact ⟨fun _ => trivial, fun _ => ⟨Set.univ, trivial, (std_active X _ _).mpr trivial⟩⟩
++  · rw [R.domain_eq]
++    funext l
++    ext a
++    exact std_assign_domain X l a
++  · ext c
++    exact canonical_channels_exact (stdBase X) (stdTerm X 𝕜) c
++
++/-- Thm 7.3: the data have a standard formation-finite realization. -/
++theorem thm_7_3 (𝕜 : Type u) [Field 𝕜] [Finite M] [Finite Λ] [Finite R] :
++    ∃ (A : FixedInput (Set M) M (Set M) Λ R S V Sig)
++      (T : Admitted A.input.anchored.base → StdW X 𝕜),
++      Nonempty (FullExpansion A.input T) ∧
++      A.records = X.records ∧
++      (∀ e, A.input.anchored.exprAnchor e = anch X e) ∧
++      (∀ p a, A.input.anchored.base.active p a ↔ a ∈ p) ∧
++      (∀ l, A.input.sizes l = none) ∧
++      (∀ c, Formation.admitted A.input.anchored.base c ↔
++        (c.config, c.material, c.kind, c.role) ∈ X.roleSeed ∧
++        ∃ h : c.material ∈ X.dom c.kind, X.q c.kind ⟨c.material, h⟩ = c.value) ∧
++      Finite (Admitted A.input.anchored.base) :=
++  ⟨stdFixed X, stdTerm X 𝕜, ⟨stdExpansion X 𝕜⟩, rfl, fun _ => rfl, std_active X,
++    fun _ => rfl, std_admitted_exact X, (std_formation_finite X).2.2.2.2.1⟩
++
++end Realization
++
++end
++end DSDFormal.Formation.B10
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB10D.lean b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB10D.lean
+new file mode 100644
+index 00000000..210490a3
+--- /dev/null
++++ b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB10D.lean
+@@ -0,0 +1,213 @@
++import DSDFormal.FormationB12
++
++/- B10D — V2 Thm 6.17(i) (staged determinacy of the closure stages) and a
++   Def 6.1 (full formation descriptor) correspondence, on the B12 typed
++   record of an actual FullExpansion.
++   Thm 6.17(i) is stated for two full models with the same typed carriers
++   but possibly different primitive data, term spaces and term maps:
++   * Stage 4 closure fields are equal whenever the Stage 0–3 data used by
++     Ψ and the activity relation agree;
++   * Stage 6 closure fields are equal whenever additionally the Stage 5
++     assignment and the role relation agree;
++   * Stage 7 fields (term, finite-family domain, composite) are equal
++     whenever the full base data agree and both term maps are the
++     restriction of one candidate-level map J to admitted channels
++     (equivalently: the same T on the common admitted-channel set).
++   Typed fragment; not a ZFC set-code theorem. -/
++namespace DSDFormal.Formation.B10D
++
++universe u
++noncomputable section
++open Classical L01 L02 B02 B12
++
++variable {E M P K R S : Type u} {V : K → Type u} {Sig : MaterialSignature.{u}}
++variable {𝕜 : Type u} [Field 𝕜]
++
++/-- the Stage ≤ 3 data on which Ψ and activity depend -/
++structure AgreeThree (D D' : Formation.Premodel E M P K R V) : Prop where
++  exprDes : D.exprDes = D'.exprDes
++  restriction : D.restriction = D'.restriction
++  realization : D.realization = D'.realization
++  cfgAdm : D.cfgAdm = D'.cfgAdm
++  coherent : D.coherent = D'.coherent
++  boundary : D.boundary = D'.boundary
++  active : D.active = D'.active
++
++theorem psi_congr {D D' : Formation.Premodel E M P K R V} (h : AgreeThree D D') :
++    Formation.psi D = Formation.psi D' := by
++  funext p
++  simp only [Formation.psi, h.exprDes, h.restriction, h.realization, h.cfgAdm, h.coherent,
++    h.boundary]
++
++section Stages
++variable (A B : FixedInput E M P K R S V Sig)
++variable {W W' : Type u} [AddCommGroup W] [Module 𝕜 W] [AddCommGroup W'] [Module 𝕜 W']
++variable {T : Admitted A.input.anchored.base → W} {T' : Admitted B.input.anchored.base → W'}
++
++/-- Thm 6.17(i), first clause: the Stage 4 truncation field is determined by Stage 3. -/
++theorem stage_four_determined (X : FullExpansion A.input T) (Y : FullExpansion B.input T')
++    (h : AgreeThree A.input.anchored.base B.input.anchored.base) :
++    (fullFields (𝕜 := 𝕜) A X 4).down.psi = (fullFields (𝕜 := 𝕜) B Y 4).down.psi ∧
++    (fullFields (𝕜 := 𝕜) A X 4).down.activeStar = (fullFields (𝕜 := 𝕜) B Y 4).down.activeStar ∧
++    (fullFields (𝕜 := 𝕜) A X 4).down.desc = (fullFields (𝕜 := 𝕜) B Y 4).down.desc ∧
++    (fullFields (𝕜 := 𝕜) A X 4).down.cfgClass = (fullFields (𝕜 := 𝕜) B Y 4).down.cfgClass ∧
++    (fullFields (𝕜 := 𝕜) A X 4).down.activeUnion =
++      (fullFields (𝕜 := 𝕜) B Y 4).down.activeUnion := by
++  have hx := closure_eq_canonical _ _ _ X.rules
++  have hy := closure_eq_canonical _ _ _ Y.rules
++  have hp := psi_congr h
++  change X.derived.psiSet = Y.derived.psiSet ∧ X.derived.activeStar = Y.derived.activeStar ∧
++    X.derived.cfgDes = Y.derived.cfgDes ∧ X.derived.cfgClass = Y.derived.cfgClass ∧
++    X.derived.activeSet = Y.derived.activeSet
++  rw [hx, hy]
++  simp only [canonicalClosure, hp, h.active]
++  refine ⟨?_, ?_, ?_, ?_, ?_⟩
++  all_goals trivial
++
++/-- the Stage 5 derived fields are determined by activity and the assignment -/
++theorem stage_five_determined (X : FullExpansion A.input T) (Y : FullExpansion B.input T')
++    (hact : A.input.anchored.base.active = B.input.anchored.base.active)
++    (hq : A.input.anchored.base.assignment = B.input.anchored.base.assignment) :
++    (fullFields (𝕜 := 𝕜) A X 5).down.domain = (fullFields (𝕜 := 𝕜) B Y 5).down.domain ∧
++    (fullFields (𝕜 := 𝕜) A X 5).down.graph = (fullFields (𝕜 := 𝕜) B Y 5).down.graph ∧
++    (fullFields (𝕜 := 𝕜) A X 5).down.localDomains =
++      (fullFields (𝕜 := 𝕜) B Y 5).down.localDomains ∧
++    (fullFields (𝕜 := 𝕜) A X 5).down.localGraphs =
++      (fullFields (𝕜 := 𝕜) B Y 5).down.localGraphs := by
++  have hx := closure_eq_canonical _ _ _ X.rules
++  have hy := closure_eq_canonical _ _ _ Y.rules
++  change X.derived.domains = Y.derived.domains ∧ X.derived.graphs = Y.derived.graphs ∧
++    X.derived.localDomains = Y.derived.localDomains ∧
++    X.derived.localGraphs = Y.derived.localGraphs
++  rw [hx, hy]
++  simp only [canonicalClosure, assignmentDomain, assignmentGraph, hact, hq]
++  refine ⟨?_, ?_, ?_, ?_⟩
++  all_goals
++    first
++    | (funext k; ext a; simp only [assignmentDomain, hq])
++    | (funext k; ext a; simp only [assignmentGraph, hq])
++    | trivial
++
++/-- Thm 6.17(i), second clause: the Stage 6 truncation field is determined by
++    Stage 5 together with the role relation. -/
++theorem stage_six_determined (X : FullExpansion A.input T) (Y : FullExpansion B.input T')
++    (h : AgreeThree A.input.anchored.base B.input.anchored.base)
++    (hq : A.input.anchored.base.assignment = B.input.anchored.base.assignment)
++    (hr : A.input.anchored.base.role = B.input.anchored.base.role) :
++    (fullFields (𝕜 := 𝕜) A X 6).down.role = (fullFields (𝕜 := 𝕜) B Y 6).down.role ∧
++    (fullFields (𝕜 := 𝕜) A X 6).down.universeSet = (fullFields (𝕜 := 𝕜) B Y 6).down.universeSet ∧
++    (fullFields (𝕜 := 𝕜) A X 6).down.channelPred = (fullFields (𝕜 := 𝕜) B Y 6).down.channelPred ∧
++    (fullFields (𝕜 := 𝕜) A X 6).down.channels = (fullFields (𝕜 := 𝕜) B Y 6).down.channels := by
++  have hx := closure_eq_canonical _ _ _ X.rules
++  have hy := closure_eq_canonical _ _ _ Y.rules
++  have hp := psi_congr h
++  change A.input.anchored.base.role = B.input.anchored.base.role ∧
++    X.derived.universeSet = Y.derived.universeSet ∧
++    X.derived.channelPred = Y.derived.channelPred ∧ X.derived.channels = Y.derived.channels
++  rw [hx, hy]
++  simp only [canonicalClosure, assignmentGraph, hp, h.active, hq, hr]
++  refine ⟨?_, ?_, ?_, ?_⟩
++  all_goals trivial
++
++end Stages
++
++section StageSeven
++variable (A B : FixedInput E M P K R S V Sig)
++variable {W : Type u} [AddCommGroup W] [Module 𝕜 W]
++
++theorem lift_sum (D : Formation.Premodel E M P K R V) (J : Formation.Channel P M K R V → W)
++    (F : Finset (Formation.Channel P M K R V)) (h : ∀ c ∈ F, Formation.admitted D c) :
++    (liftFamily D F h).sum (fun c => J c.val) = F.sum J := by
++  unfold liftFamily
++  rw [Finset.sum_map]
++  exact Finset.sum_attach F J
++
++/-- Thm 6.17(i), third clause: the Stage 7 truncation field is determined by
++    Stage 6 together with W and T. Both term maps are the restriction of one
++    candidate-level J (i.e. the same T on the common admitted-channel set). -/
++theorem stage_seven_determined (J : Formation.Channel P M K R V → W)
++    (X : FullExpansion A.input (fun c => J c.val))
++    (Y : FullExpansion B.input (fun c => J c.val))
++    (hb : A.input.anchored.base = B.input.anchored.base) :
++    (fullFields (𝕜 := 𝕜) A X 7).term = (fullFields (𝕜 := 𝕜) B Y 7).term ∧
++    (fullFields (𝕜 := 𝕜) A X 7).families = (fullFields (𝕜 := 𝕜) B Y 7).families ∧
++    (fullFields (𝕜 := 𝕜) A X 7).composite = (fullFields (𝕜 := 𝕜) B Y 7).composite := by
++  have hx := closure_eq_canonical _ _ _ X.rules
++  have hy := closure_eq_canonical _ _ _ Y.rules
++  change partialTerm A (fun c => J c.val) = partialTerm B (fun c => J c.val) ∧
++    X.derived.families = Y.derived.families ∧ partialComposite A X = partialComposite B Y
++  refine ⟨?_, ?_, ?_⟩
++  · funext c
++    unfold partialTerm
++    simp only [hb]
++  · rw [hx, hy]
++    simp only [canonicalClosure, assignmentGraph, hb]
++  · funext F
++    unfold partialComposite
++    by_cases hF : ∀ c ∈ F, Formation.admitted A.input.anchored.base c
++    · have hF' : ∀ c ∈ F, Formation.admitted B.input.anchored.base c := hb ▸ hF
++      rw [dif_pos hF, dif_pos hF', X.rules.composite_eq, Y.rules.composite_eq,
++        lift_sum, lift_sum]
++    · have hF' : ¬ ∀ c ∈ F, Formation.admitted B.input.anchored.base c := hb ▸ hF
++      rw [dif_neg hF, dif_neg hF']
++
++/-- every term map on admitted channels is the restriction of a candidate-level map -/
++theorem term_is_restriction (D : Formation.Premodel E M P K R V) (T : Admitted D → W) :
++    ∃ J : Formation.Channel P M K R V → W, T = fun c => J c.val :=
++  ⟨fun c => if h : Formation.admitted D c then T ⟨c, h⟩ else 0, by
++    funext c
++    simp [c.property]⟩
++
++end StageSeven
++
++/-! ## Def 6.1 — the full static formation descriptor Σ_L -/
++section Descriptor
++variable (A : FixedInput E M P K R S V Sig)
++variable {W : Type u} [AddCommGroup W] [Module 𝕜 W] {T : Admitted A.input.anchored.base → W}
++
++/-- Σ_L is the Stage-7 record of the actual full expansion (header = Stage 0). -/
++def descriptor (X : FullExpansion A.input T) : Record S Sig 𝕜 7 :=
++  truncation (𝕜 := 𝕜) A X 7
++
++/-- Σ_L retains the full candidate configuration class 𝒫 (as the header carrier)
++    and the full expression, material, kind and role carriers. -/
++theorem descriptor_carriers (X : FullExpansion A.input T) :
++    (descriptor (𝕜 := 𝕜) A X).1.P = P ∧ (descriptor (𝕜 := 𝕜) A X).1.E = E ∧
++    (descriptor (𝕜 := 𝕜) A X).1.M = M ∧ (descriptor (𝕜 := 𝕜) A X).1.K = K ∧
++    (descriptor (𝕜 := 𝕜) A X).1.R = R :=
++  ⟨rfl, rfl, rfl, rfl, rfl⟩
++
++/-- configurations that fail to be describable stay in Σ_L, marked by DesCfg -/
++theorem descriptor_desc_iff (X : FullExpansion A.input T) (p : P) :
++    p ∈ ((descriptor (𝕜 := 𝕜) A X).2 ⟨4, by omega⟩).down.desc ↔
++      Formation.psi A.input.anchored.base p := by
++  change p ∈ X.derived.cfgDes ↔ _
++  rw [X.rules.desc_eq, X.rules.psi_eq]
++  rfl
++
++/-- the listed Σ_L components are the actual model data -/
++theorem descriptor_components (X : FullExpansion A.input T) :
++    ((descriptor (𝕜 := 𝕜) A X).2 ⟨1, by omega⟩).down =
++      (A.input.anchored.base.exprAdm, A.input.anchored.base.exprDes) ∧
++    ((descriptor (𝕜 := 𝕜) A X).2 ⟨2, by omega⟩).down = A.input.anchored.base.restriction ∧
++    ((descriptor (𝕜 := 𝕜) A X).2 ⟨3, by omega⟩).down =
++      (A.input.anchored.base.realization, A.input.anchored.base.cfgAdm,
++        A.input.anchored.base.coherent, A.input.anchored.base.boundary) ∧
++    ((descriptor (𝕜 := 𝕜) A X).2 ⟨5, by omega⟩).down.assignment =
++      A.input.anchored.base.assignment ∧
++    ((descriptor (𝕜 := 𝕜) A X).2 ⟨5, by omega⟩).down.sizes = A.input.sizes ∧
++    ((descriptor (𝕜 := 𝕜) A X).2 ⟨6, by omega⟩).down.role = A.input.anchored.base.role ∧
++    ((descriptor (𝕜 := 𝕜) A X).2 ⟨6, by omega⟩).down.channels = X.derived.channels ∧
++    ((descriptor (𝕜 := 𝕜) A X).2 ⟨7, by omega⟩).W = W ∧
++    ((descriptor (𝕜 := 𝕜) A X).2 ⟨7, by omega⟩).families = X.derived.families :=
++  ⟨rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl⟩
++
++/-- Σ_L is a function of the primitive input and T (closure uniqueness). -/
++theorem descriptor_unique (X Y : FullExpansion A.input T) :
++    descriptor (𝕜 := 𝕜) A X = descriptor (𝕜 := 𝕜) A Y := by
++  rw [full_expansion_unique A.input T X Y]
++
++end Descriptor
++
++end
++end DSDFormal.Formation.B10D
+-- 
+2.43.0
+

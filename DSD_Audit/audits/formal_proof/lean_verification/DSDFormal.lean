@@ -24,3 +24,5 @@ import DSDFormal.FormationB091
 import DSDFormal.FormationB11
 import DSDFormal.FormationB12
 import DSDFormal.FormationB13
+import DSDFormal.FormationB10
+import DSDFormal.FormationB10D

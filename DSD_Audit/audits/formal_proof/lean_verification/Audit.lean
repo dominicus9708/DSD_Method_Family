@@ -1,6 +1,8 @@
 import DSDFormal
 import DSDFormal.FormationL03Comparison
 import DSDFormal.FormationL03cRestriction
+import DSDFormal.FormationB10
+import DSDFormal.FormationB10D
 
 #print axioms DSDFormal.Formation.closureIV_unique
 #print axioms DSDFormal.Formation.closureVI_unique
@@ -504,3 +506,46 @@ import DSDFormal.FormationL03cRestriction
 #print axioms DSDFormal.Formation.B13.assigned_item_outside_active_union
 #print axioms DSDFormal.Formation.B13.induced_soundV_fails
 #print axioms DSDFormal.Formation.B13.induced_not_full
+#print axioms DSDFormal.Formation.B10.one_no_negligible
+#print axioms DSDFormal.Formation.B10.one_anchor_domain
+#print axioms DSDFormal.Formation.B10.one_psi
+#print axioms DSDFormal.Formation.B10.one_active_star
+#print axioms DSDFormal.Formation.B10.one_preserves
+#print axioms DSDFormal.Formation.B10.one_primitive_core
+#print axioms DSDFormal.Formation.B10.one_admitted_exact
+#print axioms DSDFormal.Formation.B10.one_admitted_unique
+#print axioms DSDFormal.Formation.B10.one_full_model
+#print axioms DSDFormal.Formation.B10.one_closure_exact
+#print axioms DSDFormal.Formation.B10.one_families_exact
+#print axioms DSDFormal.Formation.B10.one_composites
+#print axioms DSDFormal.Formation.B10.one_formation_finite
+#print axioms DSDFormal.Formation.B10.one_zero_space
+#print axioms DSDFormal.Formation.B10.thm_7_1
+#print axioms DSDFormal.Formation.B10.anch_domain
+#print axioms DSDFormal.Formation.B10.std_no_negligible
+#print axioms DSDFormal.Formation.B10.std_active
+#print axioms DSDFormal.Formation.B10.anch_preserves
+#print axioms DSDFormal.Formation.B10.std_psi
+#print axioms DSDFormal.Formation.B10.std_active_star
+#print axioms DSDFormal.Formation.B10.std_assign_domain
+#print axioms DSDFormal.Formation.B10.std_primitive_core
+#print axioms DSDFormal.Formation.B10.std_admitted_exact
+#print axioms DSDFormal.Formation.B10.std_admitted_mk
+#print axioms DSDFormal.Formation.B10.channelKey_injective
+#print axioms DSDFormal.Formation.B10.std_formation_finite
+#print axioms DSDFormal.Formation.B10.std_term_basis
+#print axioms DSDFormal.Formation.B10.std_term_injective
+#print axioms DSDFormal.Formation.B10.std_composite
+#print axioms DSDFormal.Formation.B10.std_closure_exact
+#print axioms DSDFormal.Formation.B10.thm_7_3
+#print axioms DSDFormal.Formation.B10D.psi_congr
+#print axioms DSDFormal.Formation.B10D.stage_four_determined
+#print axioms DSDFormal.Formation.B10D.stage_five_determined
+#print axioms DSDFormal.Formation.B10D.stage_six_determined
+#print axioms DSDFormal.Formation.B10D.lift_sum
+#print axioms DSDFormal.Formation.B10D.stage_seven_determined
+#print axioms DSDFormal.Formation.B10D.term_is_restriction
+#print axioms DSDFormal.Formation.B10D.descriptor_carriers
+#print axioms DSDFormal.Formation.B10D.descriptor_desc_iff
+#print axioms DSDFormal.Formation.B10D.descriptor_components
+#print axioms DSDFormal.Formation.B10D.descriptor_unique
