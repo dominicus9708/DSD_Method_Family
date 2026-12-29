@@ -1,0 +1,40 @@
+{
+  "status": "KERNEL_CHECKED_FRAGMENT_GPT_DUAL_CI_MATCH",
+  "tested_commit": "d4baedbf3af398a741334d19f82f507fe1186948",
+  "strict_modules": 30,
+  "registered_reports": 535,
+  "formation_workstream": 524,
+  "property_namespace": 11,
+  "previous_registered": 533,
+  "exact_previous_prefix": true,
+  "dual_job_logs_identical": true,
+  "normalized_sha256": "05519a980f890542d5e0074608724b67f2b93cc5f37793de172e1bf9c43b7360",
+  "push": {
+    "run": 52565600667,
+    "job": 162643890299,
+    "artifact": 18163377698
+  },
+  "pull_request": {
+    "run": 52565612656,
+    "job": 162643936175,
+    "artifact": 18162668434
+  },
+  "lean_warnings": 0,
+  "nonstandard_axioms": 0,
+  "github_action_warning": "Node.js 20 deprecation",
+  "proposed_delta": {
+    "F": 1,
+    "H": 1
+  },
+  "proposed_cumulative": {
+    "C": 153,
+    "Cx": 22,
+    "F": 226,
+    "P": 19,
+    "S": 27,
+    "H": 88
+  },
+  "claude_replay": "OPEN",
+  "direct_lean_locator_open": "Corollary 7.2",
+  "v2_main_public_edition": "unchanged"
+}
