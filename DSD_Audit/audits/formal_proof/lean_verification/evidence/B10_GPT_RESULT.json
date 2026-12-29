@@ -1,0 +1,53 @@
+{
+  "tested_commit": "125f62ea93d912f6eb4a4c37d0ac9fcb9aa6a192",
+  "push": {
+    "run_id": 52524430281,
+    "job_id": 162501778114,
+    "conclusion": "success",
+    "artifact_id": 18145483434
+  },
+  "pull_request": {
+    "run_id": 52524624483,
+    "job_id": 162502436784,
+    "conclusion": "success",
+    "artifact_id": 18145589699
+  },
+  "strict_modules": 27,
+  "registered": 518,
+  "prior_registered": 475,
+  "new_registered": 43,
+  "normalized_report_sha256": "46370028a62f9f6af30e105cc869a8155f234fdea0259e2041ee8671b717a262",
+  "push_pr_report_exact_match": true,
+  "claude_report_exact_match": true,
+  "prior_475_exact_prefix": true,
+  "lean_warnings": 0,
+  "actions_node_deprecation_warning": true,
+  "nonstandard_axioms": 0,
+  "status": "KERNEL_CHECKED_FRAGMENT / CROSS_REPLAY_MATCH",
+  "gpt_grade_delta": {
+    "C": 11,
+    "F": 18,
+    "P": 1,
+    "H": 13
+  },
+  "claude_grade_delta": {
+    "C": 11,
+    "F": 19,
+    "H": 13
+  },
+  "cumulative_provisional": {
+    "C": 153,
+    "Cx": 22,
+    "F": 219,
+    "P": 19,
+    "S": 27,
+    "H": 78
+  },
+  "reverse_locators_if_accepted": {
+    "total": 80,
+    "unlinked": 1,
+    "remaining": "Cor 7.2"
+  },
+  "source_review": "GPT typed correspondence reviewed; separate joint grade/remark review and ZFC coding open",
+  "normalization": "exact #print axioms report text lines extracted from actual job logs; LF; same as Claude file"
+}
