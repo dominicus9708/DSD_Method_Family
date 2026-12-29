@@ -549,3 +549,7 @@ import DSDFormal.FormationB10D
 #print axioms DSDFormal.Formation.B10D.descriptor_desc_iff
 #print axioms DSDFormal.Formation.B10D.descriptor_components
 #print axioms DSDFormal.Formation.B10D.descriptor_unique
+#print axioms DSDFormal.Formation.B101.to_role_seed_bijective
+#print axioms DSDFormal.Formation.B101.admitted_role_card
+#print axioms DSDFormal.Formation.B101.assignment_exact
+#print axioms DSDFormal.Formation.B101.standard_witness_certificate
