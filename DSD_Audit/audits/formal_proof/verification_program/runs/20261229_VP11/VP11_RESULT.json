@@ -1,0 +1,175 @@
+{
+  "algebra_ground_equations": {
+    "field_equations": 58,
+    "module_equations": 20
+  },
+  "bounded_formulas": 22,
+  "bounded_proof_rules": {
+    "at": 3767,
+    "atom": 9718,
+    "both": 1,
+    "every": 4894,
+    "forall_members": 4448,
+    "iff": 12,
+    "left_false": 197,
+    "pick": 4846,
+    "right_true": 81
+  },
+  "bounded_proof_rules_total": 27964,
+  "certificate_file_sha256": "412fa420b813e774ab1d8c89fb4313acbaa2279ef24ebc2334279f62625e1529",
+  "closed_formula": true,
+  "contract_sha256": "a79a2949fffbbf01deb3411397eb72822799b286fa02b6266fc0b91d4c6c4d7f",
+  "diagram": {
+    "adjunction_instantiations": 2017,
+    "adjunction_nd_rules": {
+      "all_e": 8,
+      "all_i": 3,
+      "and_e": 3,
+      "and_i": 2,
+      "eq_refl": 2,
+      "eq_subst": 2,
+      "ex_e": 4,
+      "ex_i": 3,
+      "hyp": 19,
+      "iff_e": 8,
+      "iff_i": 1,
+      "imp_e": 8,
+      "imp_i": 2,
+      "or_e": 3,
+      "or_i": 5,
+      "pairing": 2,
+      "union": 1
+    },
+    "distinctness_certificates": 55278,
+    "node_introductions": 333
+  },
+  "formula_file_sha256": "4fa61e2e00f871b9ea2f58697cbaf03a0f5cc1ee0a33d5bd1956aa6f5be68232",
+  "negative_controls": [
+    {
+      "mutation": "missing_distinction",
+      "rejected": "missing distinction certificates"
+    },
+    {
+      "mutation": "forged_distinction",
+      "rejected": "invalid symmetric-difference witness"
+    },
+    {
+      "mutation": "cyclic_diagram",
+      "rejected": "non-well-founded node"
+    },
+    {
+      "mutation": "missing_universal_instance",
+      "rejected": "incomplete or duplicated bounded quantifier instances"
+    },
+    {
+      "mutation": "duplicate_universal_instance",
+      "rejected": "incomplete or duplicated bounded quantifier instances"
+    },
+    {
+      "mutation": "outside_existential_witness",
+      "rejected": "out-of-domain quantifier witness"
+    },
+    {
+      "mutation": "false_atom_certificate",
+      "rejected": "false diagram atom"
+    },
+    {
+      "mutation": "unproved_false_implication",
+      "rejected": "false diagram atom"
+    },
+    {
+      "mutation": "unbound_formula_variable",
+      "rejected": "unbound term"
+    },
+    {
+      "mutation": "negative_quantifier_domain",
+      "rejected": "negative node reference"
+    },
+    {
+      "mutation": "oversized_quantifier_domain",
+      "rejected": "quantifier domain node range"
+    },
+    {
+      "mutation": "unexpected_formula_argument",
+      "rejected": "formula arity"
+    },
+    {
+      "mutation": "boolean_node_alias",
+      "rejected": "wrong membership introduction"
+    },
+    {
+      "mutation": "forall_eigenvariable_leak",
+      "rejected": "forall eigenvariable escapes assumption"
+    },
+    {
+      "mutation": "exists_eigenvariable_leak",
+      "rejected": "exists eigenvariable escapes conclusion"
+    },
+    {
+      "mutation": "equality_substitution_capture",
+      "rejected": "capture"
+    },
+    {
+      "mutation": "extensionality_wrong_premise",
+      "rejected": "formula mismatch"
+    },
+    {
+      "mutation": "singleton_wrong_conclusion",
+      "rejected": "formula mismatch"
+    },
+    {
+      "mutation": "sentence_changed",
+      "rejected": "certificate target mismatch"
+    },
+    {
+      "mutation": "mutated_I",
+      "rejected": "false diagram atom"
+    },
+    {
+      "mutation": "mutated_II",
+      "rejected": "out-of-domain quantifier witness"
+    },
+    {
+      "mutation": "mutated_III",
+      "rejected": "out-of-domain quantifier witness"
+    },
+    {
+      "mutation": "mutated_V",
+      "rejected": "false diagram atom"
+    },
+    {
+      "mutation": "mutated_IV",
+      "rejected": "incomplete or duplicated bounded quantifier instances"
+    },
+    {
+      "mutation": "mutated_VI",
+      "rejected": "incomplete or duplicated bounded quantifier instances"
+    },
+    {
+      "mutation": "mutated_VII_singleton_case",
+      "rejected": "false diagram atom"
+    }
+  ],
+  "schema": "DSD-VP11-replay-v1",
+  "scope": "exact specialized FOL witness, checked ND adjunction and singleton powerset; finite-diagram and signed bounded proof rules are derived macros with external soundness argument; not third-party/kernel-verified full ZFC formalization",
+  "sentence_ast_sha256": "da4599635e1da1dfeb56df7d9f1ded59a22611ed0a50b148795014786ca97fa0",
+  "singleton_powerset_nd_rules": {
+    "all_e": 9,
+    "all_i": 5,
+    "bot_e": 3,
+    "em": 1,
+    "eq_subst": 4,
+    "ext": 2,
+    "hyp": 20,
+    "iff_e": 7,
+    "iff_i": 3,
+    "imp_e": 9,
+    "imp_i": 7,
+    "or_e": 2,
+    "or_i": 2
+  },
+  "singleton_powerset_nd_steps": 74,
+  "source_sha256": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7",
+  "status": "PROJECT_DERIVED_CALCULUS_REPLAY_PASS",
+  "witness_sha256": "e9c6a2836dd86a58499b874aed9ab7a2256f17a6a22fff0706cc3f5bd1754a1a"
+}
