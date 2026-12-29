@@ -1,0 +1,41 @@
+{
+  "status": "KERNEL_CHECKED_FRAGMENT_GPT_DUAL_CI_MATCH",
+  "tested_commit": "c8572eb9a53774c29be7da684ba64c933fc92304",
+  "strict_modules": 29,
+  "registered_reports": 533,
+  "previous_registered": 522,
+  "exact_previous_prefix": true,
+  "dual_job_logs_identical": true,
+  "normalized_sha256": "e7f92967dfefb19a150f14da8d24c21447f93bbce5fbc6f185e2be1251a24a90",
+  "push": {
+    "run": 52544849087,
+    "job": 162571759569,
+    "artifact": 18154957876
+  },
+  "pull_request": {
+    "run": 52544862213,
+    "job": 162571805111,
+    "artifact": 18154722098
+  },
+  "lean_warnings": 0,
+  "nonstandard_axioms": 0,
+  "github_action_warning": "Node.js 20 deprecation",
+  "failed_attempts": [
+    "45c6eb29a79c492ccbcd62fadd56cfd148ab03ba",
+    "54ae8cc14c0a038c7249898ea63dabfd5ce48bf6"
+  ],
+  "proposed_addendum": {
+    "F": 3,
+    "H": 8
+  },
+  "proposed_cumulative": {
+    "C": 153,
+    "Cx": 22,
+    "F": 225,
+    "P": 19,
+    "S": 27,
+    "H": 87
+  },
+  "claude_replay": "OPEN",
+  "v2_main_public_edition": "unchanged"
+}

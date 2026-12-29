@@ -564,3 +564,5 @@ import DSDFormal.FormationB10D
 #print axioms DSDFormal.Formation.B102.stage_six_record_eq
 #print axioms DSDFormal.Formation.B102.premodel_eq_of_inputs
 #print axioms DSDFormal.Formation.B102.stage_seven_record_eq
+#print axioms DSDFormal.Formation.B103.descriptor_complete_projections
+#print axioms DSDFormal.Formation.B103.descriptor_term_domain_certificate
