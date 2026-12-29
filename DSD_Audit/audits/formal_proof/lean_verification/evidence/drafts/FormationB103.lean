@@ -76,7 +76,7 @@ theorem descriptor_term_domain_certificate (X : FullExpansion A.input T) :
       (¬ ∀ c ∈ F, Formation.admitted A.input.anchored.base c) →
         (d.2 ⟨7, by decide⟩).composite F = none) := by
   exact ⟨partial_term_admitted A, partial_term_absent A, X.rules.families_eq,
-    stage_seven_composite A X, partial_composite_absent A X⟩
+    stage_seven_composite (𝕜 := 𝕜) A X, partial_composite_absent A X⟩
 
 end
 end DSDFormal.Formation.B103
