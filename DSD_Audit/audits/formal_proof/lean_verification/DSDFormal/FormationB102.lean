@@ -102,8 +102,8 @@ theorem term_field_heq {C D : Core S Sig} (hc : C = D)
     (ht : HEq x.term y.term) (hf : HEq x.families y.families)
     (hs : HEq x.composite y.composite) : HEq x y := by
   subst D
-  rcases x with ⟨W,a,m,t,f,s⟩
-  rcases y with ⟨W',a',m',t',f',s'⟩
+  rcases x with @⟨W,a,m,t,f,s⟩
+  rcases y with @⟨W',a',m',t',f',s'⟩
   change W = W' at hW
   subst W'
   have ea : a = a' := eq_of_heq hadd
@@ -160,7 +160,7 @@ theorem stage_four_record_eq (X : FullExpansion A.input T)
     truncation (𝕜 := 𝕜) A X 4 = truncation (𝕜 := 𝕜) B Y 4 := by
   have hc : fullCore A = fullCore B :=
     congrArg (fun r : Record S Sig 𝕜 3 => r.1) h
-  have hd := stage_four_determined A B X Y (stage_three_inputs A B X Y h).2
+  have hd := stage_four_determined (𝕜 := 𝕜) A B X Y (stage_three_inputs A B X Y h).2
   apply record_succ_eq (k := 3) _ _ h
   exact config_field_heq hc _ _ (heq_of_eq hd.1) (heq_of_eq hd.2.1)
     (heq_of_eq hd.2.2.1) (heq_of_eq hd.2.2.2.1) (heq_of_eq hd.2.2.2.2)
@@ -183,7 +183,7 @@ theorem stage_six_record_eq (X : FullExpansion A.input T)
     congrArg (fun r : Record S Sig 𝕜 5 => r.1) h
   have h3 : truncation (𝕜 := 𝕜) A X 3 = truncation (𝕜 := 𝕜) B Y 3 :=
     congrArg (reduce (by decide : 3 ≤ 5)) h
-  have hd := stage_six_determined A B X Y (stage_three_inputs A B X Y h3).2
+  have hd := stage_six_determined (𝕜 := 𝕜) A B X Y (stage_three_inputs A B X Y h3).2
     (stage_five_assignment_eq A B X Y h) hr
   apply record_succ_eq (k := 5) _ _ h
   exact channel_field_heq hc _ _ (heq_of_eq hd.1) (heq_of_eq hd.2.1)
@@ -235,7 +235,7 @@ theorem stage_seven_record_eq (J : Formation.Channel P M K R V → W)
     eq_of_heq (record_congr_heq
       (fun r : Record S Sig 𝕜 6 => (r.2 ⟨6, by decide⟩).down.role) h)
   have hb := premodel_eq_of_inputs hp.1 hp.2 (stage_five_assignment_eq A B X Y h5) hr
-  have hd := stage_seven_determined A B J X Y hb
+  have hd := stage_seven_determined (𝕜 := 𝕜) A B J X Y hb
   apply record_succ_eq (k := 6) _ _ h
   exact term_field_heq hc _ _ rfl HEq.rfl HEq.rfl
     (heq_of_eq hd.1) (heq_of_eq hd.2.1) (heq_of_eq hd.2.2)
