@@ -1,0 +1,44 @@
+{
+  "tested_commit": "cc0290d48de441765a9515504d0f495991175f06",
+  "push": {
+    "run_id": 52537146410,
+    "job_id": 162545219534,
+    "artifact_id": 18151627000,
+    "conclusion": "success"
+  },
+  "pull_request": {
+    "run_id": 52537156546,
+    "job_id": 162545254591,
+    "artifact_id": 18152725082,
+    "conclusion": "success"
+  },
+  "strict_modules": 28,
+  "registered": 522,
+  "prior_registered": 518,
+  "new_registered": 4,
+  "normalized_report_sha256": "f20f14910c90bff86b324edd58d07f44732a008590059448b628dbbcac152da9",
+  "push_pr_report_exact_match": true,
+  "prior_518_exact_prefix": true,
+  "lean_warnings": 0,
+  "actions_node_deprecation_warning": true,
+  "nonstandard_axioms": 0,
+  "status": "KERNEL_CHECKED_FRAGMENT / CROSS_CI_REPLAY_MATCH",
+  "gpt_grade_delta": {
+    "F": 3,
+    "H": 1
+  },
+  "cumulative_provisional": {
+    "C": 153,
+    "Cx": 22,
+    "F": 222,
+    "P": 19,
+    "S": 27,
+    "H": 79
+  },
+  "reverse_locators_if_accepted": {
+    "total": 80,
+    "unlinked": 1,
+    "remaining": "Cor 7.2"
+  },
+  "normalization": "actual job log #print axioms lines extracted; LF; exact prefix"
+}
