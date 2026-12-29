@@ -1,0 +1,43 @@
+{
+  "bundle": "B13",
+  "tested_commit": "8699be0b66b21105283bffb1356cddb9629a2a1c",
+  "runs": [
+    {
+      "event": "push",
+      "run": 52409726956,
+      "job": 162118480819,
+      "conclusion": "success"
+    },
+    {
+      "event": "pull_request",
+      "run": 52409731658,
+      "job": 162118496678,
+      "conclusion": "success"
+    }
+  ],
+  "modules": 25,
+  "registered": 475,
+  "previous": 468,
+  "added": 7,
+  "prefix_unchanged": true,
+  "normalized_identical": true,
+  "sha256": "06ca9c56735a98c141a77b6359352d7b2c19c4ceab4e955a9c555d05aa332e6d",
+  "standard_dependencies_only": true,
+  "lean_warnings": 0,
+  "grade_provisional": {
+    "C": 142,
+    "Cx": 22,
+    "F": 201,
+    "P": 18,
+    "S": 27,
+    "H": 65
+  },
+  "reverse_locators": {
+    "total": 80,
+    "prior_unlinked_provisional": 8,
+    "new_supported_link_candidates": 4,
+    "remaining_if_accepted": 4
+  },
+  "independent_source_review": "pending",
+  "editorial_v2_unchanged": true
+}
