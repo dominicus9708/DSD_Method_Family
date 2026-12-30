@@ -1,0 +1,1071 @@
+{
+  "bundle8_reverse_links": "18 accepted as proposed, 2 representative changes, 1 OPEN; separate Thm6.17 enrichment. Locator counts are not proof coverage.",
+  "canonical_committed_hashes": {
+    "certificate": "a22355a0e00a1c9c8cbaa90acc268ed45354483d09748f9ef342bf2c7319b6f9",
+    "formula": "a79a2949fffbbf01deb3411397eb72822799b286fa02b6266fc0b91d4c6c4d7f"
+  },
+  "claude_rebuilt_decoded_equivalence": "REPORTED_BY_CLAUDE; rebuilt packets not attached",
+  "corollary_7_2": "WITNESS_CHECKED + DERIVATION_ARGUMENT_REVIEWED; FORMAL_KERNEL_PROOF_OPEN",
+  "explicit_new_row_agreements": 49,
+  "grades_unchanged": {
+    "C": 153,
+    "Cx": 22,
+    "F": 226,
+    "H": 88,
+    "P": 19,
+    "S": 27
+  },
+  "group_totals": {
+    "B081": {
+      "F": 4,
+      "H": 1
+    },
+    "B091": {
+      "C": 10,
+      "H": 3
+    },
+    "B09D2": {
+      "C": 23
+    },
+    "B09Grid": {
+      "C": 30,
+      "H": 2
+    },
+    "B12": {
+      "F": 5,
+      "H": 16
+    }
+  },
+  "manifest8": {
+    "CLAUDE_SOURCE_GRADE_REVIEW_B081_B13.md": "022cde133dc15111e1df34fb5367b4e040cd15b9e08965f89401bca0e7ee96d9"
+  },
+  "manifest9": {
+    "CLAUDE_VP10_VP11_REVIEW.md": "6981f8958af079971c836371f0588bedc55b3f198eb654f9df666b62e7091749",
+    "VP11_CLAUDE_RECHECK_seed1.json": "ee40c25424255015be4902e5e8b733728d13b0989c526e2deb4befdec00f90b5",
+    "VP11_CLAUDE_RECHECK_seed123_rebuilt.json": "b89ff54de0b610527761f19d0a4fcacaebcb779cfd5213fe813110ca834aa276"
+  },
+  "module_only_agreements": 94,
+  "negative_controls_count": 26,
+  "overlay": [
+    {
+      "declaration": "DSDFormal.Formation.B08.coordinates_of_conditions",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 333
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.strictIso_iff_all_conditions",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 334
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.layerwise_obstruction",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 335
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.assignment_domain_obstruction",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 336
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.role_obstruction",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 337
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.channel_cardinality_obstruction",
+      "evidence": "bundle9 \u00a75",
+      "grade": "P",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 338
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.static_closure_i",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 339
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.static_closure_ii",
+      "evidence": "bundle9 \u00a75",
+      "grade": "P",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 340
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.static_closure_iii",
+      "evidence": "bundle9 \u00a75",
+      "grade": "P",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 341
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.static_closure_iv",
+      "evidence": "bundle9 \u00a75",
+      "grade": "P",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 342
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.static_closure_v",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 343
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.l_core",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 344
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.l_admitted_unique",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 345
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.l_full",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 346
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.m_full",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 347
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.card_L",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 348
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.card_M",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 349
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.dM_ne",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 350
+    },
+    {
+      "declaration": "DSDFormal.Formation.B08.prop_6_22",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 351
+    },
+    {
+      "declaration": "DSDFormal.Formation.B081.channel_cardinal_eq",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 352
+    },
+    {
+      "declaration": "DSDFormal.Formation.B081.channel_cardinal_obstruction",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "F",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 353
+    },
+    {
+      "declaration": "DSDFormal.Formation.B081.full_forward_id",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "F",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 354
+    },
+    {
+      "declaration": "DSDFormal.Formation.B081.full_forward_comp",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "F",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 355
+    },
+    {
+      "declaration": "DSDFormal.Formation.B081.static_closure_iv_full",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "F",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 356
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.grid_cardinality",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 357
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.edge_endpoints",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 358
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.exposed_exact",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 359
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.local_cardinalities",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 360
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.annotation_counts",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 361
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.retained_exact",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 362
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.boundary_iff",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 363
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.small_domain",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 364
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.full_domain",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 365
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.psi_iff",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 366
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.assignment_exact",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 367
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.active_union_exact",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 368
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.primitive_core",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 369
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.full_models",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 370
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.admitted_exact",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 371
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.positive_unique",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 372
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.negative_no_channel",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 373
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.channel_counts",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 374
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.composites",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 375
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.identity_in_two",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 376
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.three_empty",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 377
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.first_branch_three",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 378
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09D2.not_strict",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 379
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.carrier_counts",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 380
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.active_site",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 381
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.active_carrier",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 382
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.psi_all",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 383
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.assign_carrier_iff",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 384
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.primitive_core",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 385
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.full_models",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 386
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.candidate_admitted",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 387
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.admitted_bijective",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 388
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.domain_bijective",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 389
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.allowed_count_G",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 390
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.allowed_count_H",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 391
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.domain_counts",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 392
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.admitted_counts",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 393
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.identity_in_four",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 394
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.five_empty",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 395
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.first_branch_five",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 396
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.not_strict",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 397
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.family_exact",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 398
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.family_sum",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 399
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.role_set_G",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 400
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.role_set_H",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 401
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.three_role_sum",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 402
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.composite_G",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 403
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.composite_H",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 404
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.role_agree_iff",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 405
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.vertical_only_iff",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 406
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.mismatch_coincidence_iff",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 407
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.card_of_iff",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 408
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.mismatch_count",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 409
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.vertical_only_count",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 410
+    },
+    {
+      "declaration": "DSDFormal.Formation.B09Grid.mismatch_coincidence_count",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 411
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.row_major_bijective",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 412
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.mask_decode_membership",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 413
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.mask_reencode",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 414
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.mask_decode_injective",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 415
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.mask_decode_surjective",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 416
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.mask_bijection",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 417
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.d2_config_counts",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 418
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.grid_config_counts",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 419
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.raw_local_family",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 420
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.raw_local_iff",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 421
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.actual_local_agreement",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 422
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.actual_mismatch_count",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 423
+    },
+    {
+      "declaration": "DSDFormal.Formation.B091.actual_mismatch_coincidences",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "C",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 424
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.forward_hom_ext",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 425
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.forward_id_comp",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 426
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.forward_comp_id",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 427
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.forward_assoc",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 428
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.category_id_coords",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 429
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.category_comp_coords",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 430
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.category_comp_terms",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 431
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.emb_hom_ext",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 432
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.emb_id_comp",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 433
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.emb_comp_id",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 434
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.emb_assoc",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 435
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.embedding_inclusion_objects",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 436
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.embedding_inclusion_hom_injective",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 437
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.embedding_inclusion_exact",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 438
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.inclusion_id",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 439
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.inclusion_comp",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 440
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.submodel_refl",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 441
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.submodel_trans",
+      "evidence": "bundle9 \u00a75",
+      "grade": "F",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 442
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.submodel_iff_le",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 443
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.inclusion_material_range",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 444
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.inclusion_term_range",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 445
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.inclusion_other_ranges",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 446
+    },
+    {
+      "declaration": "DSDFormal.Formation.B11.inclusion_value_range",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 447
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.reduce_refl",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "F",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 448
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.reduce_comp",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "F",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 449
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.reduce_header",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 450
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.reduce_field",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 451
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.partial_term_admitted",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 452
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.partial_term_absent",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 453
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.partial_composite_admitted",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 454
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.partial_composite_absent",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 455
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.truncation_header",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 456
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.truncation_field",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 457
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.full_reduce_truncation",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "F",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 458
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.stage_zero_domains",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 459
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.stage_four_actual",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 460
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.stage_five_actual",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 461
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.stage_six_actual",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 462
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.stage_seven_term",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 463
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.stage_five_sizes",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 464
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.stage_seven_domain",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 465
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.stage_seven_composite",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "H",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 466
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.prop_2_5_full",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "F",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 467
+    },
+    {
+      "declaration": "DSDFormal.Formation.B12.static_closure_ii_full",
+      "evidence": "bundle8 verdicts and checks",
+      "grade": "F",
+      "review": "CLAUDE_GPT_MODULE_GRADE_AGREEMENT_ONLY",
+      "row": 468
+    },
+    {
+      "declaration": "DSDFormal.Formation.B13.kept_expression_exists",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 469
+    },
+    {
+      "declaration": "DSDFormal.Formation.B13.induced_predicates",
+      "evidence": "bundle9 \u00a75",
+      "grade": "H",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 470
+    },
+    {
+      "declaration": "DSDFormal.Formation.B13.reduced_psi_absent",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 471
+    },
+    {
+      "declaration": "DSDFormal.Formation.B13.induced_witness_lost",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 472
+    },
+    {
+      "declaration": "DSDFormal.Formation.B13.assigned_item_outside_active_union",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 473
+    },
+    {
+      "declaration": "DSDFormal.Formation.B13.induced_soundV_fails",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 474
+    },
+    {
+      "declaration": "DSDFormal.Formation.B13.induced_not_full",
+      "evidence": "bundle9 \u00a75",
+      "grade": "C",
+      "review": "EXPLICIT_CLAUDE_GPT_ROW_AGREEMENT",
+      "row": 475
+    }
+  ],
+  "registry_input_sha256": "7dc024883d93a04d0641b8e8b139f87e945b1a52a53b9e55b4e269bd490af7e4",
+  "registry_total": 535,
+  "status": "RECEIPTS_VERIFIED",
+  "vp10_committed_hashes": {
+    "BOUNDED_RESULT.json": "c53a55fb1a80278fe0bb84b8da15e979eea8fcadcca5df9689cd7eafe83d80c2",
+    "VP10_RESULT.json": "da5b4e6c28f31beebff15782a918378814375edc8be7a996a3a061a96f870451",
+    "WITNESS.json": "e9c6a2836dd86a58499b874aed9ab7a2256f17a6a22fff0706cc3f5bd1754a1a"
+  },
+  "vp11_seed123_report_differences": {
+    "certificate_file_sha256": {
+      "claude_rebuilt": "7e1ec52e4e15ac584a0c9a2f683f23cc34c5aa178d77898103735f591f83a876",
+      "committed": "412fa420b813e774ab1d8c89fb4313acbaa2279ef24ebc2334279f62625e1529"
+    },
+    "formula_file_sha256": {
+      "claude_rebuilt": "353a6e70f903db5e2641669b9e6ce1f5260c658739b8b3994a48aa7af419737e",
+      "committed": "4fa61e2e00f871b9ea2f58697cbaf03a0f5cc1ee0a33d5bd1956aa6f5be68232"
+    }
+  },
+  "vp11_seed1_byte_match_and_GPT_fresh_recheck": true
+}
