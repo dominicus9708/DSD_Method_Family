@@ -1,0 +1,518 @@
+{
+  "B08_individual_grade": "No new explicit disposition on earlier F/P two-declaration distinction; preserve historical GPT provisional grades.",
+  "B11_B13_new_row_assignments": "Aggregate grades agree; the new 30 row-by-row assignments in current GPT registry were not explicitly independently reviewed by this report.",
+  "counts": {
+    "existing_locator_enrichment_not_new": 1,
+    "open_direct_lean_link": 1,
+    "original_delta": 21,
+    "proposed_or_reported_linked_if_final": 79,
+    "reported_accept_representative_change": 2,
+    "reported_accept_unchanged": 18,
+    "resolved_representative_refs_in_delta": 53,
+    "total_locators": 80
+  },
+  "delta": {
+    "Corollary 6.24": {
+      "before_scope": "Typed fragment.",
+      "evidence": "B08",
+      "previous_representatives": [
+        "B08.assignment_domain_obstruction"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B08.assignment_domain_obstruction"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B08.assignment_domain_obstruction"
+      ],
+      "scope": "Typed fragment.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Corollary 6.25": {
+      "before_scope": "Typed fragment.",
+      "evidence": "B08",
+      "previous_representatives": [
+        "B08.role_obstruction"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B08.role_obstruction"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B08.role_obstruction"
+      ],
+      "scope": "Typed fragment.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Corollary 6.26": {
+      "before_scope": "Original Nat.card partial; general same-universe typed Cardinal witness.",
+      "evidence": "B08, B081_B09",
+      "previous_representatives": [
+        "B08.channel_cardinality_obstruction",
+        "B081.channel_cardinal_obstruction"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B08.channel_cardinality_obstruction",
+        "DSDFormal.Formation.B081.channel_cardinal_obstruction"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B08.channel_cardinality_obstruction",
+        "B081.channel_cardinal_obstruction"
+      ],
+      "scope": "Original Nat.card partial; general same-universe typed Cardinal witness.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Corollary 7.2": {
+      "before_scope": "OPEN for source fidelity and independent kernel formalization; no direct registered Lean locator.",
+      "evidence": "VP10, VP11",
+      "previous_representatives": [],
+      "receipt": "NOT_APPLICABLE",
+      "registered_representatives": [],
+      "report_status": "OPEN_NO_LEAN_LINK",
+      "representatives": [],
+      "scope": "OPEN for source fidelity and independent kernel formalization; no direct registered Lean locator.",
+      "source_original_status": "OPEN_NO_LEAN_LINK"
+    },
+    "Corollary 7.4": {
+      "before_scope": "Concrete families and arbitrary finite seed typed clauses.",
+      "evidence": "B05_B03_B04_B06, B10, B101",
+      "previous_representatives": [
+        "B03.cor_7_4_exists",
+        "B03.cor_7_4_pairwise",
+        "B101.standard_witness_certificate"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B03.cor_7_4_exists",
+        "DSDFormal.Formation.B03.cor_7_4_pairwise",
+        "DSDFormal.Formation.B101.standard_witness_certificate"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B03.cor_7_4_exists",
+        "B03.cor_7_4_pairwise",
+        "B101.standard_witness_certificate"
+      ],
+      "scope": "Concrete families and arbitrary finite seed typed clauses.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Countermodel 4.9": {
+      "before_scope": "Specific typed singleton witness.",
+      "evidence": "B05_B03_B04_B06",
+      "previous_representatives": [
+        "B03.cm_core",
+        "B03.countermodel_4_9"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B03.cm_core",
+        "DSDFormal.Formation.B03.countermodel_4_9"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B03.cm_core",
+        "B03.countermodel_4_9"
+      ],
+      "scope": "Specific typed singleton witness.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Definition 6.1": {
+      "before_scope": "Actual typed descriptor; B103 2 new declarations pending. No literal ZFC tuple.",
+      "evidence": "B10",
+      "previous_representatives": [
+        "B10D.descriptor_carriers",
+        "B10D.descriptor_components",
+        "B10D.descriptor_unique"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B10D.descriptor_carriers",
+        "DSDFormal.Formation.B103.descriptor_complete_projections",
+        "DSDFormal.Formation.B10D.descriptor_unique",
+        "DSDFormal.Formation.B10D.descriptor_desc_iff"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT_WITH_REPRESENTATIVE_CHANGE",
+      "representatives": [
+        "B10D.descriptor_carriers",
+        "B103.descriptor_complete_projections",
+        "B10D.descriptor_unique",
+        "B10D.descriptor_desc_iff"
+      ],
+      "scope": "Typed descriptor projection, retains all previous carrier information and adds explicit derived predicate. Not literal ZFC tuple.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Definition 6.21": {
+      "before_scope": "Definition used, not separately printed.",
+      "evidence": "B08",
+      "previous_representatives": [
+        "B08.prop_6_22"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B08.prop_6_22"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B08.prop_6_22"
+      ],
+      "scope": "Definition used, not separately printed.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Proposition 2.5": {
+      "before_scope": "actual typed reduction composition/preservation. Initial P/S remains on old declarations.",
+      "evidence": "B05_B03_B04_B06, B12",
+      "previous_representatives": [
+        "B03.prop_2_5",
+        "B12.prop_2_5_full"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B03.prop_2_5",
+        "DSDFormal.Formation.B12.prop_2_5_full"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B03.prop_2_5",
+        "B12.prop_2_5_full"
+      ],
+      "scope": "actual typed reduction composition/preservation. Initial P/S remains on old declarations.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Proposition 6.22": {
+      "before_scope": "Specific typed witness.",
+      "evidence": "B08",
+      "previous_representatives": [
+        "B08.prop_6_22"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B08.prop_6_22"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B08.prop_6_22"
+      ],
+      "scope": "Specific typed witness.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Remark 3.1": {
+      "before_scope": "Explanatory correspondence, not a separately printed theorem; Claude review OPEN.",
+      "evidence": "A_REMARKS",
+      "previous_representatives": [
+        "L01.primitive_I_only",
+        "L01.primitive_II_only"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.L01.primitive_I_only",
+        "DSDFormal.Formation.L01.primitive_II_only"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "L01.primitive_I_only",
+        "L01.primitive_II_only"
+      ],
+      "scope": "Explanatory correspondence, not a separately printed theorem; Claude acceptance reported; raw bundle pending.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Remark 3.4": {
+      "before_scope": "Typed supplied T only; metatheoretic class not proven; Claude review OPEN.",
+      "evidence": "A_REMARKS",
+      "previous_representatives": [
+        "L02.primitive_reduct_exact",
+        "L02.full_expansion_unique"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.L02.primitive_reduct_exact",
+        "DSDFormal.Formation.L02.full_expansion_unique"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "L02.primitive_reduct_exact",
+        "L02.full_expansion_unique"
+      ],
+      "scope": "Typed supplied T only; metatheoretic class not proven; Claude acceptance reported; raw bundle pending.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Remark 6.13": {
+      "before_scope": "Base-fixing explanatory correspondence, Claude review OPEN.",
+      "evidence": "A_REMARKS",
+      "previous_representatives": [
+        "B02.strict_expr_material",
+        "B02.strict_active_material",
+        "B02.strict_record_relation"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B02.strict_expr_material",
+        "DSDFormal.Formation.B02.strict_active_material",
+        "DSDFormal.Formation.B02.strict_record_relation"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B02.strict_expr_material",
+        "B02.strict_active_material",
+        "B02.strict_record_relation"
+      ],
+      "scope": "Base-fixing explanatory correspondence, Claude acceptance reported; raw bundle pending.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Remark 6.9": {
+      "before_scope": "Specific typed counterexample; Claude source review OPEN.",
+      "evidence": "B13, A_REMARKS",
+      "previous_representatives": [
+        "B13.induced_soundV_fails",
+        "B13.induced_not_full"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B13.induced_soundV_fails",
+        "DSDFormal.Formation.B13.induced_not_full"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B13.induced_soundV_fails",
+        "B13.induced_not_full"
+      ],
+      "scope": "Specific typed counterexample; Claude acceptance reported; raw bundle pending.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Theorem 6.14": {
+      "before_scope": "Common typed S/Sig/field; equivalence.",
+      "evidence": "B05_B03_B04_B06",
+      "previous_representatives": [
+        "B04.strict_refl",
+        "B04.strict_symm",
+        "B04.strict_trans",
+        "B04.iso_refl",
+        "B04.iso_symm",
+        "B04.iso_trans"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B04.strict_refl",
+        "DSDFormal.Formation.B04.strict_symm",
+        "DSDFormal.Formation.B04.strict_trans",
+        "DSDFormal.Formation.B04.iso_refl",
+        "DSDFormal.Formation.B04.iso_symm",
+        "DSDFormal.Formation.B04.iso_trans"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B04.strict_refl",
+        "B04.strict_symm",
+        "B04.strict_trans",
+        "B04.iso_refl",
+        "B04.iso_symm",
+        "B04.iso_trans"
+      ],
+      "scope": "Common typed S/Sig/field; equivalence.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Theorem 6.20": {
+      "before_scope": "Mixed F/P source linkage and later whole typed records; not one full single ZFC theorem.",
+      "evidence": "B08, B081_B09, B12, B102",
+      "previous_representatives": [
+        "B08.static_closure_i",
+        "B081.static_closure_iv_full",
+        "B12.static_closure_ii_full",
+        "B102.stage_four_record_eq"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B08.static_closure_i",
+        "DSDFormal.Formation.B12.static_closure_ii_full",
+        "DSDFormal.Formation.B08.static_closure_iii",
+        "DSDFormal.Formation.B102.stage_four_record_eq",
+        "DSDFormal.Formation.B102.stage_six_record_eq",
+        "DSDFormal.Formation.B102.stage_seven_record_eq",
+        "DSDFormal.Formation.B081.static_closure_iv_full",
+        "DSDFormal.Formation.B08.static_closure_v"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT_WITH_REPRESENTATIVE_CHANGE",
+      "representatives": [
+        "B08.static_closure_i",
+        "B12.static_closure_ii_full",
+        "B08.static_closure_iii",
+        "B102.stage_four_record_eq",
+        "B102.stage_six_record_eq",
+        "B102.stage_seven_record_eq",
+        "B081.static_closure_iv_full",
+        "B08.static_closure_v"
+      ],
+      "scope": "Representatives organized by clauses (i)–(v); old partial declaration remains P. Combined typed scope, not one complete ZFC theorem.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Theorem 6.23": {
+      "before_scope": "Typed conditions.",
+      "evidence": "B08",
+      "previous_representatives": [
+        "B08.strictIso_iff_all_conditions",
+        "B08.layerwise_obstruction"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B08.strictIso_iff_all_conditions",
+        "DSDFormal.Formation.B08.layerwise_obstruction"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B08.strictIso_iff_all_conditions",
+        "B08.layerwise_obstruction"
+      ],
+      "scope": "Typed conditions.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Theorem 7.1": {
+      "before_scope": "Singleton full typed expansion over arbitrary typed field and inhabited support.",
+      "evidence": "B10",
+      "previous_representatives": [
+        "B10.thm_7_1"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B10.thm_7_1"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B10.thm_7_1"
+      ],
+      "scope": "Singleton full typed expansion over arbitrary typed field and inhabited support.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "Theorem 7.3": {
+      "before_scope": "Actual typed standard finite-seed witness; source code literal ZFC not proved.",
+      "evidence": "B10, B101",
+      "previous_representatives": [
+        "B10.thm_7_3",
+        "B101.standard_witness_certificate"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B10.thm_7_3",
+        "DSDFormal.Formation.B101.standard_witness_certificate"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B10.thm_7_3",
+        "B101.standard_witness_certificate"
+      ],
+      "scope": "Actual typed standard finite-seed witness; source code literal ZFC not proved.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "§7.3 D2 witness": {
+      "before_scope": "Specific typed witness.",
+      "evidence": "B081_B09, B091",
+      "previous_representatives": [
+        "B09D2.full_models",
+        "B09D2.first_branch_three",
+        "B091.d2_config_counts"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B09D2.full_models",
+        "DSDFormal.Formation.B09D2.first_branch_three",
+        "DSDFormal.Formation.B091.d2_config_counts"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B09D2.full_models",
+        "B09D2.first_branch_three",
+        "B091.d2_config_counts"
+      ],
+      "scope": "Specific typed witness.",
+      "source_original_status": "PROPOSED_LINK"
+    },
+    "§7.4 3×3 witness": {
+      "before_scope": "Specific typed grid witness; exact counts and index bijection.",
+      "evidence": "B081_B09, B091",
+      "previous_representatives": [
+        "B09Grid.full_models",
+        "B09Grid.first_branch_five",
+        "B091.mask_bijection",
+        "B091.actual_mismatch_count",
+        "B091.actual_mismatch_coincidences"
+      ],
+      "receipt": "BUNDLE8_PENDING",
+      "registered_representatives": [
+        "DSDFormal.Formation.B09Grid.full_models",
+        "DSDFormal.Formation.B09Grid.first_branch_five",
+        "DSDFormal.Formation.B091.mask_bijection",
+        "DSDFormal.Formation.B091.actual_mismatch_count",
+        "DSDFormal.Formation.B091.actual_mismatch_coincidences"
+      ],
+      "report_status": "CLAUDE_REPORTED_ACCEPT",
+      "representatives": [
+        "B09Grid.full_models",
+        "B09Grid.first_branch_five",
+        "B091.mask_bijection",
+        "B091.actual_mismatch_count",
+        "B091.actual_mismatch_coincidences"
+      ],
+      "scope": "Specific typed grid witness; exact counts and index bijection.",
+      "source_original_status": "PROPOSED_LINK"
+    }
+  },
+  "existing_locator_enrichment": {
+    "Theorem 6.17": {
+      "add_representatives": [
+        "B10D.stage_four_determined",
+        "B10D.stage_six_determined",
+        "B10D.stage_seven_determined",
+        "B102.stage_four_record_eq",
+        "B102.stage_six_record_eq",
+        "B102.stage_seven_record_eq"
+      ],
+      "existing_historical_representative": "L03.stage_three_psi_iff",
+      "registered_additions": [
+        "DSDFormal.Formation.B10D.stage_four_determined",
+        "DSDFormal.Formation.B10D.stage_six_determined",
+        "DSDFormal.Formation.B10D.stage_seven_determined",
+        "DSDFormal.Formation.B102.stage_four_record_eq",
+        "DSDFormal.Formation.B102.stage_six_record_eq",
+        "DSDFormal.Formation.B102.stage_seven_record_eq"
+      ],
+      "scope": "Clause (i) enhancement; retains already linked locator and other clause evidence. Not counted as one of 21 delta rows."
+    }
+  },
+  "group_grade_reported_agreement": {
+    "B081": {
+      "F": 4,
+      "H": 1
+    },
+    "B091": {
+      "C": 10,
+      "H": 3
+    },
+    "B09D2": {
+      "C": 23
+    },
+    "B09Grid": {
+      "C": 30,
+      "H": 2
+    },
+    "B11": {
+      "F": 11,
+      "H": 12
+    },
+    "B12": {
+      "F": 5,
+      "H": 16
+    },
+    "B13": {
+      "C": 5,
+      "H": 2
+    }
+  },
+  "notion_source": "https://app.notion.com/p/44281f51e7fa80a1aaa6f75592039e6a",
+  "previous_delta_sha256": "6a478d67f77266354d2439f4bf04cadaffbbff78fc64188ebbb0a86fb23b2417",
+  "registry_sha256": "7dc024883d93a04d0641b8e8b139f87e945b1a52a53b9e55b4e269bd490af7e4",
+  "scope": "Notion reply reports source/grade agreement in typed scopes, and no manuscript mathematical defect. Raw bundle 8 not yet delivered/verified. Does not declare ZFC formalization or final manuscript adoption.",
+  "status": "NOTION_REPORTED_AGREEMENT_REPRESENTATIVES_CHECKED_RAW_BUNDLE8_PENDING",
+  "title": "Claude — B081~B13 원문 충실성·등급 검토 완료 / 역방향 21행 판정 (2026-12-31)"
+}

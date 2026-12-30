@@ -1,0 +1,6 @@
+# VP12 — independent generic membership rule lemmas, first kernel gate
+Tested ee5a3b25d3c7d0ff01824d3991188796651ab4a2, workflow DSD VP12 independent rule draft 52791105998, job 163404270097, strict Lean check and separate dependency gate both success. All eight actual job-log dependency reports were normalized and independently replayed with check_vp12.py. SHA256 19168c77d6553cf2f2bc7db751ff6617c53c2661eb42f8bc79669d4b1c5588c1. Four no dependencies, one propext, three standard trio; no Lean warnings in job log.
+
+Kernel-checked semantic lemmas: exact finite-list membership introduction via empty and adjunction, positive/negative bounded quantifier equivalences, distinguishing two set-like names from differing membership, singleton subset and exact two-member family equivalence over the entire ambient type with extensionality. These hypotheses are explicit, not installed axioms. There is no import of the DSD models, no VP11 AST or Python proof checker in the kernel file, and no source encoding equivalence.
+
+This is independent generic rule evidence, not a 333-node HF diagram induction, complete proof of source sigma_DSD or construction of a ZFC derivation certificate. Keep isolated from active Audit.lean and the 535 joint replay. Claude's VP10/VP11 source and derived-calculus review remains separate. No V2/main/public-paper change.
