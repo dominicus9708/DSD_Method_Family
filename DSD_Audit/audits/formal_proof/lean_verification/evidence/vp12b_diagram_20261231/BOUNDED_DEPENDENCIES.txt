@@ -1,0 +1,4 @@
+'DSDFormal.VP12Bounded.term_lift' does not depend on any axioms
+'DSDFormal.VP12Bounded.bind_lift' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Bounded.evaluate_iff_holds' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Bounded.evaluate_false_iff_not_holds' depends on axioms: [propext, Quot.sound]
