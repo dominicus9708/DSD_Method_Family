@@ -38,6 +38,15 @@ jobs:
           d=evidence/vp12b_diagram_20261231
           lake env lean -DwarningAsError=true -o "$d/VP12Diagram.olean" "$d/VP12Diagram.lean" | tee vp12b-generic.log
           python3 "$d/check_vp12b.py" generic vp12b-generic.log
+      - name: Strict bounded syntax reflection (independent draft)
+        if: always()
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/vp12b_diagram_20261231
+          lake env lean -DwarningAsError=true "$d/VP12Bounded.lean" | tee vp12b-bounded.log
+          python3 "$d/check_vp12b.py" bounded vp12b-bounded.log
       - name: Regenerate exact VP10 table independently
         shell: bash
         run: |
@@ -59,5 +68,6 @@ jobs:
           name: vp12b-dependencies
           path: |
             DSD_Audit/audits/formal_proof/lean_verification/vp12b-generic.log
+            DSD_Audit/audits/formal_proof/lean_verification/vp12b-bounded.log
             DSD_Audit/audits/formal_proof/lean_verification/vp12b-concrete.log
           if-no-files-found: warn

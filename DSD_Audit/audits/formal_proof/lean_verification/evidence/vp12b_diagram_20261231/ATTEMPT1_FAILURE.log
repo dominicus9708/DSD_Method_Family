@@ -1,0 +1,11 @@
+2026-12-30T21:23:48.8849058Z evidence/vp12b_diagram_20261231/VP12Diagram.lean:180:9: error: unknown constant 'Bool.or_eq_true.mp'
+2026-12-30T21:23:48.8854004Z evidence/vp12b_diagram_20261231/VP12Diagram.lean:180:35: error: rcases tactic failed: x✝ : ?m.1817 is not an inductive datatype
+2026-12-30T21:23:48.8855097Z 'DSDFormal.VP12Diagram.atom_iff' depends on axioms: [propext]
+2026-12-30T21:23:48.8856050Z 'DSDFormal.VP12Diagram.extend_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-30T21:23:48.8857215Z 'DSDFormal.VP12Diagram.realize_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-30T21:23:48.8857929Z 'DSDFormal.VP12Diagram.not_atom_iff' depends on axioms: [propext]
+2026-12-30T21:23:48.8858399Z 'DSDFormal.VP12Diagram.eq_atom_iff' does not depend on any axioms
+2026-12-30T21:23:48.8858929Z 'DSDFormal.VP12Diagram.earlier_of_check' depends on axioms: [propext, Quot.sound]
+2026-12-30T21:23:48.8859581Z 'DSDFormal.VP12Diagram.pair_of_check' depends on axioms: [propext, sorryAx, Quot.sound]
+2026-12-30T21:23:48.8860231Z 'DSDFormal.VP12Diagram.separate_of_check' depends on axioms: [propext, sorryAx, Quot.sound]
+2026-12-30T21:23:48.9704396Z ##[error]Process completed with exit code 1.

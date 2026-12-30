@@ -3,6 +3,7 @@
 import re, pathlib, sys
 groups = {
  'generic': ('DSDFormal.VP12Diagram.', 'atom_iff extend_diagram realize_diagram not_atom_iff eq_atom_iff earlier_of_check pair_of_check separate_of_check'),
+ 'bounded': ('DSDFormal.VP12Bounded.', 'term_lift bind_lift evaluate_iff_holds evaluate_false_iff_not_holds'),
  'concrete': ('DSDFormal.VP12Witness333.', 'earlier333 separate333 witness333')
 }
 prefix,names=groups[sys.argv[1]]

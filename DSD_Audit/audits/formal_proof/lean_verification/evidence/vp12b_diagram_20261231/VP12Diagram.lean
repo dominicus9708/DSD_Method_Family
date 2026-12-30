@@ -177,7 +177,11 @@ theorem pair_of_check {a b : List Nat} (h : checkPair a b = true) :
     ∃ k, (k ∈ a ∧ k ∉ b) ∨ (k ∈ b ∧ k ∉ a) := by
   change (a.any (fun k => decide (k ∉ b)) ||
     b.any (fun k => decide (k ∉ a))) = true at h
-  rcases Bool.or_eq_true.mp h with ha | hb
+  have hab : (a.any (fun k => decide (k ∉ b)) = true) ∨
+      (b.any (fun k => decide (k ∉ a)) = true) := by
+    cases ha : a.any (fun k => decide (k ∉ b)) <;>
+      cases hb : b.any (fun k => decide (k ∉ a)) <;> simp_all
+  rcases hab with ha | hb
   · obtain ⟨k, hk, hn⟩ := List.any_eq_true.mp ha
     exact ⟨k, Or.inl ⟨hk, of_decide_eq_true hn⟩⟩
   · obtain ⟨k, hk, hn⟩ := List.any_eq_true.mp hb
@@ -189,6 +193,13 @@ theorem separate_of_check {kids : Nat → List Nat} {n : Nat}
   have hrow : (List.range j).all (fun i => checkPair (kids i) (kids j)) = true :=
     (List.all_eq_true.mp h) j (List.mem_range.mpr hj)
   exact pair_of_check ((List.all_eq_true.mp hrow) i (List.mem_range.mpr hij))
+
+/- Small kernel regression controls: forward/self reference and duplicate
+    rows must fail, while [], [0] is accepted. -/
+example : checkEarlier (fun _ => [0]) 1 = false := by decide
+example : checkSeparate (fun _ => []) 2 = false := by decide
+example : checkEarlier (fun i => if i = 0 then [] else [0]) 2 = true := by decide
+example : checkSeparate (fun i => if i = 0 then [] else [0]) 2 = true := by decide
 
 end DSDFormal.VP12Diagram
 
