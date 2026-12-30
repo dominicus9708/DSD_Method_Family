@@ -1,0 +1,122 @@
+[
+  {
+    "name": "reviews/A_ADDENDUM_B05_B03_B04_B06_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B05_B03_B04_B06_GPT_REVIEW.md",
+    "ref": "4fd250e95bb81b2151196090604c6022da6ebf8d",
+    "sha256": "218db1a219d86fb295d3df408a68658fa2c740b323cf7d7017b4fe619e745033"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B07_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B07_GPT_REVIEW.md",
+    "ref": "79449ae8d6c47ab038bac9f96db5432e5436f78c",
+    "sha256": "25dce8197c602d53c3194341206ed114f998c88c237d2cb763914b28d6a25e5d"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B052_B071_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B052_B071_GPT_REVIEW.md",
+    "ref": "fab8b21eea54401d5de2fa656a971cb0f5932704",
+    "sha256": "830d569d8b9c1586e8fb7f096fb6ab84faa460ceb71569b694afa7fc6450fdec"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B08_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B08_GPT_REVIEW.md",
+    "ref": "a13d4fba517830009d300d1618566c94a9033f30",
+    "sha256": "100e58189845754aae19db37951baa45d1d6aa8cb1ef9ac9158d6a005bc6c65e"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B081_B09_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B081_B09_GPT_REVIEW.md",
+    "ref": "341be4b6bca3a79210968a553a9cd7e1c99c9718",
+    "sha256": "bfc2f581c316a0f718bd0ac56a5326d683a3c5feee2a92e3ad544d1c5f8c707b"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B091_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B091_GPT_REVIEW.md",
+    "ref": "fedcb0c36c4927752bd13df05253656742fde156",
+    "sha256": "313c643f2aec60287b6a07046a6e227a4a02a3561a54fd0e530f65649073272f"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B11_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B11_GPT_REVIEW.md",
+    "ref": "9482454ee414152eb2496c249170245961328fc7",
+    "sha256": "23096af5efa0315a9de9ef3627e1ce9fd383558553f3b64634e4c3b09a0ea7f1"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B12_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B12_GPT_REVIEW.md",
+    "ref": "8699be0b66b21105283bffb1356cddb9629a2a1c",
+    "sha256": "9d17d1917e631b03dd3729cfd61b8a19d3f1e76f4fd3e772a61659d2570ac642"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B13_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B13_GPT_REVIEW.md",
+    "ref": "48f30d31772bff5b70e364fe353cca447813b423",
+    "sha256": "9086fb45330778a68d9490744bb1a22f32d7ed9d9f2c4c9f37726d6f860cfdff"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B10_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B10_GPT_REVIEW.md",
+    "ref": "5db59f6d4a15c3417d28c6f1933cc85f229b781a",
+    "sha256": "84f78dd4cd8c72ca7ad90b3b272b30e8adb433dc694cc8e017721ca2148c1782"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B101_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B101_GPT_REVIEW.md",
+    "ref": "7b637f4d3321c6a271f4f77b8ebbcb52331ed821",
+    "sha256": "6112e886e76be197426111de8198ff4e897cb73b6a1970ccbb0483710e65271e"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B102_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B102_GPT_REVIEW.md",
+    "ref": "d4baedbf3af398a741334d19f82f507fe1186948",
+    "sha256": "83b213e18926fb1bab8dbb1fead5d7a129fa63238c63bf4f9f458c709ed3425f"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B103_GPT_REVIEW.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/A_ADDENDUM_B103_GPT_REVIEW.md",
+    "ref": "2cac12ef750abada10c8adbab520573b11a84985",
+    "sha256": "9597ea3e400c32f53325482c2eda388f5d2a418aa64c79f4fd28e0f1fc87bf67"
+  },
+  {
+    "name": "reviews/A_CORRESPONDENCE_DRAFT.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/registry_reconciliation_20261230/A_CORRESPONDENCE_DRAFT.md",
+    "ref": "2cac12ef750abada10c8adbab520573b11a84985",
+    "sha256": "c23dde74403bff4bf4ead340c5a7f9f0389a6ab661dec607d704673c7d4fa9dc"
+  },
+  {
+    "name": "reviews/A_ADDENDUM_B02_B023.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/registry_reconciliation_20261230/A_ADDENDUM_B02_B023.md",
+    "ref": "2cac12ef750abada10c8adbab520573b11a84985",
+    "sha256": "50657d82fc963ee1df494d1b103b231332e1a569b58f3a571508d36f6c836af0"
+  },
+  {
+    "name": "reviews/CLAUDE_B052_REVIEW_B071_OBLIGATIONS.md",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/claude_20261228_bundle4/CLAUDE_B052_REVIEW_B071_OBLIGATIONS.md",
+    "ref": "3e9a51d8adb11d35e9fe196a0c97d7403a9efade",
+    "sha256": "b90eb5586c2ad97105f5843199e4524c18383bc3ff34e917d87106f3a2e330c6"
+  },
+  {
+    "name": "A_REVERSE_DELTA.json",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/registry_reconciliation_20261230/A_REVERSE_DELTA.json",
+    "ref": "2cac12ef750abada10c8adbab520573b11a84985",
+    "sha256": "6a478d67f77266354d2439f4bf04cadaffbbff78fc64188ebbb0a86fb23b2417"
+  },
+  {
+    "name": "B103_d4baedbf_dependencies.txt",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/B103_d4baedbf_dependencies.txt",
+    "ref": "2cac12ef750abada10c8adbab520573b11a84985",
+    "sha256": "05519a980f890542d5e0074608724b67f2b93cc5f37793de172e1bf9c43b7360"
+  },
+  {
+    "name": "B102_c8572eb9_dependencies.txt",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/B102_c8572eb9_dependencies.txt",
+    "ref": "d4baedbf3af398a741334d19f82f507fe1186948",
+    "sha256": "e7f92967dfefb19a150f14da8d24c21447f93bbce5fbc6f185e2be1251a24a90"
+  },
+  {
+    "name": "B103_535_claude_replay_audit.log",
+    "path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/claude_bundle7_20261230/B103_535_claude_replay_audit.log",
+    "ref": "42bf63edbcdeabf5b6fe47970859a019ab06d7eb",
+    "sha256": "05519a980f890542d5e0074608724b67f2b93cc5f37793de172e1bf9c43b7360"
+  }
+]

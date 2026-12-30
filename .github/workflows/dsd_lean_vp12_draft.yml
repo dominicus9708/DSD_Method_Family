@@ -1,0 +1,46 @@
+name: DSD VP12 independent rule draft (not active registry)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'fpa/lean-bootstrap-20261225'
+    paths:
+      - 'DSD_Audit/audits/formal_proof/lean_verification/evidence/registry_reconciliation_20261231/VP12FiniteRules.lean'
+      - 'DSD_Audit/audits/formal_proof/lean_verification/evidence/registry_reconciliation_20261231/check_vp12.py'
+      - '.github/workflows/dsd_lean_vp12_draft.yml'
+permissions:
+  contents: read
+jobs:
+  draft-only-kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean toolchain bootstrap
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSLo "$RUNNER_TEMP/elan-init.sh" https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh
+          sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Obtain pinned Mathlib cache
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version
+          test -f lake-manifest.json
+          lake exe cache get
+      - name: Check standalone generic membership lemmas (not Audit.lean)
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean -DwarningAsError=true evidence/registry_reconciliation_20261231/VP12FiniteRules.lean | tee vp12-draft.log
+          python3 evidence/registry_reconciliation_20261231/check_vp12.py vp12-draft.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vp12-draft-axioms
+          path: DSD_Audit/audits/formal_proof/lean_verification/vp12-draft.log
+          if-no-files-found: warn
