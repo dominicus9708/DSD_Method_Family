@@ -31,12 +31,13 @@ jobs:
           test -f lake-manifest.json
           lake exe cache get
       - name: Strict generic diagram and checker soundness
+        id: generic
         working-directory: DSD_Audit/audits/formal_proof/lean_verification
         shell: bash
         run: |
           set -euo pipefail
           d=evidence/vp12b_diagram_20261231
-          lake env lean -DwarningAsError=true -o "$d/VP12Diagram.olean" "$d/VP12Diagram.lean" | tee vp12b-generic.log
+          lake env bash -c 'set -euo pipefail; cd evidence/vp12b_diagram_20261231; lean -DwarningAsError=true -o VP12Diagram.olean VP12Diagram.lean' | tee vp12b-generic.log
           python3 "$d/check_vp12b.py" generic vp12b-generic.log
       - name: Strict bounded syntax reflection (independent draft)
         if: always()
@@ -48,6 +49,8 @@ jobs:
           lake env lean -DwarningAsError=true "$d/VP12Bounded.lean" | tee vp12b-bounded.log
           python3 "$d/check_vp12b.py" bounded vp12b-bounded.log
       - name: Regenerate exact VP10 table independently
+        id: regenerate
+        if: always() && steps.generic.outcome == 'success'
         shell: bash
         run: |
           set -euo pipefail
@@ -56,11 +59,12 @@ jobs:
           python3 "$d/generate_witness.py" "$w" "$RUNNER_TEMP/VP12Witness333.lean"
           cmp "$RUNNER_TEMP/VP12Witness333.lean" "$d/VP12Witness333.lean"
       - name: Strict concrete 333-node realization
+        if: always() && steps.generic.outcome == 'success' && steps.regenerate.outcome == 'success'
         working-directory: DSD_Audit/audits/formal_proof/lean_verification
         shell: bash
         run: |
           set -euo pipefail
-          lake env bash -c 'set -euo pipefail; d=evidence/vp12b_diagram_20261231; export LEAN_PATH="$PWD/$d:$LEAN_PATH"; lean -DwarningAsError=true "$d/VP12Witness333.lean" | tee vp12b-concrete.log'
+          lake env bash -c 'set -euo pipefail; cd evidence/vp12b_diagram_20261231; export LEAN_PATH="$PWD:$LEAN_PATH"; lean -DwarningAsError=true VP12Witness333.lean | tee ../../vp12b-concrete.log'
           python3 evidence/vp12b_diagram_20261231/check_vp12b.py concrete vp12b-concrete.log
       - uses: actions/upload-artifact@v4
         if: always()

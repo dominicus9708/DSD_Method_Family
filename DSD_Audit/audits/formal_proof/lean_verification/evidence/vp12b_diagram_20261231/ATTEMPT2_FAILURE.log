@@ -1,0 +1,36 @@
+2026-12-30T21:26:24.6056018Z evidence/vp12b_diagram_20261231/VP12Diagram.lean:181:50: error: unsolved goals
+2026-12-30T21:26:24.6084769Z case false.false
+2026-12-30T21:26:24.6085356Z a b : List ℕ
+2026-12-30T21:26:24.6085763Z h : (∃ x ∈ a, x ∉ b) ∨ ∃ x ∈ b, x ∉ a
+2026-12-30T21:26:24.6086076Z ha : ∀ x ∈ a, x ∈ b
+2026-12-30T21:26:24.6086312Z hb : ∀ x ∈ b, x ∈ a
+2026-12-30T21:26:24.6086659Z ⊢ False
+2026-12-30T21:26:24.6087032Z 'DSDFormal.VP12Diagram.atom_iff' depends on axioms: [propext]
+2026-12-30T21:26:24.6087550Z 'DSDFormal.VP12Diagram.extend_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-30T21:26:24.6088150Z 'DSDFormal.VP12Diagram.realize_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-30T21:26:24.6088661Z 'DSDFormal.VP12Diagram.not_atom_iff' depends on axioms: [propext]
+2026-12-30T21:26:24.6089071Z 'DSDFormal.VP12Diagram.eq_atom_iff' does not depend on any axioms
+2026-12-30T21:26:24.6089517Z 'DSDFormal.VP12Diagram.earlier_of_check' depends on axioms: [propext, Quot.sound]
+2026-12-30T21:26:24.6090066Z 'DSDFormal.VP12Diagram.pair_of_check' depends on axioms: [propext, sorryAx, Quot.sound]
+2026-12-30T21:26:24.6090674Z 'DSDFormal.VP12Diagram.separate_of_check' depends on axioms: [propext, sorryAx, Quot.sound]
+2026-12-30T21:26:24.6986578Z ##[error]Process completed with exit code 1.
+2026-12-30T21:26:24.7502102Z ##[group]Run set -euo pipefail
+2026-12-30T21:26:24.7502592Z [36;1mset -euo pipefail[0m
+2026-12-30T21:26:24.7502970Z [36;1md=evidence/vp12b_diagram_20261231[0m
+2026-12-30T21:26:24.7503621Z [36;1mlake env lean -DwarningAsError=true "$d/VP12Bounded.lean" | tee vp12b-bounded.log[0m
+2026-12-30T21:26:24.7504431Z [36;1mpython3 "$d/check_vp12b.py" bounded vp12b-bounded.log[0m
+2026-12-30T21:26:24.7542509Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-30T21:26:24.7542865Z ##[endgroup]
+2026-12-30T21:26:28.7902178Z evidence/vp12b_diagram_20261231/VP12Bounded.lean:76:23: error: application type mismatch
+2026-12-30T21:26:28.7914892Z   { mp := congrArg f, mpr := hI }
+2026-12-30T21:26:28.7915226Z argument
+2026-12-30T21:26:28.7915428Z   hI
+2026-12-30T21:26:28.7915614Z has type
+2026-12-30T21:26:28.7915823Z   Function.Injective f : Prop
+2026-12-30T21:26:28.7916079Z but is expected to have type
+2026-12-30T21:26:28.7916759Z   f (termVal id e a) = f (termVal id e b) → termVal id e a = termVal id e b : Prop
+2026-12-30T21:26:28.7917230Z 'DSDFormal.VP12Bounded.term_lift' does not depend on any axioms
+2026-12-30T21:26:28.7917674Z 'DSDFormal.VP12Bounded.bind_lift' depends on axioms: [propext, Quot.sound]
+2026-12-30T21:26:28.7918202Z 'DSDFormal.VP12Bounded.evaluate_iff_holds' depends on axioms: [propext, sorryAx, Quot.sound]
+2026-12-30T21:26:28.7918788Z 'DSDFormal.VP12Bounded.evaluate_false_iff_not_holds' depends on axioms: [propext, sorryAx, Quot.sound]
+2026-12-30T21:26:28.8782751Z ##[error]Process completed with exit code 1.

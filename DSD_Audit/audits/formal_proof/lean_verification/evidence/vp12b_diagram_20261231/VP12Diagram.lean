@@ -175,17 +175,11 @@ theorem earlier_of_check {kids : Nat → List Nat} {n : Nat}
 
 theorem pair_of_check {a b : List Nat} (h : checkPair a b = true) :
     ∃ k, (k ∈ a ∧ k ∉ b) ∨ (k ∈ b ∧ k ∉ a) := by
-  change (a.any (fun k => decide (k ∉ b)) ||
-    b.any (fun k => decide (k ∉ a))) = true at h
-  have hab : (a.any (fun k => decide (k ∉ b)) = true) ∨
-      (b.any (fun k => decide (k ∉ a)) = true) := by
-    cases ha : a.any (fun k => decide (k ∉ b)) <;>
-      cases hb : b.any (fun k => decide (k ∉ a)) <;> simp_all
-  rcases hab with ha | hb
-  · obtain ⟨k, hk, hn⟩ := List.any_eq_true.mp ha
-    exact ⟨k, Or.inl ⟨hk, of_decide_eq_true hn⟩⟩
-  · obtain ⟨k, hk, hn⟩ := List.any_eq_true.mp hb
-    exact ⟨k, Or.inr ⟨hk, of_decide_eq_true hn⟩⟩
+  have hab : (∃ k, k ∈ a ∧ k ∉ b) ∨ (∃ k, k ∈ b ∧ k ∉ a) := by
+    simpa [checkPair] using h
+  rcases hab with ⟨k, hk, hn⟩ | ⟨k, hk, hn⟩
+  · exact ⟨k, Or.inl ⟨hk, hn⟩⟩
+  · exact ⟨k, Or.inr ⟨hk, hn⟩⟩
 
 theorem separate_of_check {kids : Nat → List Nat} {n : Nat}
     (h : checkSeparate kids n = true) : Separate kids n := by

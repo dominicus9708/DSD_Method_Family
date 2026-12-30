@@ -73,7 +73,7 @@ theorem evaluate_iff_holds {n : Nat} {U : Type*}
   | bot => simp [evaluate, holds]
   | eq a b =>
     simp only [evaluate, holds, term_lift, decide_eq_true_eq]
-    exact ⟨congrArg f, hI⟩
+    exact ⟨congrArg f, fun h => hI h⟩
   | mem a b =>
     simp only [evaluate, holds, term_lift, decide_eq_true_eq, hD]
     constructor
