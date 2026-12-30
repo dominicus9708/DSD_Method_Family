@@ -34,3 +34,7 @@ Next: prove reflection; connect Fin-indexed realization and exact-child
 mapping; check the 22 concrete clauses in Lean; add the unbounded family
 case, finite-set/finite-sum/source correspondence. Keep all separate from
 the historical 535 dependency registry.
+
+`VP12Bridge.lean` is a separate, uncompiled draft of the Pairing/Union →
+adjunction semantic proof and the Nat-to-Fin exact membership/injectivity
+bridge. Compile it only after the VP12Diagram module passes its strict gate.
