@@ -1,0 +1,204 @@
+{
+  "clauses": [
+    {
+      "evaluation": true,
+      "ir_sha256": "1bed837de56439dbfd509e93ce086b01bd29a983ddb8113807481713a45ec73d",
+      "name": "record_labels",
+      "pure_ast_sha256": "2a65fc2965e9794dc36b963b3e2e03a35c51035984a87942bc00c67f84a92892",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "bcbb28e0c4b91982ffcd6fe429e62fddd808e31ba451d88d1e0a3096c3bc0a22",
+      "name": "empty_signature_and_negligible",
+      "pure_ast_sha256": "107fb7edddc678a80d7d2248c7582267ed8ea8770abdc6168d9f2ab9e6993716",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "c605eb19a7d4619aa54abcf34dc794a8501645658083820f2d1aabd62063680b",
+      "name": "I",
+      "pure_ast_sha256": "7400f46b81d0a352e397f6bc7a4492c3d71ad1f8e378b27394742bc2cee33e60",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "6902cb793114d32b510a1ed67be9414c870059872c29a69ca213b294bf40fa33",
+      "name": "II",
+      "pure_ast_sha256": "d3ff94c67e40b5211b7837dfff74631a5c3a6a185b72e9529253c64bd41f62d8",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "0d2b9d98afabc72f047e8a88ccba6989711d86649aa79ef43943e2fc7813a7e1",
+      "name": "III",
+      "pure_ast_sha256": "b497e45682a0cbbf86f1ed7fbb97db1310e68c4b47a66740bd851bfa711e75d7",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "5e6f8a9e8328f56f82ec54cc9aeae2bee9efbd89815da0b33763a7caef6181bd",
+      "name": "V",
+      "pure_ast_sha256": "f4761055f18460f9f6f4846e2f5a52550e38bc0259990359feed255c8c782992",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "9c20c7f28ca1ba6f6ecb8c6d9ad59301bb252c8b887e5e6a68846fb8112a19e9",
+      "name": "IV",
+      "pure_ast_sha256": "d5e0f756da46f3cc9a6fcf9af5962b440fda6007d1439166f2bb4ccc9f8d1150",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "a0fe2d3eaddc35a3ab1ef9264b875f4499698d1964f3c197cb20821f6442a0ed",
+      "name": "local_graph_restriction",
+      "pure_ast_sha256": "9c94b680bf30bbb04f63753f82fc21061e0920d6b94fca2ffc735c9f51e6fe8c",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "c8fb2a8056cbdef9cb81b84491a350c5e96bdc36b8e164d9ffe68db56d49fd95",
+      "name": "VI",
+      "pure_ast_sha256": "e00a0600e7b7cdbe4b704b86e70996e374182e96d564f0d319d049a23a481ec8",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "1fe81c9d97ec4a56a2570395a56183ccb01d0971280e70881d131a26e679be9f",
+      "name": "VII_singleton_case",
+      "pure_ast_sha256": "795850fd27875fe4a781930aadcaebccf2eed48aa74ff17f5c3f6a7080d437bc",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "2aa7ceece7bccf8beb9b20d23236380e331308f506793130b1e9400e8decb322",
+      "name": "field_types",
+      "pure_ast_sha256": "88db8c08894a32472f1b0c9ac5738450aa3bd1b2b789115598f8e3c79af97377",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "1337b4d85650a5c915a907e0e475e9ffbcba011e9f8bf85ddc4cde673cb70688",
+      "name": "field_laws",
+      "pure_ast_sha256": "51d9e0668c58d9e2778fcba2923b8c89c1008fa17e6acb9709dfcf26354fa35e",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "99aa6929ee5c574c869e0d04b4f2d3a251f759ab9b017e699de7e991b2a766be",
+      "name": "module_types",
+      "pure_ast_sha256": "cc7bdd4b8f892a20de4f44e523f14aede51d9e6c56f90bd0cd7b3915b5062b9b",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "d6bb56bc23e4be9c5ca22584491531de0cbe80b5fdcdc9612ec6475091dcbced",
+      "name": "module_laws",
+      "pure_ast_sha256": "ff6580968fe79b66ec5d24c8bcacad79b173513e7b23e3db6b978d446eac0653",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "173ae42df05345dea0d8907ba61dce470d0d1b3ab1797e42a2e07688c3ffb3ec",
+      "name": "base_and_predicate_types",
+      "pure_ast_sha256": "c78289310815d0b5dd20e4a6356968c58568bb7741661e6274b1b7fda1918274",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "e5c65bb447870b8fa694615bbc538b2c170a9697da436485c0c42a0b91838b66",
+      "name": "pointed_values",
+      "pure_ast_sha256": "c28312081683a7dc899c0a9925906e5c900d3199e889b954201d89d60374ed58",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "9961852def1df57b7f6926ce0e4dfbc87e789cc68fa325102fd9416a604d07e6",
+      "name": "material_and_active_maps",
+      "pure_ast_sha256": "f48601e5b62768fc7a1e3b2fb87c7868a8422df42f3fca3acd9a5e562b8bff2e",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "eb6be273e15f9e99418b22d7c0bbca392987f7b93ec174f0258b409c3cf8ded4",
+      "name": "anchor_maps",
+      "pure_ast_sha256": "2451d0697c1cf567a4f927a7bd84529027f2a87403f8c35042743d393ab563de",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "232127e0a7f4e7e74e72a60a90b9c9b9ffcb1432d5a224d58c6b87c8486321f2",
+      "name": "assignment_map_types",
+      "pure_ast_sha256": "faaf7b6fed3010551465e7847d06b081ff1fcde8e06074c02cc40792f5383c3e",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "30209c1d0f8c66bbd172c2eac9072cb566f46c0a00106b62b4587c16360eb6c1",
+      "name": "local_domain_graph_types",
+      "pure_ast_sha256": "38121c5fe5dd6a07479077319345feb149f3a9a9d19553b654a4b4be841f5953",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "8c5b369c282a26e66fa39a882f38cb70bfb2f8b785eed8d07aae867e53d81151",
+      "name": "term_and_composite_types",
+      "pure_ast_sha256": "6a8e878c9a4d47d80b16d23fbe8646837245c2c0540a96b85f54d06b37afa7b2",
+      "roundtrip": true
+    },
+    {
+      "evaluation": true,
+      "ir_sha256": "0cbdc583ee44c251c8c06aa42b8de1c1024866221e9c9b0cfe61210d0d2c5a98",
+      "name": "singleton_profile",
+      "pure_ast_sha256": "92ff98a207d5a72c19233a6ac4b35266a131d60fdb8d09ca630a437c8acfc9b7",
+      "roundtrip": true
+    }
+  ],
+  "diagram_checks": 333,
+  "generated_lean_sha256": "48d50d982dc2897bf4767def191317eb86e647e35c73b9858199a4663d302f29",
+  "pins": {
+    "contract": "a79a2949fffbbf01deb3411397eb72822799b286fa02b6266fc0b91d4c6c4d7f",
+    "sentence": "da4599635e1da1dfeb56df7d9f1ded59a22611ed0a50b148795014786ca97fa0",
+    "witness": "e9c6a2836dd86a58499b874aed9ab7a2256f17a6a22fff0706cc3f5bd1754a1a"
+  },
+  "prefix_nodes": 333,
+  "rejected_syntax_controls": [
+    {
+      "name": "free_variable",
+      "reason": "unbound variable"
+    },
+    {
+      "name": "node_out_of_range",
+      "reason": "node range"
+    },
+    {
+      "name": "unbounded_quantifier",
+      "reason": "missing bounded connective"
+    },
+    {
+      "name": "inverted_guard",
+      "reason": "invalid quantifier guard"
+    },
+    {
+      "name": "self_bound_domain",
+      "reason": "unbound variable"
+    },
+    {
+      "name": "shadowing",
+      "reason": "shadowed variable"
+    },
+    {
+      "name": "invalid_arity",
+      "reason": "atom arity"
+    },
+    {
+      "name": "noncanonical_node",
+      "reason": "unbound variable"
+    }
+  ],
+  "semantic_controls": 4,
+  "status": "TRANSLATION_AND_FINITE_EVALUATION_PASS_NOT_KERNEL",
+  "unbounded_clause_sha256": "20c2132c9b359fad808de69d85ef6756006347f022fcbfec0cb48c3e012e2767",
+  "unbounded_clause_status": "EXCLUDED_FROM_BOUNDED_TRANSLATION"
+}
