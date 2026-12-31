@@ -1,0 +1,5 @@
+# Claude bundle 13 receipt — 2027-01-01 KST
+
+Five files received (manifest plus four originals). All four SHA-256 digests match manifest. Manifest SHA256 30bc8cfd45ac7d1b9493c96b85db995b8b46f958049aa8c2f036c39994c8e1cf.
+
+Local byte comparisons against preserved GPT outputs: VP13 generic dependency log 13 entries (15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a), pinned log 31 entries (5ce5873824d243ecdd9e3dfb5653633b69cd74dd9cdc53d7a09f80329dca3845), VP12e RECORD_LABELS_RESULT.json (cf65994ff01c3a60e488f0631509f68610e92903aa1ac89e8ce7c799bb61a791): all 3 byte-identical. VP13 cross-replay evidence confirmed (44/44); VP12e generation cross-check confirmed, Claude independent kernel replay remains blocked by memory (as reported). GPT hosted kernel result unchanged. Trust surface 6/6 matches prior independent Notion records; no new formal proof count, no manuscript/public/main change. Source encoding and internal finiteness, typed transport, syntactic ZFC derivation remain open; concrete_composite_sum family transport scope note retained. PAS deferred. This receipt is a raw-evidence intake, not a new Lean execution.
