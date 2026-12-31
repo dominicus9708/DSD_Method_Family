@@ -1,0 +1,90 @@
+name: DSD VP14 internal-family and composite transport (isolated)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'fpa/lean-bootstrap-20261225'
+    paths:
+      - 'DSD_Audit/audits/formal_proof/lean_verification/evidence/vp14_transport_20270101/**'
+      - '.github/workflows/dsd_lean_vp14.yml'
+permissions:
+  contents: read
+jobs:
+  source-bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        shell: bash
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean pinned toolchain
+        run: |
+          set -euo pipefail
+          curl -fsSLo "$RUNNER_TEMP/elan-init.sh" https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh
+          sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Obtain pinned Mathlib cache
+        run: |
+          set -euo pipefail
+          lean --version
+          test -f lake-manifest.json
+          lake exe cache get
+      - name: Reconstruct exact record and node definitions
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/vp14"
+          e=evidence/vp13_source_decode_20270101
+          d=evidence/vp12d_concrete_20261231
+          c=evidence/vp12c_clause_intake_20261231
+          p=../verification_program/runs
+          PYTHONHASHSEED=1 python3 "$d/generate_kernel_clauses.py" "$p/20261229_VP11/FORMULA.zlib.b64" "$p/20261229_VP10/WITNESS.json" "$c" "$g"
+          cmp "$d/GENERATION_RESULT.json" "$g/GENERATION_RESULT.json"
+          PYTHONHASHSEED=1 python3 "$e/generate_source_decode.py" "$p/20261229_VP10/WITNESS.json" "$g"
+          PYTHONHASHSEED=123 python3 "$e/generate_source_decode.py" "$p/20261229_VP10/WITNESS.json" "$RUNNER_TEMP/vp14-replay"
+          cmp "$g/VP13PinnedDecode.lean" "$RUNNER_TEMP/vp14-replay/VP13PinnedDecode.lean"
+          cmp "$e/SOURCE_DECODE_RESULT.json" "$g/SOURCE_DECODE_RESULT.json"
+          cmp "$g/SOURCE_DECODE_RESULT.json" "$RUNNER_TEMP/vp14-replay/SOURCE_DECODE_RESULT.json"
+          cp "$e/VP13Decode.lean" evidence/vp12b_diagram_20261231/VP12Bounded.lean "$g/"
+      - name: Strict generic source semantics
+        id: generic
+        run: |
+          set -euo pipefail
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp14"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; lean -DwarningAsError=true -o VP13Decode.olean VP13Decode.lean' | tee "$RUNNER_TEMP/vp14/generic.log"
+          python3 evidence/vp13_source_decode_20270101/check_vp13.py generic "$RUNNER_TEMP/vp14/SOURCE_DECODE_RESULT.json" "$RUNNER_TEMP/vp14/generic.log"
+      - name: Strict exact concrete source decoding
+        if: always() && steps.generic.outcome == 'success'
+        run: |
+          set -euo pipefail
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp14"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; lean -DwarningAsError=true -o VP12Bounded.olean VP12Bounded.lean; lean -DwarningAsError=true -o VP12Nodes.olean VP12Nodes.lean; lean -DwarningAsError=true -o VP13PinnedDecode.olean VP13PinnedDecode.lean | tee pinned.log'
+          python3 evidence/vp13_source_decode_20270101/check_vp13.py pinned "$RUNNER_TEMP/vp14/SOURCE_DECODE_RESULT.json" "$RUNNER_TEMP/vp14/pinned.log"
+      - name: Check previous VP13 exact dependency logs and VP14 checker controls
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/vp14"
+          p=evidence/vp13_source_decode_20270101
+          e=evidence/vp14_transport_20270101
+          cmp "$e/VP13_GENERIC_BASELINE.txt" "$g/generic.log"
+          cmp "$e/VP13_PINNED_BASELINE.txt" "$g/pinned.log"
+          cp "$e/VP14Transport.lean" "$e/VP14PinnedTransport.lean" "$g/"
+          python3 "$e/check_vp14.py" --selftest | tee "$g/checker_controls.log"
+      - name: Strict VP14 generic transport
+        id: transport
+        run: |
+          set -euo pipefail
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp14"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; lean -DwarningAsError=true -o VP14Transport.olean VP14Transport.lean' | tee "$RUNNER_TEMP/vp14/transport_generic.log"
+          python3 evidence/vp14_transport_20270101/check_vp14.py generic "$RUNNER_TEMP/vp14/transport_generic.log"
+      - name: Strict VP14 pinned transport
+        run: |
+          set -euo pipefail
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp14"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; lean -DwarningAsError=true -o VP14PinnedTransport.olean VP14PinnedTransport.lean' | tee "$RUNNER_TEMP/vp14/transport_pinned.log"
+          python3 evidence/vp14_transport_20270101/check_vp14.py pinned "$RUNNER_TEMP/vp14/transport_pinned.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vp14-transport
+          path: |
+            ${{ runner.temp }}/vp14/*.log
+            ${{ runner.temp }}/vp14/SOURCE_DECODE_RESULT.json
+          if-no-files-found: warn
