@@ -1,0 +1,2531 @@
+{
+  "definition_bodies_selected": 15,
+  "direct_other_names": 489,
+  "direct_references": [
+    {
+      "name": "DSDFormal.Formation.B01.Admitted",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B01.Candidate",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.B01.Comparison",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B01.E1",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.E2",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.ERes",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.Expr",
+      "selected_definition_body": false,
+      "theorem_count": 28
+    },
+    {
+      "name": "DSDFormal.Formation.B01.Expr.big",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B01.Expr.small",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B01.I",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B01.Material",
+      "selected_definition_body": false,
+      "theorem_count": 31
+    },
+    {
+      "name": "DSDFormal.Formation.B01.Material.itemA",
+      "selected_definition_body": false,
+      "theorem_count": 10
+    },
+    {
+      "name": "DSDFormal.Formation.B01.S1",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.S2",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.S3",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.S4",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.S5",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.S6",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B01.S7",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.Support",
+      "selected_definition_body": false,
+      "theorem_count": 8
+    },
+    {
+      "name": "DSDFormal.Formation.B01.TraceTuple",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B01.anchored",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B01.base",
+      "selected_definition_body": false,
+      "theorem_count": 21
+    },
+    {
+      "name": "DSDFormal.Formation.B01.c",
+      "selected_definition_body": false,
+      "theorem_count": 8
+    },
+    {
+      "name": "DSDFormal.Formation.B01.cAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.closure",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.B01.commonAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.compGraph",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B01.eAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B01.idTuple",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B01.input",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B01.instDecidableEqExpr",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.instDecidableEqMaterial",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.seed",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B01.stage1",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.stage2",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.stage3",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.stage4",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.stage5",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.stage6",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B01.stage7",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.term",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B01.traces",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B02.AnchorForward",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B02.AnchorReflect",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B02.AnchoredForward",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B02.AnchoredForward.base",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B02.AnchoredStrict",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B02.AnchoredStrict.forward",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B02.FixedInput",
+      "selected_definition_body": false,
+      "theorem_count": 156
+    },
+    {
+      "name": "DSDFormal.Formation.B02.FixedInput.input",
+      "selected_definition_body": false,
+      "theorem_count": 147
+    },
+    {
+      "name": "DSDFormal.Formation.B02.FixedInput.records",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B023.Reindex",
+      "selected_definition_body": false,
+      "theorem_count": 26
+    },
+    {
+      "name": "DSDFormal.Formation.B023.Reindex.cfg",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B023.Reindex.channel",
+      "selected_definition_body": false,
+      "theorem_count": 11
+    },
+    {
+      "name": "DSDFormal.Formation.B023.Reindex.expr",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B023.Reindex.kind",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B023.Reindex.mat",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B023.Reindex.roleMap",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B023.Reindex.value",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B023.StrictCoordinates",
+      "selected_definition_body": false,
+      "theorem_count": 21
+    },
+    {
+      "name": "DSDFormal.Formation.B023.admittedEquiv",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B023.admittedMap",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B03.Rec",
+      "selected_definition_body": false,
+      "theorem_count": 16
+    },
+    {
+      "name": "DSDFormal.Formation.B03.StageData",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B03.chan",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B03.chan_admitted",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B03.cmAnchored",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B03.cmBase",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B03.cmInput",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B03.cmV",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B03.fullRecord",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B03.idComparison",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B03.nAnchored",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B03.nInput",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B03.nV",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B03.qAnchored",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B03.qBase",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B03.qInput",
+      "selected_definition_body": false,
+      "theorem_count": 10
+    },
+    {
+      "name": "DSDFormal.Formation.B03.qV",
+      "selected_definition_body": false,
+      "theorem_count": 17
+    },
+    {
+      "name": "DSDFormal.Formation.B03.reduce",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B03.termL",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B03.termM",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B03.truncate",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B04.StrictIso",
+      "selected_definition_body": false,
+      "theorem_count": 26
+    },
+    {
+      "name": "DSDFormal.Formation.B04.rcomp",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B04.rid",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B04.rinv",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B05.Comparison",
+      "selected_definition_body": false,
+      "theorem_count": 54
+    },
+    {
+      "name": "DSDFormal.Formation.B05.Comparison.index",
+      "selected_definition_body": false,
+      "theorem_count": 11
+    },
+    {
+      "name": "DSDFormal.Formation.B05.Comparison.term",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B05.Comparison.withTerm",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B05.FirstBranch",
+      "selected_definition_body": false,
+      "theorem_count": 16
+    },
+    {
+      "name": "DSDFormal.Formation.B05.I",
+      "selected_definition_body": false,
+      "theorem_count": 29
+    },
+    {
+      "name": "DSDFormal.Formation.B05.Requirements",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B05.StageFive",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B05.StageFour",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B05.StageOne",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B05.StageSix",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B05.StageThree",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B05.StageTwo",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B05.StageZero",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B05.StrictWitness",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B05.coordinates_of_requirements",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B052.compComparison",
+      "selected_definition_body": false,
+      "theorem_count": 8
+    },
+    {
+      "name": "DSDFormal.Formation.B052.reverseComparison",
+      "selected_definition_body": false,
+      "theorem_count": 8
+    },
+    {
+      "name": "DSDFormal.Formation.B07.DepMap",
+      "selected_definition_body": false,
+      "theorem_count": 27
+    },
+    {
+      "name": "DSDFormal.Formation.B07.DepMap.Bijective",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B07.DepMap.Injective",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B07.DepMap.cfg",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B07.DepMap.channel",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.B07.DepMap.comp",
+      "selected_definition_body": false,
+      "theorem_count": 11
+    },
+    {
+      "name": "DSDFormal.Formation.B07.DepMap.expr",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B07.DepMap.idMap",
+      "selected_definition_body": false,
+      "theorem_count": 11
+    },
+    {
+      "name": "DSDFormal.Formation.B07.DepMap.kind",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B07.DepMap.mat",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B07.DepMap.roleMap",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B07.EmbeddingCoordinates",
+      "selected_definition_body": false,
+      "theorem_count": 12
+    },
+    {
+      "name": "DSDFormal.Formation.B07.EmbeddingCoordinates.forward",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B07.ForwardCoordinates",
+      "selected_definition_body": false,
+      "theorem_count": 11
+    },
+    {
+      "name": "DSDFormal.Formation.B07.TermCompatible",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.B07.embedding_admitted_injective",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B07.forward_comp",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B07.forward_id",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B07.fwdAdmittedMap",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B07.ofReindex",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B07.toReindex",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B071.FullEmbedding",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B08.CoincidenceUnderNonEquivalence",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B08.Condition",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B08.c0",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B08.dM",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B08.lAnchored",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B08.lInput",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B08.termL0",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B08.termPM",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B081.FullForward",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B091.RawChannel",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B091.maskDecode",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B091.maskSum",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B091.rawLocal",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B091.rowMajor",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.Edge",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.Expr",
+      "selected_definition_body": false,
+      "theorem_count": 14
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.Material",
+      "selected_definition_body": false,
+      "theorem_count": 20
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.Site",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.Slot",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.Support",
+      "selected_definition_body": false,
+      "theorem_count": 12
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.V",
+      "selected_definition_body": false,
+      "theorem_count": 14
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.anchored",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.assign",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.base",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.boundaryPolicy",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.cPlus",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.cStar",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.edge",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.endpoints",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.exposed",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.exprAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.idComparison",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.input",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.internalSlots",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.marked",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.rStar",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.retained",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.s0",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.s1",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.selected",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.sig",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.slot",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.smallAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.term",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B09D2.vertex",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.Allowed",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.Dom",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.Idx",
+      "selected_definition_body": false,
+      "theorem_count": 40
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.Material",
+      "selected_definition_body": false,
+      "theorem_count": 23
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.Pair",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.Role",
+      "selected_definition_body": false,
+      "theorem_count": 34
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.Site",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.Support",
+      "selected_definition_body": false,
+      "theorem_count": 10
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.V",
+      "selected_definition_body": false,
+      "theorem_count": 22
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.admittedMap",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.allowed",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.anchored",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.assign",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.base",
+      "selected_definition_body": false,
+      "theorem_count": 12
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.candidate",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.carrier",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.domainMap",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.family",
+      "selected_definition_body": false,
+      "theorem_count": 8
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.idComparison",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.input",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.instDecidableAllowed",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.localRoles",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.qVal",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.siteMember",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B09Grid.term",
+      "selected_definition_body": false,
+      "theorem_count": 11
+    },
+    {
+      "name": "DSDFormal.Formation.B10.One",
+      "selected_definition_body": false,
+      "theorem_count": 13
+    },
+    {
+      "name": "DSDFormal.Formation.B10.OneAdmitted",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B10.Seed",
+      "selected_definition_body": false,
+      "theorem_count": 21
+    },
+    {
+      "name": "DSDFormal.Formation.B10.Seed.dom",
+      "selected_definition_body": false,
+      "theorem_count": 8
+    },
+    {
+      "name": "DSDFormal.Formation.B10.Seed.q",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B10.Seed.records",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B10.Seed.roleSeed",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B10.Seed.typed",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10.StdAdmitted",
+      "selected_definition_body": false,
+      "theorem_count": 10
+    },
+    {
+      "name": "DSDFormal.Formation.B10.StdChannel",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10.StdW",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B10.anch",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B10.channelKey",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10.emptySig",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10.oneAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B10.oneAnchored",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10.oneBase",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B10.oneChannel",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B10.oneExpansion",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B10.oneInput",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B10.oneSeed",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B10.oneTerm",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B10.stdAnchored",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B10.stdBase",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.B10.stdExpansion",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B10.stdFixed",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10.stdInput",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B10.stdTerm",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B101.toRoleSeed",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10D.AgreeThree",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B10D.descriptor",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B10D.descriptor_components._proof_2",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10D.descriptor_components._proof_3",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10D.descriptor_components._proof_4",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10D.descriptor_components._proof_5",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10D.descriptor_components._proof_6",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10D.descriptor_components._proof_7",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B10D.descriptor_desc_iff._proof_1",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B11.CarrierPack",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.B11.CarrierPack.E",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B11.CarrierPack.K",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B11.CarrierPack.M",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B11.CarrierPack.P",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B11.CarrierPack.R",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B11.CarrierPack.V",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B11.CarrierPack.W",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B11.CarrierPack.addW",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B11.CarrierPack.moduleW",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B11.CoordMap",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B11.EmbHom",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B11.EmbHom.forward",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B11.EmbModel",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B11.ForwardHom",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B11.ForwardHom.coords",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B11.ForwardHom.linear",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B11.IsInclusion",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B11.Located",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.B11.Located.labels",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B11.Located.model",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B11.Located.termLabel",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B11.Model",
+      "selected_definition_body": false,
+      "theorem_count": 14
+    },
+    {
+      "name": "DSDFormal.Formation.B11.Model.carriers",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.B11.Model.input",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B11.Model.term",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B11.Submodel",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.B11.embComp",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B11.embId",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B11.embeddingInclusion",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B11.forwardComp",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B11.forwardId",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B11.instCategoryEmbModel",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B11.instCategoryModel",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B11.instPreorderLocated",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B11.valueLabel",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B12.AssignmentRecord",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B12.AssignmentRecord.assignment",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B12.AssignmentRecord.domain",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B12.AssignmentRecord.enabled",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B12.AssignmentRecord.graph",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B12.AssignmentRecord.localDomains",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B12.AssignmentRecord.localGraphs",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B12.AssignmentRecord.sizes",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B12.ChannelRecord",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B12.ChannelRecord.channelPred",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B12.ChannelRecord.channels",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B12.ChannelRecord.role",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B12.ChannelRecord.universeSet",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B12.ConfigClosure",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B12.ConfigClosure.activeStar",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B12.ConfigClosure.activeUnion",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B12.ConfigClosure.cfgClass",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B12.ConfigClosure.desc",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B12.ConfigClosure.psi",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core",
+      "selected_definition_body": false,
+      "theorem_count": 13
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.E",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.K",
+      "selected_definition_body": false,
+      "theorem_count": 11
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.M",
+      "selected_definition_body": false,
+      "theorem_count": 14
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.P",
+      "selected_definition_body": false,
+      "theorem_count": 15
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.R",
+      "selected_definition_body": false,
+      "theorem_count": 8
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.V",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.active",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.cfgAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.exprAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.matdata",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.records",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Core.zero",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Fields",
+      "selected_definition_body": false,
+      "theorem_count": 10
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Raw",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.B12.Record",
+      "selected_definition_body": false,
+      "theorem_count": 17
+    },
+    {
+      "name": "DSDFormal.Formation.B12.TermRecord",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.B12.TermRecord.W",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.B12.TermRecord.addW",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B12.TermRecord.composite",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B12.TermRecord.families",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B12.TermRecord.moduleW",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.B12.TermRecord.term",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.B12.fullCore",
+      "selected_definition_body": false,
+      "theorem_count": 13
+    },
+    {
+      "name": "DSDFormal.Formation.B12.fullFields",
+      "selected_definition_body": false,
+      "theorem_count": 12
+    },
+    {
+      "name": "DSDFormal.Formation.B12.partialComposite",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B12.partialTerm",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.B12.reduce",
+      "selected_definition_body": false,
+      "theorem_count": 8
+    },
+    {
+      "name": "DSDFormal.Formation.B12.truncation",
+      "selected_definition_body": false,
+      "theorem_count": 10
+    },
+    {
+      "name": "DSDFormal.Formation.B13.KeptExpr",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.B13.reducedBase",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.B13.reducedInput",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.Channel",
+      "selected_definition_body": false,
+      "theorem_count": 54
+    },
+    {
+      "name": "DSDFormal.Formation.Channel.config",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.Channel.kind",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.Channel.material",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.Channel.mk",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.Channel.role",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.Channel.value",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L01.AnchorPreserves",
+      "selected_definition_body": false,
+      "theorem_count": 10
+    },
+    {
+      "name": "DSDFormal.Formation.L01.AnchoredPremodel",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.L01.AnchoredPremodel.base",
+      "selected_definition_body": false,
+      "theorem_count": 177
+    },
+    {
+      "name": "DSDFormal.Formation.L01.AnchoredPremodel.cfgAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.L01.AnchoredPremodel.exprAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 16
+    },
+    {
+      "name": "DSDFormal.Formation.L01.AnchoredPremodel.zero",
+      "selected_definition_body": false,
+      "theorem_count": 12
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Config",
+      "selected_definition_body": false,
+      "theorem_count": 19
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Config.cfgP",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Expr",
+      "selected_definition_body": false,
+      "theorem_count": 21
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Expr.g",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Expr.x",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Expr.y",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Fault",
+      "selected_definition_body": false,
+      "theorem_count": 14
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Fault.assignment",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Fault.clean",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Fault.desc",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Fault.identity",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Fault.realizationAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Fault.restrictionAnchor",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Fault.target",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Material",
+      "selected_definition_body": false,
+      "theorem_count": 19
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Material.itemA",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.MaterialInterpretation",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.L01.MaterialInterpretation.relation",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.MaterialSignature",
+      "selected_definition_body": false,
+      "theorem_count": 209
+    },
+    {
+      "name": "DSDFormal.Formation.L01.MaterialSignature.Ann",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L01.MaterialSignature.AnnArgs",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.MaterialSignature.AnnValue",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.MaterialSignature.Rel",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L01.MaterialSignature.RelArgs",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Residual",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L01.Support",
+      "selected_definition_body": false,
+      "theorem_count": 19
+    },
+    {
+      "name": "DSDFormal.Formation.L01.anchorDomain",
+      "selected_definition_body": false,
+      "theorem_count": 21
+    },
+    {
+      "name": "DSDFormal.Formation.L01.emptySignature",
+      "selected_definition_body": false,
+      "theorem_count": 25
+    },
+    {
+      "name": "DSDFormal.Formation.L01.faultOf",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L01.fixture",
+      "selected_definition_body": false,
+      "theorem_count": 19
+    },
+    {
+      "name": "DSDFormal.Formation.L01.identitySound",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.inducedAnn",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.inducedRel",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.primitiveCore",
+      "selected_definition_body": false,
+      "theorem_count": 22
+    },
+    {
+      "name": "DSDFormal.Formation.L01.primitiveII",
+      "selected_definition_body": false,
+      "theorem_count": 11
+    },
+    {
+      "name": "DSDFormal.Formation.L01.primitiveIII",
+      "selected_definition_body": false,
+      "theorem_count": 8
+    },
+    {
+      "name": "DSDFormal.Formation.L01.realizeSound",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.residualHolds",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L01.restrictAdm",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.restrictSound",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L01.seedChannel",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.L01.seedTerm",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L01.seed_admitted",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.Admitted",
+      "selected_definition_body": false,
+      "theorem_count": 141
+    },
+    {
+      "name": "DSDFormal.Formation.L02.AssignmentItem",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.AssignmentItem.missingItem",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.AssignmentItem.smallItem",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.AssignmentItem.zeroItem",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.Candidate",
+      "selected_definition_body": false,
+      "theorem_count": 30
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.activeSet",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.activeStar",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.cfgClass",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.cfgDes",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.channelPred",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.channels",
+      "selected_definition_body": false,
+      "theorem_count": 10
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.composite",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.domains",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.families",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.graphs",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.localDomains",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.localGraphs",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.psiSet",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureData.universeSet",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ClosureRules",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.L02.FullExpansion",
+      "selected_definition_body": false,
+      "theorem_count": 43
+    },
+    {
+      "name": "DSDFormal.Formation.L02.FullExpansion.derived",
+      "selected_definition_body": false,
+      "theorem_count": 14
+    },
+    {
+      "name": "DSDFormal.Formation.L02.NegligibleSpec",
+      "selected_definition_body": false,
+      "theorem_count": 13
+    },
+    {
+      "name": "DSDFormal.Formation.L02.NegligibleSpec.size",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.PrimitiveInput",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.L02.PrimitiveInput.anchored",
+      "selected_definition_body": false,
+      "theorem_count": 155
+    },
+    {
+      "name": "DSDFormal.Formation.L02.PrimitiveInput.sizes",
+      "selected_definition_body": false,
+      "theorem_count": 11
+    },
+    {
+      "name": "DSDFormal.Formation.L02.RestrictionChain",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L02.ThreeRole",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L02.assignmentDomain",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.L02.assignmentGraph",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.cancelFamily",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.canonicalClosure",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L02.emptyModel",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L02.forgetFamily",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.L02.liftFamily",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L02.localDomain",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.L02.localGraph",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.L02.negligibleStatus",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L02.noRoleModel",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.nontransModel",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L02.oneModel",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L02.optionalNegligible",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.realSpec",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.roleChan",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L02.roleTerm",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.statusModel",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.threeRoleModel",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L02.undefinedStatus",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L02.zeroFamily",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L02.zeroStatus",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Formation.L03.Embedded",
+      "selected_definition_body": false,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.L03.Forward",
+      "selected_definition_body": false,
+      "theorem_count": 11
+    },
+    {
+      "name": "DSDFormal.Formation.L03.InjectiveParts",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.L03.MapData",
+      "selected_definition_body": false,
+      "theorem_count": 30
+    },
+    {
+      "name": "DSDFormal.Formation.L03.MapData.cfg",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.L03.MapData.channel",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.L03.MapData.expr",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.L03.MapData.ident",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Formation.L03.MapData.mat",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.L03.MapData.thenMap",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.L03.MapData.valMap",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Formation.L03.Reflect",
+      "selected_definition_body": false,
+      "theorem_count": 8
+    },
+    {
+      "name": "DSDFormal.Formation.L03.SurjectiveParts",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.Formation.L03.WitnessReflect",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Formation.L03.admittedMap",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.Premodel",
+      "selected_definition_body": false,
+      "theorem_count": 54
+    },
+    {
+      "name": "DSDFormal.Formation.Premodel.active",
+      "selected_definition_body": false,
+      "theorem_count": 20
+    },
+    {
+      "name": "DSDFormal.Formation.Premodel.assignment",
+      "selected_definition_body": false,
+      "theorem_count": 14
+    },
+    {
+      "name": "DSDFormal.Formation.Premodel.boundary",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.Premodel.cfgAdm",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.Premodel.coherent",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Formation.Premodel.exprAdm",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.Premodel.exprDes",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.Premodel.realization",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.Premodel.restriction",
+      "selected_definition_body": false,
+      "theorem_count": 13
+    },
+    {
+      "name": "DSDFormal.Formation.Premodel.role",
+      "selected_definition_body": false,
+      "theorem_count": 10
+    },
+    {
+      "name": "DSDFormal.Formation.activeUnion",
+      "selected_definition_body": true,
+      "theorem_count": 9
+    },
+    {
+      "name": "DSDFormal.Formation.admitted",
+      "selected_definition_body": true,
+      "theorem_count": 65
+    },
+    {
+      "name": "DSDFormal.Formation.compose",
+      "selected_definition_body": true,
+      "theorem_count": 18
+    },
+    {
+      "name": "DSDFormal.Formation.psi",
+      "selected_definition_body": true,
+      "theorem_count": 28
+    },
+    {
+      "name": "DSDFormal.Formation.soundI",
+      "selected_definition_body": true,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.soundV",
+      "selected_definition_body": true,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.Formation.trace",
+      "selected_definition_body": true,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.Adm",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.CAdm",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.Cfg",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.Cfg.p",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.Des",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.Ex",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.Ex.H",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.Ex.h",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.Psi",
+      "selected_definition_body": false,
+      "theorem_count": 7
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.PsiS",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.Real",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.ResL",
+      "selected_definition_body": false,
+      "theorem_count": 6
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.ResM",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.L03c.Agenda1.TrPair",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.L03c.Incoming.Ex",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.L03c.Incoming.Ex.h1",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.L03c.Incoming.Incoming",
+      "selected_definition_body": false,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.L03c.Incoming.Psi",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.L03c.Incoming.PsiS",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Property.Completed",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Property.Core",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Property.Core.pre",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Property.Derived.records",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Property.InputStatus",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Property.Profile",
+      "selected_definition_body": false,
+      "theorem_count": 5
+    },
+    {
+      "name": "DSDFormal.Property.Profile.applicable",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Property.Profile.assignment",
+      "selected_definition_body": false,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Property.Profile.satisfied",
+      "selected_definition_body": false,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Property.applicationSound",
+      "selected_definition_body": true,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Property.complete",
+      "selected_definition_body": true,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Property.defined",
+      "selected_definition_body": true,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Property.depSat",
+      "selected_definition_body": true,
+      "theorem_count": 4
+    },
+    {
+      "name": "DSDFormal.Property.dependencySound",
+      "selected_definition_body": true,
+      "theorem_count": 3
+    },
+    {
+      "name": "DSDFormal.Property.derive",
+      "selected_definition_body": true,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Property.failsI",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Property.failsII",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Property.noConverse",
+      "selected_definition_body": false,
+      "theorem_count": 1
+    },
+    {
+      "name": "DSDFormal.Property.reduce",
+      "selected_definition_body": true,
+      "theorem_count": 2
+    },
+    {
+      "name": "DSDFormal.Property.statusCase",
+      "selected_definition_body": true,
+      "theorem_count": 1
+    }
+  ],
+  "direct_selected_body_names": 15,
+  "direct_unique_constants": 504,
+  "input_sha256": "1cf45cc60e46820040a0595927144d5fc6ec750f32c511e2d2c5ad1955321eba",
+  "scope": "unique direct DSDFormal constant names in theorem types; does not classify by constant kind or traverse referenced declarations",
+  "theorem_types": 535
+}
