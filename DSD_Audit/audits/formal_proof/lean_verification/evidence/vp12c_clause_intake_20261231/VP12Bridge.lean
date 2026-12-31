@@ -21,9 +21,9 @@ theorem adjunction_of_pair_union {U : Type*} (mem : U → U → Prop)
     rcases (hp y).mp hy with rfl | rfl
     · exact Or.inl hxy
     · exact Or.inr (((hs x).mp hxy).elim id id)
-  · rintro (hx | rfl)
+  · rintro (hx | heq)
     · exact ⟨a, (hp a).mpr (Or.inl rfl), hx⟩
-    · exact ⟨s, (hp s).mpr (Or.inr rfl), (hs b).mpr (Or.inl rfl)⟩
+    · exact ⟨s, (hp s).mpr (Or.inr rfl), (hs x).mpr (Or.inl heq)⟩
 
 /-- Convert the Nat-index table to Fin indices. Modulo is only a total
     implementation detail: Earlier ensures no valid child is changed. -/
