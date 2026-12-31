@@ -1,0 +1,85 @@
+name: DSD META03B type and source-facing shadow
+on:
+  workflow_dispatch:
+  push:
+    branches: ['fpa/lean-bootstrap-20261225']
+    paths:
+      - 'DSD_Audit/audits/formal_proof/verification_program/runs/20270101_META03B/**'
+      - '.github/workflows/dsd_meta03b_shadow.yml'
+permissions:
+  contents: read
+jobs:
+  live-candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean
+        run: |
+          set -euo pipefail
+          curl -fsSLo "$RUNNER_TEMP/elan-init.sh" https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh
+          sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build pinned project
+        id: build
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        run: |
+          set -euo pipefail
+          lean --version
+          lake exe cache get
+          lake build
+      - name: Frozen current source gate before candidate capture
+        id: frozen
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        run: |
+          set -euo pipefail
+          lake env lean -DwarningAsError=true Audit.lean > "$RUNNER_TEMP/meta03b_audit.log"
+          cd "$GITHUB_WORKSPACE"
+          p=DSD_Audit/audits/formal_proof/verification_program/runs/20270101_META02
+          python3 -I "$p/verify_frozen.py" --repo . --log "$RUNNER_TEMP/meta03b_audit.log" --out "$RUNNER_TEMP/meta03b_gate.json"
+      - name: Corrected non-filtering Plausible diagnostic
+        if: always() && steps.build.outcome == 'success'
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        run: |
+          set -euo pipefail
+          lake env lean -DwarningAsError=true ../verification_program/runs/20270101_META03B/PlausiblePilotV2.lean | tee "$RUNNER_TEMP/meta03b_plausible.log"
+          grep -Fx 'META03B_PLAUSIBLE_DIAGNOSTIC_COMPLETE_NOT_PROOF' "$RUNNER_TEMP/meta03b_plausible.log"
+      - name: Capture and repeat type candidate; negative controls
+        if: always() && steps.frozen.outcome == 'success'
+        run: |
+          set -euo pipefail
+          p=DSD_Audit/audits/formal_proof/verification_program/runs/20270101_META03B
+          python3 -I "$p/type_snapshot.py" generate --repo . --out "$RUNNER_TEMP/DSDMetaTypeSnapshot.lean"
+          for k in 1 2; do
+            (cd DSD_Audit/audits/formal_proof/lean_verification && lake env lean -DwarningAsError=true "$RUNNER_TEMP/DSDMetaTypeSnapshot.lean") > "$RUNNER_TEMP/meta03b_type_${k}.log"
+          done
+          python3 -I "$p/type_snapshot.py" capture --log "$RUNNER_TEMP/meta03b_type_1.log" --out "$RUNNER_TEMP/meta03b_snapshot_1.json"
+          python3 -I "$p/type_snapshot.py" capture --log "$RUNNER_TEMP/meta03b_type_2.log" --out "$RUNNER_TEMP/meta03b_snapshot_2.json" --compare "$RUNNER_TEMP/meta03b_snapshot_1.json"
+          cmp "$RUNNER_TEMP/meta03b_snapshot_1.json" "$RUNNER_TEMP/meta03b_snapshot_2.json"
+          python3 -I "$p/type_snapshot.py" controls --log "$RUNNER_TEMP/meta03b_type_1.log" --out "$RUNNER_TEMP/meta03b_controls.json"
+      - name: Candidate source-facing bridges (strict)
+        if: always() && steps.frozen.outcome == 'success'
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        run: |
+          set -euo pipefail
+          lake env lean -DwarningAsError=true ../verification_program/runs/20270101_META03B/ClaimBridge.lean | tee "$RUNNER_TEMP/meta03b_bridges.log"
+          python3 - "$RUNNER_TEMP/meta03b_bridges.log" <<'PY'
+          import re,sys
+          roots=['fas_closure_vi','fas_trace_membership','pas_soundness_explicit','pas_no_converse_explicit']
+          lines=open(sys.argv[1],encoding='utf-8').read().splitlines()
+          assert len(lines)==len(roots), lines
+          for name,line in zip(roots,lines):
+              m=re.fullmatch(r"'DSDMetaClaimBridge\."+name+r"' (?:does not depend on any axioms|depends on axioms: \[([^\]]+)\])",line)
+              assert m, line
+              assert m[1] is None or set(m[1].split(', ')) <= {'propext','Classical.choice','Quot.sound'},line
+          print('PASS_META03B_BRIDGES_4_NOT_OFFICIAL')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: meta03b-candidate
+          path: |
+            ${{ runner.temp }}/meta03b_*.log
+            ${{ runner.temp }}/meta03b_*.json
+            ${{ runner.temp }}/DSDMetaTypeSnapshot.lean
+          if-no-files-found: warn

@@ -1,0 +1,12 @@
+# META03B — First source-facing claim cards (candidate; EN scratch copies)
+
+The provided English PDFs were read directly. They may not be the latest approved manuscripts; the hash binds the reviewed copies only. No EN/KR equivalence certified; Korean comparison and independent Claude source reading remain OPEN.
+
+1. FAS §3 Closure Clause VI (p.8): candidate tuple is admitted iff configuration describability, local graph membership, and role all hold. Domain: typed candidate channel; local graph is a restriction of global partial assignment. `fas_closure_vi`, both directions. `psi` expanded to its witness conditions, local graph expanded to active + exact equality. Remaining: full material/anchor/sorted data, latest EN/KR correspondence. Prior bounded 120-case pilot checks six mutations, not full FAS. Non-vacuity: 8 admissible projected channels.
+2. FAS Theorem 3.6 (p.9): membership iff trace nonempty; additionally defined term and singleton sum. `fas_trace_membership` covers ONLY membership witness existence; does not cover term/singleton conclusion or full descriptor. Explicit witness types and conjuncts. Existing official `channel_iff_trace`, `composite_singleton` and `absent_no_term_domain` are distinct declarations. Do not infer one-to-one theorem coverage from names.
+3. PAS §3.1/§3.2 (pp.8–9): domain inclusion in applicability and intersection of prerequisite satisfaction for declared available profile. `pas_soundness_explicit` is the forward direction at a typed active profile and explicit assigned value. Axioms bundled as Core; declared/available scope and exact prerequisite index have to be matched by surrounding full model. Prior bounded 6 cases, 2 premise witnesses.
+4. PAS Prop 4.5 (around §4.3, no hidden converse): one available one-point profile with empty assignment, applicable and all prerequisite-satisfied. `pas_no_converse_explicit` constructs a typed Core witness independently; full descriptor assembly not covered. Counterexample to either converse; not a failure of the source claim.
+
+These are review cards, not proof that a natural-language sentence is uniquely formalized. This candidate must retain proof scope and omitted subclaims, and requires second review before mapping to a final manuscript version.
+ce7cf295a1581154a4d5d2d125affbd6ffc1041f34c9687711fcebd5b8240bec  project_sources/04-DSD_Formation_Axiom_System_EN.pdf
+03a7e5693b73f0332e71a5eb83483e4f3539fc940d5368d5eec1523867e3d79c  project_sources/03-DSD_Property_Axiom_System_EN-4-.pdf
