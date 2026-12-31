@@ -1,0 +1,22 @@
+{
+  "active_registry_535_unchanged": true,
+  "aggregate": "PASS",
+  "all_clause_status": "PASS",
+  "claude_clauses_match": 21,
+  "claude_record_labels_replay": "pending",
+  "clause_status_sha256": "04cfed8675b5c1f37e566d46f610d76d08a017cbcf79b37894602c2ac8898d7c",
+  "clauses_pass": 22,
+  "commit": "af817219a56c7b83eb890d22c97e223802041c1b",
+  "dependency_report_sha256": "d86c3aa502e2fa04943970a109d1b0b3a67e72d9f331ce0816f35310e4aa092e",
+  "distinct_declarations": 57,
+  "family_bridge": "PASS",
+  "job_id": 163765244606,
+  "new_independent_gate_declarations": 29,
+  "previous_independent_declarations": 28,
+  "run_id": 52897856114,
+  "semantic_sentence": "PASS under explicit Empty, Pairing, Union, Extensionality assumptions",
+  "source_encoding_bridge": "OPEN",
+  "standard_dependencies_only": true,
+  "status": "VP12E_SEMANTIC_KERNEL_PASS",
+  "syntactic_ZFC_derivation": "OPEN"
+}
