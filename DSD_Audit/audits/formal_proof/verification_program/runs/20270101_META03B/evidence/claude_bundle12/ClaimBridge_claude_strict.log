@@ -1,0 +1,4 @@
+'DSDMetaClaimBridge.fas_closure_vi' does not depend on any axioms
+'DSDMetaClaimBridge.fas_trace_membership' does not depend on any axioms
+'DSDMetaClaimBridge.pas_soundness_explicit' does not depend on any axioms
+'DSDMetaClaimBridge.pas_no_converse_explicit' depends on axioms: [propext]
