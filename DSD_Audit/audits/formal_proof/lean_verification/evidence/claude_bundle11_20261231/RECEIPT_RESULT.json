@@ -1,0 +1,151 @@
+{
+  "archive_entries": 32,
+  "blocked": [
+    "VP12Clause00"
+  ],
+  "claude_clause_root_log_count": 21,
+  "claude_only": [
+    "VP12Clause11",
+    "VP12Clause13"
+  ],
+  "clause_rows": [
+    {
+      "claude_log_sha256": "12b5ebc71c56aefeb0ac860b7641a5e8125cbbb0a22af4253df1ef619841f78b",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause01",
+      "name": "empty_signature_and_negligible"
+    },
+    {
+      "claude_log_sha256": "0ec675be2bb2f8cd3470f17e30dfd8eb72b8185358dbecf5e8890b8407c8d27e",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause02",
+      "name": "I"
+    },
+    {
+      "claude_log_sha256": "5303b278ec0ea9fbb63a54c76f5020b234f3b5f9376e1623851de9bf0fc43bff",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause03",
+      "name": "II"
+    },
+    {
+      "claude_log_sha256": "7665d9f23eb9a7ff22fd3e8335d729328fd4fa9c1df581d5b617128f5ef63a8b",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause04",
+      "name": "III"
+    },
+    {
+      "claude_log_sha256": "57b8535b53cf0a464128879f2707dd1dacb2b2f116f1319ce30e29e683e1159b",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause05",
+      "name": "V"
+    },
+    {
+      "claude_log_sha256": "5bb060c5ead4cab5bf066b61a0b4f4e14708ec5d10a8f59186fd6b892b1d9e9c",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause06",
+      "name": "IV"
+    },
+    {
+      "claude_log_sha256": "053732f29f436d2c6275f60036a134d19583e2288bf566c43a046d62e236d6f2",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause07",
+      "name": "local_graph_restriction"
+    },
+    {
+      "claude_log_sha256": "2e002c2b68231fd6b7e710d2490dfacb39a1a09a76cd70d9956230bf148a911e",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause08",
+      "name": "VI"
+    },
+    {
+      "claude_log_sha256": "8291b73cbc7cff4e8caa498164befbf42872341e925ad32ad6229f0057748eb7",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause09",
+      "name": "VII_singleton_case"
+    },
+    {
+      "claude_log_sha256": "71825600147116d4ca6182156cebf60353a68139f52c33d20875f37212c5a24f",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause10",
+      "name": "field_types"
+    },
+    {
+      "claude_log_sha256": "e00e10eefacf56c4c386c4493626a8269c9f00a84ec7597608ec0829ca858053",
+      "gpt_ci_line_match": false,
+      "module": "VP12Clause11",
+      "name": "field_laws"
+    },
+    {
+      "claude_log_sha256": "ddf6bc8a563acfdc2ff9c9d864d1b4a5cbaa543620f0b44a1f4d2f7473f732d6",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause12",
+      "name": "module_types"
+    },
+    {
+      "claude_log_sha256": "3f88cbefdb16c81e167e33b3d4248a7766e92c099341de9c02292c356388c8dd",
+      "gpt_ci_line_match": false,
+      "module": "VP12Clause13",
+      "name": "module_laws"
+    },
+    {
+      "claude_log_sha256": "bbbae8e00f1b60790895f5d795d87d792be59ac015f9c9a7db4bb79debec53ff",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause14",
+      "name": "base_and_predicate_types"
+    },
+    {
+      "claude_log_sha256": "1a94e1a92c460eecf1f1b084b4dddb882216e8e4ad85f8bbb04ce7fee229ab6b",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause15",
+      "name": "pointed_values"
+    },
+    {
+      "claude_log_sha256": "d6f846a21038c7e1f4be29f78e796c78741f10f65e1b8329f68df333dc548823",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause16",
+      "name": "material_and_active_maps"
+    },
+    {
+      "claude_log_sha256": "3dabf1bc0550a80d492eafb85239bcbe0539485b8a3ce1a0a3e1c1e7e9c22d4e",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause17",
+      "name": "anchor_maps"
+    },
+    {
+      "claude_log_sha256": "f651873fc07122f4e26e0043f2b26e584d2e9ec46b1ff512efa63189cba796e8",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause18",
+      "name": "assignment_map_types"
+    },
+    {
+      "claude_log_sha256": "1e0fa3ad784898a35b50d564af7dc2db3d39dbbf0544c012618021e7fbbfffaa",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause19",
+      "name": "local_domain_graph_types"
+    },
+    {
+      "claude_log_sha256": "cb6df5a3580de165c33b470499189657de1e6044f288a45ca444a092f08c2a9b",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause20",
+      "name": "term_and_composite_types"
+    },
+    {
+      "claude_log_sha256": "8a0c640c66865449064152bb887fe4cf4a2d2ec6a4f26b1e39e94327e6b02b31",
+      "gpt_ci_line_match": true,
+      "module": "VP12Clause21",
+      "name": "singleton_profile"
+    }
+  ],
+  "cross_replay_identical": 19,
+  "finite_rules_dependency_lines_exact": 8,
+  "generic_bounded_bridge_dependency_lines_exact": 17,
+  "gpt_ci_clause_root_log_count": 19,
+  "gpt_ci_conclusion": "failure",
+  "gpt_ci_family_error": "List.mem_cons leaves k = idx171 \u2228 k \u2208 []",
+  "gpt_ci_job": 163737267307,
+  "gpt_ci_runner_termination": "exit143 shutdown signal; no proven OOM cause",
+  "manifest_files_verified": 31,
+  "review_duplicate_identical": true,
+  "status": "BUNDLE11_RAW_RECEIPT_VERIFIED",
+  "zip_sha256": "ec5dc2b19188e77239f7f5c685d1ff55dee0b98f3f745b602e5d5d18469177ff"
+}
