@@ -1,0 +1,10 @@
+VP14PinnedTransport.lean:86:9: error: unused variable `c`
+'DSDFormal.VP14Pinned.pinned_empty' depends on axioms: [propext]
+'DSDFormal.VP14Pinned.pinned_family_cases' depends on axioms: [propext]
+'DSDFormal.VP14Pinned.pinned_internal_family_iff' depends on axioms: [propext]
+'DSDFormal.VP14Pinned.pinned_channel_carrier' depends on axioms: [propext]
+'DSDFormal.VP14Pinned.pinned_term_carrier' depends on axioms: [propext]
+'DSDFormal.VP14Pinned.pinned_family_enumeration' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP14Pinned.pinned_term_exact' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP14Pinned.pinned_composite_transport' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP14Pinned.pinned_zero_composite' depends on axioms: [propext, Quot.sound]

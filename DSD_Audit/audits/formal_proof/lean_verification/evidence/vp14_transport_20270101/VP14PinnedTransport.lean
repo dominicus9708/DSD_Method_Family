@@ -83,7 +83,7 @@ theorem pinned_zero_composite {W : Type*} [AddCommMonoid W]
     ∃! F : Finset Unit, ExactEnumeration mem S (fun _ => f idx163) F ∧
       (∀ y, GraphRel mem (f idx189) S y ↔ y = encode (∑ c ∈ F, (fun _ : Unit => (0 : W)) c)) :=
   pinned_composite_transport hD encode hinj hzero (fun _ => 0)
-    (fun c => (pinned_term_exact hD _ _).mpr ⟨rfl,hzero⟩) S hS
+    (fun _ => (pinned_term_exact hD _ _).mpr ⟨rfl,hzero⟩) S hS
 
 end DSDFormal.VP14Pinned
 #print axioms DSDFormal.VP14Pinned.pinned_empty
