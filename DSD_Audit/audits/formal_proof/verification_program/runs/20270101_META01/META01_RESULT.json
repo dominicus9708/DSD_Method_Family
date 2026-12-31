@@ -1,0 +1,126 @@
+{
+  "input_sha256": {
+    "audit": "4bb4c3f2973ab11d77704a1489a7731a1b82159d6938b9f7f0b6b6c938937027",
+    "bilingual": "18a797947a08e3f7b3970f5a8f6e6b013fba4101457ba56809136639e0af1e7b",
+    "check": "fcef2dc3f69512d22fe28df43a7e535e74b86907ded6a2a91edc9a3b2d023b94",
+    "log": "05519a980f890542d5e0074608724b67f2b93cc5f37793de172e1bf9c43b7360",
+    "reconcile": "b028358745c2aafdfde87e835f6d3292c86ee5936374f3c7349f740ee30b80ce"
+  },
+  "scope": "Actual 535 source registry and fixed report; artificial corrupted copies; synthetic 76-statement bilingual fixtures. Standalone gates only. No CI replay, no original source modification, no proof or manuscript defect inferred. Existing historical hash-pin, strict Lean exit and warningAsError gates remain separate.",
+  "status": "CHECKER_GAPS_REPRODUCED_NOT_PAPER_DEFECT",
+  "tested_commit": "5a5a453318d202b60bd8453f787bd99f56a4dc92",
+  "tests": [
+    {
+      "accepted": true,
+      "category": "BASELINE",
+      "detail": "AXIOM DEPENDENCY GATE: 535 registered theorem reports; allowed standard dependencies only.",
+      "expected_observed_acceptance": true,
+      "test": "real_535_baseline"
+    },
+    {
+      "accepted": false,
+      "category": "CONTROL_REJECTED",
+      "detail": "report mismatch: missing={'DSDFormal.Formation.closureIV_unique'}, extra=set()",
+      "expected_observed_acceptance": false,
+      "test": "missing_report_only"
+    },
+    {
+      "accepted": false,
+      "category": "CONTROL_REJECTED",
+      "detail": "duplicate report: DSDFormal.Formation.closureIV_unique",
+      "expected_observed_acceptance": false,
+      "test": "duplicate_report"
+    },
+    {
+      "accepted": false,
+      "category": "CONTROL_REJECTED",
+      "detail": "nonstandard dependency: DSDFormal.Formation.closureIV_unique: {'sorryAx'}",
+      "expected_observed_acceptance": false,
+      "test": "nonstandard_axiom"
+    },
+    {
+      "accepted": true,
+      "category": "STANDALONE_GATE_GAP",
+      "detail": "AXIOM DEPENDENCY GATE: 534 registered theorem reports; allowed standard dependencies only.",
+      "expected_observed_acceptance": true,
+      "test": "registration_and_report_removed"
+    },
+    {
+      "accepted": true,
+      "category": "ARTIFICIAL_LOG_INCONSISTENCY",
+      "detail": "AXIOM DEPENDENCY GATE: 535 registered theorem reports; allowed standard dependencies only.",
+      "expected_observed_acceptance": true,
+      "test": "duplicate_registration_with_unchanged_log"
+    },
+    {
+      "accepted": true,
+      "category": "STANDALONE_GATE_GAP",
+      "detail": "AXIOM DEPENDENCY GATE: 535 registered theorem reports; allowed standard dependencies only.",
+      "expected_observed_acceptance": true,
+      "test": "error_diagnostic_appended"
+    },
+    {
+      "accepted": true,
+      "category": "STANDALONE_GATE_GAP",
+      "detail": "AXIOM DEPENDENCY GATE: 535 registered theorem reports; allowed standard dependencies only.",
+      "expected_observed_acceptance": true,
+      "test": "warning_diagnostic_appended"
+    },
+    {
+      "accepted": true,
+      "category": "BASELINE",
+      "detail": "",
+      "expected_observed_acceptance": true,
+      "test": "later_inventory_parser_real_log"
+    },
+    {
+      "accepted": false,
+      "category": "CONTROL_REJECTED",
+      "detail": "unrecognized report: 'warning: synthetic negative control'",
+      "expected_observed_acceptance": false,
+      "test": "later_inventory_parser_diagnostic"
+    },
+    {
+      "accepted": true,
+      "category": "BASELINE",
+      "detail": "numbered checks=76",
+      "expected_observed_acceptance": true,
+      "test": "synthetic_baseline"
+    },
+    {
+      "accepted": false,
+      "category": "CONTROL_REJECTED",
+      "detail": "unreviewed math discrepancies: [{'block': 1, 'EN_line': 3, 'KR_line': 3, 'kind': 'theorem', 'field': 'inline_multiset'}]",
+      "expected_observed_acceptance": false,
+      "test": "synthetic_operator_change"
+    },
+    {
+      "accepted": true,
+      "category": "DECLARED_SEMANTIC_SCOPE_LIMIT",
+      "detail": "numbered checks=76",
+      "expected_observed_acceptance": true,
+      "test": "synthetic_prose_negation"
+    },
+    {
+      "accepted": true,
+      "category": "DECLARED_SEMANTIC_SCOPE_LIMIT",
+      "detail": "numbered checks=76",
+      "expected_observed_acceptance": true,
+      "test": "synthetic_inline_antecedent_consequent_swap"
+    },
+    {
+      "accepted": true,
+      "category": "DECLARED_SEMANTIC_SCOPE_LIMIT",
+      "detail": "numbered checks=76",
+      "expected_observed_acceptance": true,
+      "test": "synthetic_assumption_removed_in_prose"
+    },
+    {
+      "accepted": true,
+      "category": "DECLARED_SEMANTIC_SCOPE_LIMIT",
+      "detail": "numbered checks=76",
+      "expected_observed_acceptance": true,
+      "test": "synthetic_macro_semantics_changed"
+    }
+  ]
+}
