@@ -1,0 +1,22 @@
+{
+  "active_registry_535_unchanged": true,
+  "dependency_sha256": {
+    "GENERIC_DEPENDENCIES.txt": "15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a",
+    "PINNED_DEPENDENCIES.txt": "5ce5873824d243ecdd9e3dfb5653633b69cd74dd9cdc53d7a09f80329dca3845"
+  },
+  "generic": 13,
+  "generic_replay_match": true,
+  "internal_ZFC_finite_bijection": "OPEN",
+  "job_id": 164076359626,
+  "pinned": 31,
+  "previous_independent_57_plus_new_roots": 101,
+  "run_id": 52991918978,
+  "scope": "ambient exact diagram, Kuratowski and record graph decoding, external finiteness and singleton typed sum under zero code hypothesis",
+  "source_report_sha256": "1edec695f772f955561ff77d668e2387846200d6b59f5746add6fc3aef97a9d3",
+  "standard_dependencies_only": true,
+  "status": "VP13_SOURCE_DECODE_KERNEL_PASS",
+  "syntactic_ZFC_derivation": "OPEN",
+  "tested_commit": "9c684b0489f743a13e623f3abb45a5d3b9c3c698",
+  "total_new_roots": 44,
+  "typed_algebra_and_full_formation_model": "OPEN"
+}
