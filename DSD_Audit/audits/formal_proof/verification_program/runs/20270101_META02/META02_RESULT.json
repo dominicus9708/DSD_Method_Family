@@ -1,0 +1,178 @@
+{
+  "cases": 28,
+  "negative_controls": 27,
+  "rejected": 27,
+  "results": [
+    {
+      "accepted": true,
+      "expected": "PASS",
+      "name": "historical_baseline",
+      "observed": "PASS_FROZEN_535_GATE 535 registrations, 35 sources"
+    },
+    {
+      "accepted": false,
+      "expected": "REPORT_INVENTORY_OR_DEPENDENCY",
+      "name": "missing_report",
+      "observed": "REJECT: REPORT_INVENTORY_OR_DEPENDENCY: expected 535 observed 534"
+    },
+    {
+      "accepted": false,
+      "expected": "AUDIT_INVENTORY",
+      "name": "co_remove_registration_and_report",
+      "observed": "REJECT: AUDIT_INVENTORY: expected 535 observed 534"
+    },
+    {
+      "accepted": false,
+      "expected": "AUDIT_DUPLICATE",
+      "name": "duplicate_registration",
+      "observed": "REJECT: AUDIT_DUPLICATE: duplicate declaration"
+    },
+    {
+      "accepted": false,
+      "expected": "LOG_DUPLICATE",
+      "name": "duplicate_report",
+      "observed": "REJECT: LOG_DUPLICATE: line 536: DSDFormal.Formation.closureIV_unique"
+    },
+    {
+      "accepted": false,
+      "expected": "LOG_SYNTAX",
+      "name": "error_diagnostic",
+      "observed": "REJECT: LOG_SYNTAX: line 536"
+    },
+    {
+      "accepted": false,
+      "expected": "LOG_SYNTAX",
+      "name": "warning_diagnostic",
+      "observed": "REJECT: LOG_SYNTAX: line 536"
+    },
+    {
+      "accepted": false,
+      "expected": "LOG_SYNTAX",
+      "name": "prefix_injected",
+      "observed": "REJECT: LOG_SYNTAX: line 1"
+    },
+    {
+      "accepted": false,
+      "expected": "LOG_SYNTAX",
+      "name": "suffix_injected",
+      "observed": "REJECT: LOG_SYNTAX: line 1"
+    },
+    {
+      "accepted": false,
+      "expected": "LINE_FORMAT",
+      "name": "empty_report",
+      "observed": "REJECT: LINE_FORMAT: Lean log"
+    },
+    {
+      "accepted": false,
+      "expected": "AUDIT_INVENTORY",
+      "name": "empty_registration",
+      "observed": "REJECT: AUDIT_INVENTORY: expected 535 observed 0"
+    },
+    {
+      "accepted": false,
+      "expected": "REPORT_INVENTORY_OR_DEPENDENCY",
+      "name": "reorder_report",
+      "observed": "REJECT: REPORT_INVENTORY_OR_DEPENDENCY: row 1: {'dependencies': ['propext', 'Quot.sound'], 'name': 'DSDFormal.Formation.closureIV_unique'} != {'name': 'DSDFormal.Formation.closureVI_unique', 'dependencies': ['propext', 'Quot.sound']}"
+    },
+    {
+      "accepted": false,
+      "expected": "AUDIT_INVENTORY",
+      "name": "reorder_both",
+      "observed": "REJECT: AUDIT_INVENTORY: row 1: 'DSDFormal.Formation.closureIV_unique' != 'DSDFormal.Formation.closureVI_unique'"
+    },
+    {
+      "accepted": false,
+      "expected": "REPORT_INVENTORY_OR_DEPENDENCY",
+      "name": "wrong_allowed_dependencies",
+      "observed": "REJECT: REPORT_INVENTORY_OR_DEPENDENCY: row 1: {'dependencies': ['propext', 'Quot.sound'], 'name': 'DSDFormal.Formation.closureIV_unique'} != {'name': 'DSDFormal.Formation.closureIV_unique', 'dependencies': ['propext']}"
+    },
+    {
+      "accepted": false,
+      "expected": "LOG_DEPENDENCY",
+      "name": "nonstandard_dependency",
+      "observed": "REJECT: LOG_DEPENDENCY: line 1: DSDFormal.Formation.closureIV_unique"
+    },
+    {
+      "accepted": false,
+      "expected": "LOG_DEPENDENCY",
+      "name": "duplicate_dependency",
+      "observed": "REJECT: LOG_DEPENDENCY: line 1: DSDFormal.Formation.closureIV_unique"
+    },
+    {
+      "accepted": false,
+      "expected": "LOG_SYNTAX",
+      "name": "empty_dependency_list",
+      "observed": "REJECT: LOG_SYNTAX: line 1"
+    },
+    {
+      "accepted": false,
+      "expected": "LOG_SYNTAX",
+      "name": "blank_extra_line",
+      "observed": "REJECT: LOG_SYNTAX: line 536"
+    },
+    {
+      "accepted": false,
+      "expected": "ENCODING",
+      "name": "invalid_utf8",
+      "observed": "REJECT: ENCODING: Lean log"
+    },
+    {
+      "accepted": false,
+      "expected": "LINE_FORMAT",
+      "name": "CRLF_log",
+      "observed": "REJECT: LINE_FORMAT: Lean log"
+    },
+    {
+      "accepted": false,
+      "expected": "AUDIT_INVENTORY",
+      "name": "directive_commented_out",
+      "observed": "REJECT: AUDIT_INVENTORY: expected 535 observed 534"
+    },
+    {
+      "accepted": false,
+      "expected": "AUDIT_SYNTAX",
+      "name": "unanticipated_audit_command",
+      "observed": "REJECT: AUDIT_SYNTAX: line 569"
+    },
+    {
+      "accepted": false,
+      "expected": "SOURCE_PIN",
+      "name": "same_name_weaker_theorem_source",
+      "observed": "REJECT: SOURCE_PIN: DSDFormal/Formation.lean"
+    },
+    {
+      "accepted": false,
+      "expected": "SOURCE_PIN",
+      "name": "changed_source_bytes",
+      "observed": "REJECT: SOURCE_PIN: DSDFormal/Formation.lean"
+    },
+    {
+      "accepted": false,
+      "expected": "SOURCE_INVENTORY",
+      "name": "removed_source",
+      "observed": "REJECT: SOURCE_INVENTORY: project file set changed"
+    },
+    {
+      "accepted": false,
+      "expected": "SOURCE_INVENTORY",
+      "name": "extra_lean_source",
+      "observed": "REJECT: SOURCE_INVENTORY: project file set changed"
+    },
+    {
+      "accepted": false,
+      "expected": "SOURCE_PIN",
+      "name": "changed_toolchain",
+      "observed": "REJECT: SOURCE_PIN: lean-toolchain"
+    },
+    {
+      "accepted": false,
+      "expected": "MANIFEST_PIN",
+      "name": "manifest_mutated",
+      "observed": "REJECT: MANIFEST_PIN: manifest.json"
+    }
+  ],
+  "scope": "Synthetic mutations of copies, not independently executed amended Lean proofs; historical 535/toolchain/source identity, not paper semantics.",
+  "status": "PASS_ALL_NEGATIVE_CONTROLS_REJECTED",
+  "valid_baselines": 1
+}

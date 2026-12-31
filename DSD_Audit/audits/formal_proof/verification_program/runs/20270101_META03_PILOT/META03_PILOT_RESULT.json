@@ -1,0 +1,119 @@
+{
+  "FAS": {
+    "admitted_cases": 8,
+    "mutations": [
+      {
+        "mismatches": 2,
+        "mutant": true,
+        "mutation": "omit_psi",
+        "reference": false,
+        "witness": {
+          "active0": true,
+          "active1": true,
+          "assignment": 0,
+          "channel_value": 0,
+          "psi0": false,
+          "psi1": true,
+          "role": true
+        }
+      },
+      {
+        "mismatches": 2,
+        "mutant": true,
+        "mutation": "omit_active",
+        "reference": false,
+        "witness": {
+          "active0": false,
+          "active1": true,
+          "assignment": 0,
+          "channel_value": 0,
+          "psi0": true,
+          "psi1": true,
+          "role": true
+        }
+      },
+      {
+        "mismatches": 8,
+        "mutant": true,
+        "mutation": "omit_role",
+        "reference": false,
+        "witness": {
+          "active0": true,
+          "active1": false,
+          "assignment": 0,
+          "channel_value": 0,
+          "psi0": true,
+          "psi1": false,
+          "role": false
+        }
+      },
+      {
+        "mismatches": 8,
+        "mutant": true,
+        "mutation": "replace_value_equality_by_definedness",
+        "reference": false,
+        "witness": {
+          "active0": true,
+          "active1": false,
+          "assignment": 0,
+          "channel_value": 1,
+          "psi0": true,
+          "psi1": false,
+          "role": true
+        }
+      },
+      {
+        "mismatches": 4,
+        "mutant": true,
+        "mutation": "undefined_is_zero",
+        "reference": false,
+        "witness": {
+          "active0": true,
+          "active1": false,
+          "assignment": null,
+          "channel_value": 0,
+          "psi0": true,
+          "psi1": false,
+          "role": true
+        }
+      },
+      {
+        "mismatches": 4,
+        "mutant": false,
+        "mutation": "reject_defined_zero",
+        "reference": true,
+        "witness": {
+          "active0": true,
+          "active1": false,
+          "assignment": 0,
+          "channel_value": 0,
+          "psi0": true,
+          "psi1": false,
+          "role": true
+        }
+      }
+    ],
+    "soundV_projected_cases": 120
+  },
+  "PAS": {
+    "contradictory_premise_support": 0,
+    "converse_counterexample": {
+      "applicable": true,
+      "assignment": null,
+      "depSat": true
+    },
+    "reference_defined_premise_witnesses": 2,
+    "sound_projected_cases": 6,
+    "strengthened_premise_omits_defined_zero_witness": {
+      "applicable": true,
+      "assignment": 0,
+      "depSat": true
+    }
+  },
+  "scope": "Two configurations, abstract Psi, one material/kind/role and assignment carrier {0,1}; property single input and prerequisite truth. This is an exhaustive Boolean projection with soundV or application+dependency constraints, not a complete FAS/PAS model or generic proof. A strengthened or contradictory premise may still yield a true implication; record coverage loss, do not call it a counterexample to that weaker theorem.",
+  "source_sha256": {
+    "Formation.lean": "406e7dfc01277f4fbf599bacdf18fe69a48802c57a86733fec26a1b395f6162a",
+    "Property.lean": "28f2b9ee0f80afd67495549a06d9934027e312c56f9a921c9a3a21a05c6e7430"
+  },
+  "status": "PASS_BOUNDED_DIFFERENTIAL_PILOT"
+}
