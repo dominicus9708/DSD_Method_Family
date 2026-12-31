@@ -1,0 +1,59 @@
+{
+  "claude_kr_review": "SPOT_CHECK",
+  "clause_vi_candidate": "OPTIONAL_EDITORIAL_NOT_APPLIED",
+  "comparisons": {
+    "FAS_V2_CLAIM_INVENTORY_claude_replay.json": {
+      "baseline": "claim76_work/FAS_V2_CLAIM_INVENTORY.json",
+      "byte_match": true
+    },
+    "INVENTORY_TEST_claude_replay.json": {
+      "baseline": "claim76_work/INVENTORY_TEST_RESULT.json",
+      "byte_match": true
+    },
+    "VP14_GENERIC_claude_strict.log": {
+      "baseline": "vp14_work/result/transport_generic.log",
+      "byte_match": true
+    },
+    "VP14_PINNED_claude_strict.log": {
+      "baseline": "vp14_work/result/transport_pinned.log",
+      "byte_match": true
+    }
+  },
+  "files": {
+    "CLAUDE_REVIEW_VP14_AND_10_CARDS.md": {
+      "match": true,
+      "sha256": "c78dd725e1f299f1c38911d3b3900841cdcb52980cefe92d06ec0cfd4916b3bc"
+    },
+    "FAS_V2_CLAIM_INVENTORY_claude_replay.json": {
+      "match": true,
+      "sha256": "873045a548c96e221747a129eb0668ec4a68ba644aa073e3e91a06bfbdbb6b5a"
+    },
+    "INVENTORY_TEST_claude_replay.json": {
+      "match": true,
+      "sha256": "7035af266b729e25f84a7b973f94a043727e58173ad3410da9b3abd6ee238f34"
+    },
+    "VP14_GENERIC_claude_strict.log": {
+      "match": true,
+      "sha256": "f106db9603e7f0730348dbebedd32c742377c8015c8683ed82fb07be1ec636e5"
+    },
+    "VP14_PINNED_claude_strict.log": {
+      "match": true,
+      "sha256": "a303979d8c968097c4ebdadd217ff5a4439a6f5396bd67e1adc3e0ad7330fdc9"
+    }
+  },
+  "full_semantic_card_verification": "OPEN",
+  "least_omega": "VP15_OPEN",
+  "manifest_sha256": "328b663492d8cb686cfc185d08f8bb2f664198e0460af278982784a8115b0bc1",
+  "new_vp14_cross_replay_count": 19,
+  "official_535_unchanged": true,
+  "previous_separate_101_unchanged": true,
+  "remaining_locator_only": 66,
+  "source_073_evidence": "B10.thm_7_1 official row 490 grade F",
+  "source_cards_reviewed_by_both": 10,
+  "status": "BUNDLE14_RECEIVED_VP14_CROSS_REPLAY_MATCH",
+  "strict_log_recheck": {
+    "generic": 10,
+    "pinned": 9,
+    "scope": "received log checker only; not own kernel replay"
+  }
+}

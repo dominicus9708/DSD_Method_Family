@@ -1,0 +1,8 @@
+Claude bundle 14 — VP14 replay/review + 10 FAS card cross-review (2027-01-01)
+VP14 sources 5de79ab7 (tested 44c4f86b)
+
+c78dd725e1f299f1c38911d3b3900841cdcb52980cefe92d06ec0cfd4916b3bc  CLAUDE_REVIEW_VP14_AND_10_CARDS.md
+873045a548c96e221747a129eb0668ec4a68ba644aa073e3e91a06bfbdbb6b5a  FAS_V2_CLAIM_INVENTORY_claude_replay.json
+7035af266b729e25f84a7b973f94a043727e58173ad3410da9b3abd6ee238f34  INVENTORY_TEST_claude_replay.json
+f106db9603e7f0730348dbebedd32c742377c8015c8683ed82fb07be1ec636e5  VP14_GENERIC_claude_strict.log
+a303979d8c968097c4ebdadd217ff5a4439a6f5396bd67e1adc3e0ad7330fdc9  VP14_PINNED_claude_strict.log
