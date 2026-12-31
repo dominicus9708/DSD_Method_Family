@@ -64,7 +64,7 @@ def main():
   tuple_rows[n]=out
  lines=['import VP13Decode','import VP12Nodes','','open scoped BigOperators','','namespace DSDFormal.VP13Pinned','open DSDFormal.VP12Concrete DSDFormal.VP13Decode','set_option maxRecDepth 100000','set_option maxHeartbeats 0','',
  'variable {U : Type*} {mem : U → U → Prop} {f : Fin 333 → U}',
- 'variable (hD : Exact mem fastKids f)','']
+ '']
  decl=[]
  def idx(i):return 'idx'+str(i)
  def double(i,a,b):
@@ -74,13 +74,13 @@ def main():
   return f'(fun x => (doubleton_row hD {idx(i)} {idx(b)} {idx(a)} rfl x).trans or_comm)'
  for i in sorted(pairs):
   x,y,s,t=pair(i)
-  lines += [f'private theorem pair_{i} : PairCode mem (f {idx(i)}) (f {idx(x)}) (f {idx(y)}) :=',
+  lines += [f'private theorem pair_{i} (hD : Exact mem fastKids f) : PairCode mem (f {idx(i)}) (f {idx(x)}) (f {idx(y)}) :=',
    f'  ⟨f {idx(s)}, f {idx(t)}, singleton_row hD {idx(s)} {idx(x)} rfl, {double(t,x,y)}, {double(i,s,t)}⟩','']
  def tup(r):return '('+', '.join(idx(k) for k in r)+')'
  for name,i in graphs.items():
   rs=rmap[name];lst='['+', '.join(map(tup,rs))+']'
   lines += [f'def rows_{name} : List (Fin 333 × Fin 333 × Fin 333) := {lst}','',
-   f'theorem graph_{name} (x y : U) : GraphRel mem (f {idx(i)}) x y ↔',
+   f'theorem graph_{name} (hD : Exact mem fastKids f) (x y : U) : GraphRel mem (f {idx(i)}) x y ↔',
    f'    ∃ r ∈ rows_{name}, x = f r.2.1 ∧ y = f r.2.2 := by',
    f'  apply graph_exact hD {idx(i)} rows_{name} rfl',
    '  intro r hr',
@@ -92,12 +92,12 @@ def main():
    k=rs[-1][0];lines += [f'  have h : r = {tup(rs[-1])} := List.mem_singleton.mp hr','  subst r',f'  exact pair_{k} hD']
   lines+=[''];decl.append('graph_'+name)
  # Proof connecting all ambient finite subsets with exact family code.
- lines+=['theorem concrete_finite_family',
+ lines+=['theorem concrete_finite_family (hD : Exact mem fastKids f)',
    '    (hf : ∀ t : U, (∀ x, mem x t → mem x (f idx171)) ↔ mem t (f idx174))',
    '    (t : U) : mem t (f idx174) ↔',
    '      ((∀ x, mem x t → mem x (f idx171)) ∧ Set.Finite {x : U | mem x t}) :=',
    '  family_finite_iff (singleton_row hD idx171 idx163 rfl) hf t','',
-   'theorem concrete_composite (S y : U) : GraphRel mem (f idx189) S y ↔',
+   'theorem concrete_composite (hD : Exact mem fastKids f) (S y : U) : GraphRel mem (f idx189) S y ↔',
    '    mem S (f idx174) ∧ y = f idx83 := by',
    '  rw [graph_composite hD S y, doubleton_row hD idx174 idx0 idx171 rfl S]',
    '  constructor',
@@ -116,6 +116,7 @@ def main():
   '    F is any selected finite enumeration of a family; the conclusion is',
   '    independent of that selection because W is a subsingleton. -/',
   'theorem concrete_composite_sum {C W : Type*} [AddCommMonoid W] [Subsingleton W]',
+  '    (hD : Exact mem fastKids f)',
   '    (encode : W → U) (hzero : encode 0 = f idx83) (S : U)',
   '    (hS : mem S (f idx174)) (F : Finset C) (T : C → W) :',
   '    GraphRel mem (f idx189) S (encode (∑ c ∈ F, T c)) := by',

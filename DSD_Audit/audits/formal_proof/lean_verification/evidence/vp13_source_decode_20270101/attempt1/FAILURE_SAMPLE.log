@@ -1,0 +1,20 @@
+2026-12-31T15:35:27.5340268Z VP13PinnedDecode.lean:15:33: error: unknown identifier 'hD'
+2026-12-31T15:35:27.5340758Z VP13PinnedDecode.lean:15:64: error: unknown identifier 'hD'
+2026-12-31T15:35:27.5341204Z VP13PinnedDecode.lean:15:95: error: unknown identifier 'hD'
+2026-12-31T15:35:27.5341685Z VP13PinnedDecode.lean:18:33: error: unknown identifier 'hD'
+2026-12-31T15:35:27.5342024Z VP13PinnedDecode.lean:18:65: error: unknown identifier 'hD'
+2026-12-31T15:35:27.5342376Z VP13PinnedDecode.lean:18:102: error: unknown identifier 'hD'
+2026-12-31T15:35:27.5342729Z VP13PinnedDecode.lean:21:33: error: unknown identifier 'hD'
+2026-12-31T15:35:27.5342961Z VP13PinnedDecode.lean:21:76: error: unknown identifier 'hD'
+2026-12-31T15:35:27.5343193Z VP13PinnedDecode.lean:21:142: error: unknown identifier 'hD'
+2026-12-31T15:35:27.5343424Z VP13PinnedDecode.lean:24:33: error: unknown identifier 'hD'
+2026-12-31T15:35:27.5343652Z VP13PinnedDecode.lean:24:64: error: unknown identifier 'hD'
+2026-12-31T15:35:27.5343879Z VP13PinnedDecode.lean:24:95: error: unknown identifier 'hD'
+2026-12-31T15:35:27.7076653Z VP13PinnedDecode.lean:802:20: error: unknown identifier 'hD'
+2026-12-31T15:35:27.7076880Z VP13PinnedDecode.lean:813:20: error: unknown identifier 'hD'
+2026-12-31T15:35:27.7077110Z VP13PinnedDecode.lean:824:35: error: unknown identifier 'hD'
+2026-12-31T15:35:27.7077335Z VP13PinnedDecode.lean:828:22: error: unknown identifier 'hD'
+2026-12-31T15:35:27.7077554Z VP13PinnedDecode.lean:827:38: error: unsolved goals
+2026-12-31T15:35:27.7078882Z VP13PinnedDecode.lean:850:28: error: unknown identifier 'hD'
+2026-12-31T15:35:27.7079520Z VP13PinnedDecode.lean:851:2: error: no goals to be solved
+2026-12-31T15:35:27.8410196Z ##[error]Process completed with exit code 1.
