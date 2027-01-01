@@ -1,0 +1,69 @@
+name: DSD VP18B1 raw graph bridge (isolated)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'fpa/lean-bootstrap-20261225'
+    paths:
+      - 'DSD_Audit/audits/formal_proof/lean_verification/evidence/vp18b1_graph_bridge_20270101/**'
+      - '.github/workflows/dsd_lean_vp18b1.yml'
+permissions:
+  contents: read
+jobs:
+  exact-graph-bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean
+        run: |
+          set -euo pipefail
+          curl -fsSLo "$RUNNER_TEMP/elan-init.sh" https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh
+          sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Obtain pinned Mathlib cache
+        run: |
+          set -euo pipefail
+          lean --version
+          test -f lake-manifest.json
+          lake exe cache get
+      - name: Prepare exact prior decoder and check finite controls
+        run: |
+          set -euo pipefail
+          e=evidence/vp18b1_graph_bridge_20270101
+          p=evidence/vp13_source_decode_20270101
+          g="$RUNNER_TEMP/vp18b1"
+          mkdir "$g"
+          echo "79a0e9c7884e5dd832a56da5af1b986929a16ce5a828bcbc54f2c338bf7f9dd8  $p/VP13Decode.lean" | sha256sum -c -
+          cp "$p/VP13Decode.lean" "$e/VP18BGraph.lean" "$g/"
+          python3 "$e/check_vp18b.py" --selftest | tee "$g/checker_controls.log"
+          PYTHONHASHSEED=1 python3 "$e/check_graph.py" "$g/GRAPH_DIFFERENTIAL.json"
+          PYTHONHASHSEED=123 python3 "$e/check_graph.py" "$g/GRAPH_REPLAY.json"
+          cmp "$g/GRAPH_DIFFERENTIAL.json" "$g/GRAPH_REPLAY.json"
+          cmp "$g/GRAPH_DIFFERENTIAL.json" "$e/GRAPH_DIFFERENTIAL.json"
+          python3 "$e/refine_coverage.py" evidence/vp18a_typed_interfaces_20270101/DESCRIPTOR_CORRESPONDENCE_AUDIT.json "$g/FIELD_SHAPE_REVIEW.json"
+          cmp "$g/FIELD_SHAPE_REVIEW.json" "$e/FIELD_SHAPE_REVIEW.json"
+      - name: Recompile exact existing VP13 decoder and compare
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/vp18b1"
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp18b1"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; timeout 180 lean -DwarningAsError=true -o VP13Decode.olean VP13Decode.lean' 2>&1 | tee "$g/generic.log"
+          cmp "$g/generic.log" evidence/vp14_transport_20270101/VP13_GENERIC_BASELINE.txt
+      - name: Strict exact graph bridge
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/vp18b1"
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp18b1"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; timeout 180 lean -DwarningAsError=true -o VP18BGraph.olean VP18BGraph.lean' 2>&1 | tee "$g/graph.log"
+          python3 evidence/vp18b1_graph_bridge_20270101/check_vp18b.py "$g/graph.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vp18b1-graph-bridge
+          path: |
+            ${{ runner.temp }}/vp18b1/*.log
+            ${{ runner.temp }}/vp18b1/*.json
+          if-no-files-found: warn
