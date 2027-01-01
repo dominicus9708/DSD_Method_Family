@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "candidate_config": false,
+      "different": true,
+      "first_parse": false,
+      "global_intersection": false,
+      "intended_guard": true,
+      "local_relation": false
+    },
+    {
+      "candidate_config": false,
+      "different": false,
+      "first_parse": true,
+      "global_intersection": true,
+      "intended_guard": true,
+      "local_relation": false
+    },
+    {
+      "candidate_config": false,
+      "different": true,
+      "first_parse": false,
+      "global_intersection": false,
+      "intended_guard": true,
+      "local_relation": true
+    },
+    {
+      "candidate_config": false,
+      "different": false,
+      "first_parse": true,
+      "global_intersection": true,
+      "intended_guard": true,
+      "local_relation": true
+    },
+    {
+      "candidate_config": true,
+      "different": false,
+      "first_parse": true,
+      "global_intersection": false,
+      "intended_guard": true,
+      "local_relation": false
+    },
+    {
+      "candidate_config": true,
+      "different": false,
+      "first_parse": false,
+      "global_intersection": true,
+      "intended_guard": false,
+      "local_relation": false
+    },
+    {
+      "candidate_config": true,
+      "different": false,
+      "first_parse": false,
+      "global_intersection": false,
+      "intended_guard": false,
+      "local_relation": true
+    },
+    {
+      "candidate_config": true,
+      "different": false,
+      "first_parse": true,
+      "global_intersection": true,
+      "intended_guard": true,
+      "local_relation": true
+    }
+  ],
+  "scope": "propositional truth table only; demonstrates Axiom V guard parenthesization is a formula correction, not a tactic fix"
+}

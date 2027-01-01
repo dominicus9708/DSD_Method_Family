@@ -1,0 +1,10 @@
+'DSDFormal.VP14Transport.pairing_singleton' does not depend on any axioms
+'DSDFormal.VP14Transport.pairing_paircode' does not depend on any axioms
+'DSDFormal.VP14Transport.empty_internal_bijection' does not depend on any axioms
+'DSDFormal.VP14Transport.singleton_internal_bijection' does not depend on any axioms
+'DSDFormal.VP14Transport.zero_one_in_omega' does not depend on any axioms
+'DSDFormal.VP14Transport.empty_or_singleton_internal_finite' does not depend on any axioms
+'DSDFormal.VP14Transport.enumeration_unique' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP14Transport.singleton_carrier_equiv' does not depend on any axioms
+'DSDFormal.VP14Transport.unit_family_enumeration' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP14Transport.sum_from_zero_encoded_terms' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,26 @@
+{
+  "actual_rows": {
+    "W_add": 1,
+    "W_neg": 1,
+    "add": 4,
+    "composite": 2,
+    "inv": 1,
+    "mul": 4,
+    "neg": 2,
+    "scalar": 2,
+    "term": 1
+  },
+  "controls_rejected": {
+    "duplicate_row": "add duplicate key",
+    "flip_nontrivial_add": "add typed table mismatch",
+    "flip_nontrivial_mul": "mul typed table mismatch",
+    "inverse_zero_added": "inv typed table mismatch",
+    "junk_key": "mul typed table mismatch",
+    "missing_row": "add typed table mismatch",
+    "scalar_missing": "scalar typed table mismatch",
+    "swap_zero_one": "add typed table mismatch",
+    "wrong_pair_key": "add duplicate key",
+    "wrong_term_row_encoding": "term row encoding mismatch"
+  },
+  "scope": "decoded table mutation, not modified ZFC model or Lean proof"
+}
