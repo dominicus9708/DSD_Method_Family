@@ -1,0 +1,466 @@
+{
+  "counts": {
+    "PARTIAL": 1,
+    "PARTIAL_EMPTY_SIGNATURE": 1,
+    "SPECIALIZED": 48,
+    "VACUOUS_EMPTY": 5
+  },
+  "fields": [
+    {
+      "field": "field",
+      "label_node": 0,
+      "scope_and_gap": "actual GF(2) bridge; arbitrary field not transported to raw encoding",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 2
+    },
+    {
+      "field": "zero",
+      "label_node": 1,
+      "scope_and_gap": "actual GF(2) bridge; arbitrary field not transported to raw encoding",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 0
+    },
+    {
+      "field": "one",
+      "label_node": 2,
+      "scope_and_gap": "actual GF(2) bridge; arbitrary field not transported to raw encoding",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 1
+    },
+    {
+      "field": "add",
+      "label_node": 4,
+      "scope_and_gap": "actual GF(2) bridge; arbitrary field not transported to raw encoding",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 48
+    },
+    {
+      "field": "mul",
+      "label_node": 11,
+      "scope_and_gap": "actual GF(2) bridge; arbitrary field not transported to raw encoding",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 47
+    },
+    {
+      "field": "neg",
+      "label_node": 30,
+      "scope_and_gap": "actual GF(2) bridge; arbitrary field not transported to raw encoding",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 22
+    },
+    {
+      "field": "inv",
+      "label_node": 43,
+      "scope_and_gap": "actual GF(2) bridge; arbitrary field not transported to raw encoding",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 29
+    },
+    {
+      "field": "base",
+      "label_node": 55,
+      "scope_and_gap": "exact singleton base graph; arbitrary supplied typed base and support relation not assembled",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "PARTIAL",
+      "value_node": 51
+    },
+    {
+      "field": "support",
+      "label_node": 70,
+      "scope_and_gap": "exact singleton membership/nonempty; general base-support extraction open",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 8
+    },
+    {
+      "field": "sig",
+      "label_node": 83,
+      "scope_and_gap": "five empty signature components in pinned coding; general dependent arities, codomains and symbol correspondence open",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "PARTIAL_EMPTY_SIGNATURE",
+      "value_node": 56
+    },
+    {
+      "field": "material_rel",
+      "label_node": 108,
+      "scope_and_gap": "empty record families; VP18A tests generic induced structures, raw encoding bridge remains open",
+      "source_section": "\u00a72.2; II, III; Prop 4.6(b)",
+      "status": "VACUOUS_EMPTY",
+      "value_node": 0
+    },
+    {
+      "field": "material_ann",
+      "label_node": 121,
+      "scope_and_gap": "empty record families; VP18A tests generic induced structures, raw encoding bridge remains open",
+      "source_section": "\u00a72.2; II, III; Prop 4.6(b)",
+      "status": "VACUOUS_EMPTY",
+      "value_node": 0
+    },
+    {
+      "field": "material",
+      "label_node": 96,
+      "scope_and_gap": "exact singleton carriers; full arbitrary candidate carriers and dependent universe not assembled",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 23
+    },
+    {
+      "field": "expr",
+      "label_node": 136,
+      "scope_and_gap": "exact singleton carriers; full arbitrary candidate carriers and dependent universe not assembled",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 33
+    },
+    {
+      "field": "config",
+      "label_node": 147,
+      "scope_and_gap": "exact singleton carriers; full arbitrary candidate carriers and dependent universe not assembled",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 49
+    },
+    {
+      "field": "kinds",
+      "label_node": 157,
+      "scope_and_gap": "exact singleton carriers; full arbitrary candidate carriers and dependent universe not assembled",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 65
+    },
+    {
+      "field": "roles",
+      "label_node": 162,
+      "scope_and_gap": "exact singleton carriers; full arbitrary candidate carriers and dependent universe not assembled",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 78
+    },
+    {
+      "field": "value_spaces",
+      "label_node": 167,
+      "scope_and_gap": "pinned map, pointed singleton; arbitrary indexed pointed values and exact outer-map typing open",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 134
+    },
+    {
+      "field": "value_zero",
+      "label_node": 173,
+      "scope_and_gap": "pinned map, pointed singleton; arbitrary indexed pointed values and exact outer-map typing open",
+      "source_section": "\u00a72.2, \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 118
+    },
+    {
+      "field": "negligible_kinds",
+      "label_node": 181,
+      "scope_and_gap": "empty eligible kinds; arbitrary size/positive threshold interface not encoded; VP18A tests typed size",
+      "source_section": "\u00a72.2, \u00a75.1, \u00a76.1",
+      "status": "VACUOUS_EMPTY",
+      "value_node": 0
+    },
+    {
+      "field": "sizes",
+      "label_node": 187,
+      "scope_and_gap": "empty eligible kinds; arbitrary size/positive threshold interface not encoded; VP18A tests typed size",
+      "source_section": "\u00a72.2, \u00a75.1, \u00a76.1",
+      "status": "VACUOUS_EMPTY",
+      "value_node": 0
+    },
+    {
+      "field": "thresholds",
+      "label_node": 192,
+      "scope_and_gap": "empty eligible kinds; arbitrary size/positive threshold interface not encoded; VP18A tests typed size",
+      "source_section": "\u00a72.2, \u00a75.1, \u00a76.1",
+      "status": "VACUOUS_EMPTY",
+      "value_node": 0
+    },
+    {
+      "field": "matdata",
+      "label_node": 196,
+      "scope_and_gap": "pinned total maps and restriction identities; arbitrary ambient graph interface open; VP18A tests typed anchor",
+      "source_section": "\u00a72.2; II, III; Prop 4.6(a)",
+      "status": "SPECIALIZED",
+      "value_node": 69
+    },
+    {
+      "field": "active",
+      "label_node": 200,
+      "scope_and_gap": "pinned total maps and restriction identities; arbitrary ambient graph interface open; VP18A tests typed anchor",
+      "source_section": "\u00a72.2; II, III; Prop 4.6(a)",
+      "status": "SPECIALIZED",
+      "value_node": 82
+    },
+    {
+      "field": "expr_anchors",
+      "label_node": 204,
+      "scope_and_gap": "pinned total maps and restriction identities; arbitrary ambient graph interface open; VP18A tests typed anchor",
+      "source_section": "\u00a72.2; II, III; Prop 4.6(a)",
+      "status": "SPECIALIZED",
+      "value_node": 91
+    },
+    {
+      "field": "cfg_anchors",
+      "label_node": 208,
+      "scope_and_gap": "pinned total maps and restriction identities; arbitrary ambient graph interface open; VP18A tests typed anchor",
+      "source_section": "\u00a72.2; II, III; Prop 4.6(a)",
+      "status": "SPECIALIZED",
+      "value_node": 93
+    },
+    {
+      "field": "expr_adm",
+      "label_node": 212,
+      "scope_and_gap": "typed singleton predicates; BC is not exposed boundary attributes",
+      "source_section": "\u00a72.2; I, IV",
+      "status": "SPECIALIZED",
+      "value_node": 33
+    },
+    {
+      "field": "expr_des",
+      "label_node": 216,
+      "scope_and_gap": "typed singleton predicates; BC is not exposed boundary attributes",
+      "source_section": "\u00a72.2; I, IV",
+      "status": "SPECIALIZED",
+      "value_node": 33
+    },
+    {
+      "field": "cfg_adm",
+      "label_node": 228,
+      "scope_and_gap": "typed singleton predicates; BC is not exposed boundary attributes",
+      "source_section": "\u00a72.2; I, IV",
+      "status": "SPECIALIZED",
+      "value_node": 49
+    },
+    {
+      "field": "coherent",
+      "label_node": 232,
+      "scope_and_gap": "typed singleton predicates; BC is not exposed boundary attributes",
+      "source_section": "\u00a72.2; I, IV",
+      "status": "SPECIALIZED",
+      "value_node": 49
+    },
+    {
+      "field": "boundary",
+      "label_node": 236,
+      "scope_and_gap": "typed singleton predicates; BC is not exposed boundary attributes",
+      "source_section": "\u00a72.2; I, IV",
+      "status": "SPECIALIZED",
+      "value_node": 49
+    },
+    {
+      "field": "restriction",
+      "label_node": 220,
+      "scope_and_gap": "exact tuples and local relations; material inheritance not established in nonempty record",
+      "source_section": "\u00a72.2; II, III, VI",
+      "status": "SPECIALIZED",
+      "value_node": 68
+    },
+    {
+      "field": "realization",
+      "label_node": 224,
+      "scope_and_gap": "exact tuples and local relations; material inheritance not established in nonempty record",
+      "source_section": "\u00a72.2; II, III, VI",
+      "status": "SPECIALIZED",
+      "value_node": 81
+    },
+    {
+      "field": "role",
+      "label_node": 248,
+      "scope_and_gap": "exact tuples and local relations; material inheritance not established in nonempty record",
+      "source_section": "\u00a72.2; II, III, VI",
+      "status": "SPECIALIZED",
+      "value_node": 152
+    },
+    {
+      "field": "assign_domains",
+      "label_node": 240,
+      "scope_and_gap": "pinned global/inner graph and guarded local equivalences; general outer exactness, no junk and typing required",
+      "source_section": "V; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 95
+    },
+    {
+      "field": "assign_maps",
+      "label_node": 244,
+      "scope_and_gap": "pinned global/inner graph and guarded local equivalences; general outer exactness, no junk and typing required",
+      "source_section": "V; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 153
+    },
+    {
+      "field": "assign_graphs",
+      "label_node": 272,
+      "scope_and_gap": "pinned global/inner graph and guarded local equivalences; general outer exactness, no junk and typing required",
+      "source_section": "V; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 153
+    },
+    {
+      "field": "local_domains",
+      "label_node": 276,
+      "scope_and_gap": "pinned global/inner graph and guarded local equivalences; general outer exactness, no junk and typing required",
+      "source_section": "V; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 120
+    },
+    {
+      "field": "local_graphs",
+      "label_node": 280,
+      "scope_and_gap": "pinned global/inner graph and guarded local equivalences; general outer exactness, no junk and typing required",
+      "source_section": "V; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 154
+    },
+    {
+      "field": "psi",
+      "label_node": 252,
+      "scope_and_gap": "pinned definitional closure; psi/active_star auxiliary coordinates, no new primitive",
+      "source_section": "IV; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 49
+    },
+    {
+      "field": "active_star",
+      "label_node": 256,
+      "scope_and_gap": "pinned definitional closure; psi/active_star auxiliary coordinates, no new primitive",
+      "source_section": "IV; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 23
+    },
+    {
+      "field": "desc",
+      "label_node": 260,
+      "scope_and_gap": "pinned definitional closure; psi/active_star auxiliary coordinates, no new primitive",
+      "source_section": "IV; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 49
+    },
+    {
+      "field": "cfg_class",
+      "label_node": 264,
+      "scope_and_gap": "pinned definitional closure; psi/active_star auxiliary coordinates, no new primitive",
+      "source_section": "IV; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 49
+    },
+    {
+      "field": "active_union",
+      "label_node": 268,
+      "scope_and_gap": "pinned definitional closure; psi/active_star auxiliary coordinates, no new primitive",
+      "source_section": "IV; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 23
+    },
+    {
+      "field": "universe",
+      "label_node": 284,
+      "scope_and_gap": "singleton exact candidate/admitted channel relations; arbitrary dependent sum and no junk bridge open",
+      "source_section": "VI; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 171
+    },
+    {
+      "field": "channel_pred",
+      "label_node": 288,
+      "scope_and_gap": "singleton exact candidate/admitted channel relations; arbitrary dependent sum and no junk bridge open",
+      "source_section": "VI; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 171
+    },
+    {
+      "field": "channels",
+      "label_node": 292,
+      "scope_and_gap": "singleton exact candidate/admitted channel relations; arbitrary dependent sum and no junk bridge open",
+      "source_section": "VI; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 171
+    },
+    {
+      "field": "W",
+      "label_node": 296,
+      "scope_and_gap": "zero module over GF(2) actual algebra bridge; arbitrary vector space not assembled",
+      "source_section": "VII; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 104
+    },
+    {
+      "field": "W_zero",
+      "label_node": 300,
+      "scope_and_gap": "zero module over GF(2) actual algebra bridge; arbitrary vector space not assembled",
+      "source_section": "VII; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 83
+    },
+    {
+      "field": "W_add",
+      "label_node": 304,
+      "scope_and_gap": "zero module over GF(2) actual algebra bridge; arbitrary vector space not assembled",
+      "source_section": "VII; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 156
+    },
+    {
+      "field": "W_neg",
+      "label_node": 308,
+      "scope_and_gap": "zero module over GF(2) actual algebra bridge; arbitrary vector space not assembled",
+      "source_section": "VII; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 135
+    },
+    {
+      "field": "scalar",
+      "label_node": 312,
+      "scope_and_gap": "zero module over GF(2) actual algebra bridge; arbitrary vector space not assembled",
+      "source_section": "VII; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 155
+    },
+    {
+      "field": "term",
+      "label_node": 316,
+      "scope_and_gap": "zero-term/two finite families/sums subject to minimal omega; general finite sums not bridged",
+      "source_section": "VII; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 186
+    },
+    {
+      "field": "families",
+      "label_node": 320,
+      "scope_and_gap": "zero-term/two finite families/sums subject to minimal omega; general finite sums not bridged",
+      "source_section": "VII; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 174
+    },
+    {
+      "field": "composite",
+      "label_node": 324,
+      "scope_and_gap": "zero-term/two finite families/sums subject to minimal omega; general finite sums not bridged",
+      "source_section": "VII; \u00a76.1",
+      "status": "SPECIALIZED",
+      "value_node": 189
+    }
+  ],
+  "mutations_rejected": [
+    "drop",
+    "duplicate",
+    "wrong_label",
+    "wrong_value",
+    "empty_promotion",
+    "false_empty"
+  ],
+  "scope_note": "Classification manually assigned from V2 EN/KR and the fixed VP16 record. All 55 label/value identities checked; not 55 new proofs, no source claim promotion.",
+  "source_sha256": {
+    "EN": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7",
+    "KR": "0d1e71bf16b16b71c0c78af10af11847733d4e68034e677c3e596b2009641da3",
+    "SOURCE_DECODE_RESULT": "1edec695f772f955561ff77d668e2387846200d6b59f5746add6fc3aef97a9d3",
+    "VP16Record": "6dfeeec3d2476baf328e40ae404482a54f3caad915b014d5aa33e576f9762088"
+  },
+  "status": "SOURCE_LABEL_COVERAGE_AUDIT_NOT_GENERAL_SEMANTIC_EQUIVALENCE"
+}
