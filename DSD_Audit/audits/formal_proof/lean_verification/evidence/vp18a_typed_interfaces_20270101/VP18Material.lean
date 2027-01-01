@@ -89,6 +89,7 @@ theorem anchor_graph_domain {Support : Type uS} (A : Set M) (f : A → Support) 
     (∃ s, (x,s) ∈ anchorGraph A f) ↔ x ∈ A := by
   constructor
   · rintro ⟨s,a,hx,_⟩
+    change x = a.val at hx
     rw [hx]
     exact a.property
   · intro hx
