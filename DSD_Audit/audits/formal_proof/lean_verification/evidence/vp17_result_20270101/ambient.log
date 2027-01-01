@@ -1,0 +1,6 @@
+'DSDFormal.VP17Ambient.zempty' depends on axioms: [propext]
+'DSDFormal.VP17Ambient.zpair' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP17Ambient.zunion' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP17Ambient.zext' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP17Ambient.zinfinity' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP17Ambient.zseparation' depends on axioms: [propext, Quot.sound]
