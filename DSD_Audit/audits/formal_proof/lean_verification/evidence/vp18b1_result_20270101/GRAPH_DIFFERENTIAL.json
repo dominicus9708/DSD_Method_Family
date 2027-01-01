@@ -1,0 +1,21 @@
+{
+  "dependent_outer_accepted": 2,
+  "dependent_outer_comparisons": 64,
+  "empty_domain_and_index_boundary": true,
+  "mutations_rejected": [
+    "inner_duplicate_output",
+    "inner_extra_input",
+    "inner_junk",
+    "inner_missing_input",
+    "inner_swapped_index",
+    "inner_wrong_dependent_range",
+    "outer_duplicate_valid_index",
+    "outer_junk",
+    "outer_missing_index",
+    "outer_outside_index"
+  ],
+  "scope": "Actual HF pairs, domain size at most 2, range size at most 3, two differently typed nested indices; finite enumeration independent from Lean.",
+  "single_graph_accepted": 169,
+  "single_graph_comparisons": 20736,
+  "status": "FINITE_DIFFERENTIAL_PASS_NOT_GENERAL_PROOF"
+}

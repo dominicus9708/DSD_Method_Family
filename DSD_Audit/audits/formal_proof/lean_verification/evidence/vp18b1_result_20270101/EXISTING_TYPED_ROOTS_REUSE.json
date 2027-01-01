@@ -1,0 +1,42 @@
+{
+  "existing_claude_535_log_sha256": "05519a980f890542d5e0074608724b67f2b93cc5f37793de172e1bf9c43b7360",
+  "existing_root_lines": [
+    "'DSDFormal.Formation.L02.relative_closure_unique' depends on axioms: [propext, Quot.sound]",
+    "'DSDFormal.Formation.L02.canonical_channels_exact' depends on axioms: [propext, Quot.sound]",
+    "'DSDFormal.Formation.L02.closure_families_exact' depends on axioms: [propext, Quot.sound]",
+    "'DSDFormal.Formation.L02.primitive_reduct_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DSDFormal.Formation.L02.full_expansion_unique' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DSDFormal.Formation.B10.thm_7_1' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DSDFormal.Formation.B10.thm_7_3' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DSDFormal.Formation.B10.std_composite' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DSDFormal.Formation.B10.std_formation_finite' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "scope": "typed arbitrary field existence (B10.thm_7_1), standard typed finite realization (B10.thm_7_3), typed closure and families already verified. Raw transport remains open; VP18B2 should adapt the existing definitions, including Option maps and arbitrary material argument types, rather than repeat these proofs.",
+  "source_blobs": [
+    {
+      "local": "0dad46eed3afb7699ec74f3448de8d6e43b19f93",
+      "match": true,
+      "name": "Formation",
+      "remote": "0dad46eed3afb7699ec74f3448de8d6e43b19f93"
+    },
+    {
+      "local": "6f3dd75dfefa4b9f0b19557d0861665324625938",
+      "match": true,
+      "name": "FormationL01",
+      "remote": "6f3dd75dfefa4b9f0b19557d0861665324625938"
+    },
+    {
+      "local": "f405e35125752f09337be3a09fefe52342e69d39",
+      "match": true,
+      "name": "FormationL02",
+      "remote": "f405e35125752f09337be3a09fefe52342e69d39"
+    },
+    {
+      "local": "219cab26c494f64ab624c9f7086cd771bb5f1c26",
+      "match": true,
+      "name": "FormationB10",
+      "remote": "219cab26c494f64ab624c9f7086cd771bb5f1c26"
+    }
+  ],
+  "status": "EXISTING_TYPED_ROOTS_REUSE_NOT_NEW_PROOF"
+}

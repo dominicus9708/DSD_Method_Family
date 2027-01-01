@@ -1,0 +1,10 @@
+'DSDFormal.VP18BGraph.decode_lookup' depends on axioms: [Classical.choice]
+'DSDFormal.VP18BGraph.graph_lookup_iff' depends on axioms: [Classical.choice]
+'DSDFormal.VP18BGraph.graph_domain_exact' depends on axioms: [Classical.choice]
+'DSDFormal.VP18BGraph.pair_object_unique' does not depend on any axioms
+'DSDFormal.VP18BGraph.rows_roundtrip' depends on axioms: [Classical.choice]
+'DSDFormal.VP18BGraph.raw_graph_ext' does not depend on any axioms
+'DSDFormal.VP18BGraph.exact_of_function_rows' does not depend on any axioms
+'DSDFormal.VP18BGraph.nested_lookup_iff' depends on axioms: [Classical.choice]
+'DSDFormal.VP18BGraph.mapped_member_iff' depends on axioms: [Classical.choice]
+'DSDFormal.VP18BGraph.base_support_extraction' depends on axioms: [Classical.choice]
