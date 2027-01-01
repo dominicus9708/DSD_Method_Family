@@ -1,0 +1,63 @@
+{
+  "artifact_id": 18372213723,
+  "artifact_sha256": "90a006546de08a34355d49cf352b6093dd1ba3e913b2f740a11cabdf2de4b94e",
+  "checker_synthetic_controls_rejected": 27,
+  "claude_independent_vp15": "OPEN",
+  "claude_vp12e_memory_block": "CLOSED_CROSS_REPLAY_MATCH_57",
+  "decoded_graph_mutation_controls_rejected": 10,
+  "decoded_graph_rows": 18,
+  "first_attempt": {
+    "algebra": 4,
+    "artifact_id": 18372363704,
+    "artifact_sha256": "066e3749fb999a6adc83b155bcbf37c458077153b304df291245a3b644edb80c",
+    "job_id": 164330468794,
+    "omega": 5,
+    "pinned_pass": false,
+    "repair": "Explicit disjunction introduction and inv_one, theorem statements unchanged",
+    "run_id": 53068572984,
+    "status": "FAILED_PINNED_TACTIC_DECIDABILITY"
+  },
+  "job_id": 164331602014,
+  "lean_source_sha256": {
+    "VP15Algebra.lean": "0fdab6903710f287235a914ed49113396a44fe7d2a657646138480e1b2a27024",
+    "VP15Omega.lean": "8b25a7f323835baae34453c1e1262615e4f73ec1505fc5f49c19fdcd5d573ac7",
+    "VP15PinnedAlgebra.lean": "3fe04f98e25a5f79d12d9de5dca156e00893115b9a66a66b9c67c0123a716c05"
+  },
+  "manuscript_unchanged": true,
+  "official_535_unchanged": true,
+  "open": [
+    "Complete descriptor assembly",
+    "Arbitrary-base/field link",
+    "Syntactic ZFC derivation",
+    "Independent VP15 replay",
+    "Full source cards and EN/KR equivalence"
+  ],
+  "previous_independent_101_unchanged": true,
+  "previous_vp13_44_and_vp14_19_byte_match": true,
+  "raw_artifact_files_sha256": {
+    "SOURCE_DECODE_RESULT.json": "1edec695f772f955561ff77d668e2387846200d6b59f5746add6fc3aef97a9d3",
+    "algebra.log": "5ab7b0ab107fc4169571d567db7336927f3a3fb2f0c2888c7d01376b8a2b01d7",
+    "algebra_pinned.log": "6ce65bfd7eed24aeb93882c10fc3a630e76095ffe6fa81a2c1f769b95f79451b",
+    "checker_controls.log": "b2d66439dc18132f4372dd1ba0b2ea182ff9602263402b9803dbd26252600d62",
+    "generic.log": "15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a",
+    "omega.log": "2f44f50df710353d71f4c59c197060a73873f4669b7968cddd3fe1ac6f3410f8",
+    "pinned.log": "5ce5873824d243ecdd9e3dfb5653633b69cd74dd9cdc53d7a09f80329dca3845",
+    "transport_generic.log": "f106db9603e7f0730348dbebedd32c742377c8015c8683ed82fb07be1ec636e5",
+    "transport_pinned.log": "a303979d8c968097c4ebdadd217ff5a4439a6f5396bd67e1adc3e0ad7330fdc9",
+    "vp15-algebra.zip": "90a006546de08a34355d49cf352b6093dd1ba3e913b2f740a11cabdf2de4b94e",
+    "vp15_checker_controls.log": "26c730633170a8e3b96ee52c3489df98cff676cf293085e96aa2d81bb983c9b8"
+  },
+  "roots": {
+    "algebra": 4,
+    "omega": 5,
+    "pinned": 25,
+    "total": 34
+  },
+  "run_id": 53068932386,
+  "scope": "Least inductive object from a specified Separation instance, a supplied inductive object, and extensionality for uniqueness; exact typed ZMod 2 and zero module graph transport on the given 333-node diagram, not complete source descriptor, arbitrary-field theorem, or syntactic ZFC derivation.",
+  "standard_lean_dependencies_only": true,
+  "status": "VP15_LEAST_INDUCTIVE_AND_TYPED_ALGEBRA_KERNEL_PASS",
+  "strict_warning_as_error": true,
+  "tested_commit": "d7438e30684fc119e4f7240bd92af26512d05210",
+  "vp14_19_unchanged": true
+}
