@@ -60,10 +60,10 @@ def AxiomV (mem : U → U → Prop) (d : Raw U) : Prop :=
   (∀ k a, InMapped mem d .fld_assign_domains k a ↔ ∃! v, Nested mem d .fld_assign_maps k a v) ∧
   (∀ k a v, Nested mem d .fld_assign_maps k a v → InMapped mem d .fld_value_spaces k v ∧ InMapped mem d .fld_assign_domains k a) ∧
   (∀ k a v, Nested mem d .fld_assign_graphs k a v ↔ Nested mem d .fld_assign_maps k a v) ∧
-  (∀ p k a, M mem d .fld_config p → LocalIn mem d .fld_local_domains p k a ↔
-     InMapped mem d .fld_assign_domains k a ∧ InMapped mem d .fld_active p a) ∧
-  (∀ p k a v, M mem d .fld_config p → LocalGraph mem d .fld_local_graphs p k a v ↔
-     Nested mem d .fld_assign_graphs k a v ∧ InMapped mem d .fld_active p a)
+  (∀ p k a, M mem d .fld_config p → (LocalIn mem d .fld_local_domains p k a ↔
+     InMapped mem d .fld_assign_domains k a ∧ InMapped mem d .fld_active p a)) ∧
+  (∀ p k a v, M mem d .fld_config p → (LocalGraph mem d .fld_local_graphs p k a v ↔
+     Nested mem d .fld_assign_graphs k a v ∧ InMapped mem d .fld_active p a))
 
 def ClosureVI (mem : U → U → Prop) (d : Raw U) : Prop :=
   (∀ p a k v r, Rel5 mem d .fld_universe p a k v r ↔

@@ -25,6 +25,8 @@ ROOTS["core"] = ["DSDFormal.VP16Core." + n for n in (
     "closure_VI empty_interfaces joint_core_and_closures").split()]
 ROOTS["assembly"] = ["DSDFormal.VP16Assembly." + n for n in (
     "pinned_powerset_iff closure_VII joint_record_and_all_stages").split()]
+ROOTS["typing"] = ["DSDFormal.VP16Typing.singleton_total", "DSDFormal.VP16Typing.pinned_typed_interfaces"]
+ROOTS["typed_joint"] = ["DSDFormal.VP16TypedJoint.pinned_algebra_bridge", "DSDFormal.VP16TypedJoint.joint_typed_stage_record"]
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 PATTERN = re.compile(r"'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)")
 

@@ -130,7 +130,7 @@ jobs:
           PYTHONHASHSEED=1 python3 "$e/check_descriptor_controls.py" ../verification_program/runs/20261229_VP10/WITNESS.json "$g/SOURCE_DECODE_RESULT.json" > "$g/DESCRIPTOR_CONTROLS.json"
           cmp "$e/DESCRIPTOR_CONTROLS.json" "$g/DESCRIPTOR_CONTROLS.json"
           PYTHONHASHSEED=123 python3 "$e/check_descriptor_controls.py" ../verification_program/runs/20261229_VP10/WITNESS.json "$g/SOURCE_DECODE_RESULT.json" | cmp - "$g/DESCRIPTOR_CONTROLS.json"
-          cp "$e/VP16Core.lean" "$e/VP16Assembly.lean" "$g/"
+          cp "$e/VP16Core.lean" "$e/VP16Assembly.lean" "$e/VP16Typing.lean" "$e/VP16TypedJoint.lean" "$g/"
           python3 "$e/check_vp16bc.py" --selftest | tee "$g/vp16bc_checker_controls.log"
       - name: Strict VP16 core
         run: |
@@ -142,6 +142,16 @@ jobs:
           set -euo pipefail
           lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp16"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; lean -DwarningAsError=true -o VP16Assembly.olean VP16Assembly.lean' | tee "$RUNNER_TEMP/vp16/assembly.log"
           python3 evidence/vp16_assembly_20270101/check_vp16bc.py assembly "$RUNNER_TEMP/vp16/assembly.log"
+      - name: Strict VP16 typing
+        run: |
+          set -euo pipefail
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp16"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; lean -DwarningAsError=true -o VP16Typing.olean VP16Typing.lean' | tee "$RUNNER_TEMP/vp16/typing.log"
+          python3 evidence/vp16_assembly_20270101/check_vp16bc.py typing "$RUNNER_TEMP/vp16/typing.log"
+      - name: Strict VP16 typed_joint
+        run: |
+          set -euo pipefail
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp16"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; lean -DwarningAsError=true -o VP16TypedJoint.olean VP16TypedJoint.lean' | tee "$RUNNER_TEMP/vp16/typed_joint.log"
+          python3 evidence/vp16_assembly_20270101/check_vp16bc.py typed_joint "$RUNNER_TEMP/vp16/typed_joint.log"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
