@@ -61,19 +61,19 @@ theorem pinned_typed_interfaces (hD : Exact mem fastKids f) : TypedInterfaces me
     subst h
     apply singleton_total _ _ _ (f idx4) (f idx2)
     · intro a
-      rw [norm_mat hD] <;> simp
+      rw [norm_mat hD]; simp
     · exact (members_support hD _).mpr rfl
     · intro a s
-      rw [norm_expr_anchor hD] <;> simp
+      rw [norm_expr_anchor hD]; simp
   · intro p hp
     have he := (members_config hD p).mp hp
     subst p
     apply singleton_total _ _ _ (f idx4) (f idx2)
     · intro a
-      rw [norm_active hD] <;> simp
+      rw [norm_active hD]; simp
     · exact (members_support hD _).mpr rfl
     · intro a s
-      rw [norm_cfg_anchor hD] <;> simp
+      rw [norm_cfg_anchor hD]; simp
   · intro k hk
     have he := (members_kinds hD k).mp hk
     refine ⟨f idx90,(exact_value_spaces hD _ _).mpr ⟨he,rfl⟩,?_⟩
