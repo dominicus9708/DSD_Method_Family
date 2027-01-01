@@ -1,0 +1,21 @@
+{
+  "controls_rejected": {
+    "composite_missing_family": "actual graph mismatch composite",
+    "different_type_label_swap": "name/ordinal/value correspondence",
+    "duplicate_ordinal": "duplicate field label",
+    "duplicate_term": "duplicate graph row",
+    "equal_valued_label_swap": "name/ordinal/value correspondence",
+    "inner_anchor_missing": "actual graph mismatch expr_anchors_inner_0",
+    "inverse_extra_row": "actual graph mismatch inv",
+    "local_graph_missing": "missing graph",
+    "missing_field": "field names incomplete",
+    "outer_anchor_replaced": "actual graph mismatch expr_anchors",
+    "wrong_record_row": "name/ordinal/value correspondence",
+    "wrong_value": "name/ordinal/value correspondence"
+  },
+  "distinct_value_nodes": 37,
+  "graph_rows": 95,
+  "graph_tables": 28,
+  "labels": 55,
+  "scope": "fixed witness record and decoded graph mutations only"
+}
