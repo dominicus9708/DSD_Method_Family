@@ -1,0 +1,24 @@
+{
+  "outer_graph_controls": {
+    "duplicate_valid_index": {
+      "exact_outer_inner": false,
+      "weak_known_index_inner_total": true
+    },
+    "nonpair_outer": {
+      "exact_outer_inner": false,
+      "weak_known_index_inner_total": true
+    },
+    "outside_index": {
+      "exact_outer_inner": false,
+      "weak_known_index_inner_total": true
+    }
+  },
+  "relation_only_total_with_empty_junk_row": {
+    "exact_graph_total": false,
+    "relation_total": true,
+    "same_decoded_relation": true
+  },
+  "required_next": "For general raw-to-typed interface, require all rows genuine Kuratowski pairs, outer domain exactly declared index set, unique outer graph output and exact inner domain/codomain. Apply to all maps, not just positive lookups.",
+  "scope": "These are counterexamples to inferring raw set-graph exactness from individual relation-only or known-index typing predicates, NOT to the complete fixed VP16/VP17 conjunction or the manuscript. Fixed witness exact rows already checked.",
+  "status": "RAW_GRAPH_BOUNDARY_COUNTEREXAMPLES_CONFIRMED_FINITE_NOT_KERNEL"
+}
