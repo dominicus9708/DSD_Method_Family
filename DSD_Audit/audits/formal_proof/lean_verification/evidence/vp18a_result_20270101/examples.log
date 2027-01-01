@@ -1,0 +1,3 @@
+'DSDFormal.VP18Examples.nonvacuous_material' depends on axioms: [propext]
+'DSDFormal.VP18Examples.retained_annotation_mutation_detected' depends on axioms: [propext]
+'DSDFormal.VP18Examples.all_three_statuses_inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
