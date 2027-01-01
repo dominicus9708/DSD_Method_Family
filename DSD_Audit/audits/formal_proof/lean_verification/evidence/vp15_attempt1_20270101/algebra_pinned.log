@@ -1,0 +1,53 @@
+VP15PinnedAlgebra.lean:46:18: error: failed to synthesize
+  Decidable ((fun i => i) ⟨0, ⋯⟩ = 0 ∨ (fun i => i) ⟨0, ⋯⟩ = 1)
+
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+VP15PinnedAlgebra.lean:46:18: error: failed to synthesize
+  Decidable ((fun i => i) ⟨1, ⋯⟩ = 0 ∨ (fun i => i) ⟨1, ⋯⟩ = 1)
+
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+VP15PinnedAlgebra.lean:209:77: error: tactic 'decide' failed for proposition
+  1⁻¹ = 1
+since its 'Decidable' instance
+  ZMod.decidableEq 2 1⁻¹ 1
+did not reduce to 'isTrue' or 'isFalse'.
+
+After unfolding the instances 'decEq', 'instDecidableEqFin', 'instDecidableEqNat', 'Nat.decEq' and 'ZMod.decidableEq', reduction got stuck at the 'Decidable' instance
+  match h : (↑1⁻¹).beq ↑1 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+VP15PinnedAlgebra.lean:213:95: error: tactic 'decide' failed for proposition
+  1⁻¹ = 1
+since its 'Decidable' instance
+  ZMod.decidableEq 2 1⁻¹ 1
+did not reduce to 'isTrue' or 'isFalse'.
+
+After unfolding the instances 'decEq', 'instDecidableEqFin', 'instDecidableEqNat', 'Nat.decEq' and 'ZMod.decidableEq', reduction got stuck at the 'Decidable' instance
+  match h : (↑1⁻¹).beq ↑1 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+'DSDFormal.VP15Pinned.pinned_least_family_iff' depends on axioms: [propext]
+'DSDFormal.VP15Pinned.pinned_omega_and_family' depends on axioms: [propext]
+'DSDFormal.VP15Pinned.gf2Field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.gf2ZeroModule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.gf_cases' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.gf_zero' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP15Pinned.gf_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.gf_injective' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.gf_carrier_exact' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.gf_carrier_equiv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.zero_injective' does not depend on any axioms
+'DSDFormal.VP15Pinned.zero_carrier_exact' depends on axioms: [propext]
+'DSDFormal.VP15Pinned.zero_carrier_equiv' depends on axioms: [propext, Classical.choice]
+'DSDFormal.VP15Pinned.pinned_gf_add' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.pinned_gf_mul' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.pinned_gf_neg' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.pinned_gf_inv' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.pinned_inverse_zero_absent' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.pinned_gf_add_value' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.pinned_gf_mul_value' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.pinned_zero_add' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP15Pinned.pinned_zero_neg' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP15Pinned.pinned_zero_scalar' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DSDFormal.VP15Pinned.pinned_zero_term' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP15Pinned.pinned_module_composite' depends on axioms: [propext, Classical.choice, Quot.sound]

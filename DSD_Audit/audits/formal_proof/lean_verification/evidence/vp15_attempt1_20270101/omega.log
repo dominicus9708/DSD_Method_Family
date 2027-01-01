@@ -1,0 +1,5 @@
+'DSDFormal.VP15Omega.successor_exists' depends on axioms: [propext]
+'DSDFormal.VP15Omega.least_inductive_from_separation' does not depend on any axioms
+'DSDFormal.VP15Omega.least_inductive_unique' does not depend on any axioms
+'DSDFormal.VP15Omega.least_inductive_exists_unique' does not depend on any axioms
+'DSDFormal.VP15Omega.least_finite_implies_relative' does not depend on any axioms

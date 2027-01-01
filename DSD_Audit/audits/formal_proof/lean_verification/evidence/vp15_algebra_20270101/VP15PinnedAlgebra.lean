@@ -43,7 +43,7 @@ def gfEncode (f : Fin 333 → U) (a : ZMod 2) : U :=
   if a = 0 then f idx0 else f idx1
 
 theorem gf_cases (a : ZMod 2) : a = 0 ∨ a = 1 := by
-  fin_cases a <;> decide
+  fin_cases a <;> first | exact Or.inl rfl | exact Or.inr rfl
 
 theorem gf_zero (f : Fin 333 → U) : gfEncode f 0 = f idx0 := by
   simp [gfEncode]
@@ -206,11 +206,11 @@ theorem pinned_gf_inv (hD : Exact mem fastKids f) (x y : U) :
     change r ∈ [(idx10,idx1,idx1)] at hr
     have h := List.mem_singleton.mp hr
     subst r
-    exact ⟨1,by decide,by rw [gf_one],by rw [show (1 : ZMod 2)⁻¹ = 1 from by decide,gf_one]⟩
+    exact ⟨1,by decide,by rw [gf_one],by rw [show (1 : ZMod 2)⁻¹ = 1 from inv_one,gf_one]⟩
   · intro a ha
     rcases gf_cases a with rfl | rfl
     · exact (ha rfl).elim
-    · exact ⟨(idx10,idx1,idx1),by decide,by rw [gf_one],by rw [show (1 : ZMod 2)⁻¹ = 1 from by decide,gf_one]⟩
+    · exact ⟨(idx10,idx1,idx1),by decide,by rw [gf_one],by rw [show (1 : ZMod 2)⁻¹ = 1 from inv_one,gf_one]⟩
 
 theorem pinned_inverse_zero_absent (hD : Exact mem fastKids f)
     (hi : Function.Injective f) (y : U) :
