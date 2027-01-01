@@ -13,8 +13,13 @@ def sampleSignature : MaterialSignature.{0,0,0} where
   codomain := fun _ => Bool
 
 def sampleRecords : MaterialRecords sampleSignature Bool where
-  rel _ t := t 0 = false ∧ t 1 = false
-  ann _ t := t 0
+  rel _ t := by
+    change Fin 2 → Bool at t
+    exact t 0 = false ∧ t 1 = false
+  ann _ t := by
+    change Fin 1 → Bool at t
+    change Bool
+    exact t 0
 
 def kept : Set Bool := {x | x = false}
 def keptInAll : kept ⊆ (Set.univ : Set Bool) := Set.subset_univ _

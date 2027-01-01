@@ -1,0 +1,13 @@
+{
+  "status": "MATERIAL_12_SIZE_4_STRICT_PASS_EXAMPLES_FAILED",
+  "run_id": 53122835920,
+  "job_id": 164501758409,
+  "artifact_id": 18394847261,
+  "tested_commit": "b579b9fcb404b0e456ff696ba05590bb1495f742",
+  "artifact_sha256": "d2c9a0f2a6cc188a079a87ad857ece81d51101558e90004aebac3add9fbaaa58",
+  "material_roots_strict_pass": 12,
+  "size_roots_strict_pass": 4,
+  "size_log_matches_attempt1": true,
+  "examples_gate": "FAIL (OfNat Fin arity instance; 2 contaminated roots, 1 standard root not promoted pending full gate)",
+  "repair": "explicitly change tuple types to Fin 2 \u2192 Bool and Fin 1 \u2192 Bool, annotation result Bool; no claim or intended sample data changes"
+}
