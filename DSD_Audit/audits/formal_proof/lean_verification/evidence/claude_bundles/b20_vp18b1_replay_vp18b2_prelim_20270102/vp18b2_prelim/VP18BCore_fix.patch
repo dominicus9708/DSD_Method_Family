@@ -1,0 +1,12 @@
+--- a/evidence/vp18b2_operational_bridge_20270102/VP18BCore.lean	2027-01-02 19:01:56.736128907 +0900
++++ b/evidence/vp18b2_operational_bridge_20270102/VP18BCore.lean	2027-01-02 19:01:56.749225058 +0900
+@@ -333,7 +333,8 @@
+       ((toAnchored h Sig records).zero k)))
+     {W : Type u} [AddCommMonoid W] (T : Admitted (toPremodel h) → W) :
+     RawCoreLaws mem d ↔ Nonempty (FullExpansion (toInput h Sig records sizes) T) := by
+-  exact (raw_core_iff_typed h Sig records).trans (primitive_reduct_exact _ T).symm
++  exact (raw_core_iff_typed h Sig records).trans
++    (primitive_reduct_exact (toInput h Sig records sizes) T).symm
+ 
+ end DSDFormal.VP18BCore
+ #print axioms DSDFormal.VP18BCore.tuple4_coords

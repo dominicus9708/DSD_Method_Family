@@ -1,0 +1,3 @@
+'DSDFormal.VP16Assembly.pinned_powerset_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP16Assembly.closure_VII' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP16Assembly.joint_record_and_all_stages' depends on axioms: [propext, Classical.choice, Quot.sound]

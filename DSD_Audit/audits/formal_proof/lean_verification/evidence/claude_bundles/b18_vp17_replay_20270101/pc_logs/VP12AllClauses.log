@@ -1,0 +1,2 @@
+'DSDFormal.VP12Concrete.all_evaluate' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Concrete.all_holds' depends on axioms: [propext, Quot.sound]

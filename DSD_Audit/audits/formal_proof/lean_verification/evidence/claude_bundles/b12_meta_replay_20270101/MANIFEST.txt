@@ -1,0 +1,8 @@
+Claude bundle 12 — META01–04 opinion + META01/02/ClaimBridge replay (2027-01-01)
+branch a4e04505; tested source 5a5a4533
+
+bdac466428035eb03f8c76a5a3f0ae4d957d81ba834f962b7c2cc57b8ebaf744  CLAUDE_META_OPINION_AND_REPLAY.md
+bb3e52c14d2270b4a572a252a566e01488daad06a6fd89e32274a2861ffc3c7c  ClaimBridge_claude_strict.log
+c553e4c84ea38f3f5670d35335e139bab2c334ff692c90c3a5be8c1928292f69  META01_claude_replay.json
+5c24e7e9e65a7789a23d6de02ab4836eb4a4e9da78d2bbff8e5ff8e35e3173ad  META02_BASELINE_on_claude_535_log.json
+a4d9d54b5783e0646edbfc1f74db688fa40d076cef6fadb5a6abc04c4f6d6056  META02_CONTROLS_claude_seed1.json

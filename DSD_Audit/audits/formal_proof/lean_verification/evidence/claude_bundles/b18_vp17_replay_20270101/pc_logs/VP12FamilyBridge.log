@@ -1,0 +1,3 @@
+'DSDFormal.VP12Concrete.fastKids_eq' depends on axioms: [propext]
+'DSDFormal.VP12Concrete.singleton_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP12Concrete.realize_fast' depends on axioms: [propext, Classical.choice, Quot.sound]

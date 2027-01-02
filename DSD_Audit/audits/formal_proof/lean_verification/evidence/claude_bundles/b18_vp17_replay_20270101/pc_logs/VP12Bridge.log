@@ -1,0 +1,5 @@
+'DSDFormal.VP12Bridge.adjunction_of_pair_union' depends on axioms: [propext]
+'DSDFormal.VP12Bridge.finKids_mem' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Bridge.fin_exact' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Bridge.fin_injective' does not depend on any axioms
+'DSDFormal.VP12Bridge.realize_fin_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+Local Linux, Lean 4.19.0, manifest 21ff23a1..., worktree at 858ebb5133c8be214ece502645c68848ba067da9.
+All run: blocks of .github/workflows/dsd_lean_vp18b1.yml in order (toolchain/cache replaced by the pinned local env):
+  sha256sum -c VP13Decode.lean (79a0e9c7...) ; cp VP13Decode.lean VP18BGraph.lean -> $RUNNER_TEMP/vp18b1
+  check_vp18b.py --selftest ; PYTHONHASHSEED=1/123 check_graph.py ; cmp x3 ; refine_coverage.py ; cmp
+  lean -DwarningAsError=true VP13Decode.lean > generic.log ; cmp VP13_GENERIC_BASELINE.txt
+  lean -DwarningAsError=true VP18BGraph.lean > graph.log ; check_vp18b.py graph.log
+Compared the 6 payloads with VP18B1_RESULT.json artifact_file_sha256 and with the committed copies at f8ed3802.
+No PC runner (small modules); VP17/VP18A/535 not rebuilt.

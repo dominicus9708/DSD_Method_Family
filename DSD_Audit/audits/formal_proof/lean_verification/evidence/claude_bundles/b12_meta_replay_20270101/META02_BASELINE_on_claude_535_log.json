@@ -1,0 +1,9 @@
+{
+  "historical_commit": "5a5a453318d202b60bd8453f787bd99f56a4dc92",
+  "manifest_sha256": "c9bd79a069c444db4e1a392a957a33a022993eeaffa34dd0b4f1014021b96315",
+  "pinned_sources": 35,
+  "registered": 535,
+  "report_sha256": "05519a980f890542d5e0074608724b67f2b93cc5f37793de172e1bf9c43b7360",
+  "scope": "Source byte and strict report identity only; no Lean kernel execution, semantic correspondence, or future declaration approval.",
+  "status": "PASS_FROZEN_535_GATE"
+}

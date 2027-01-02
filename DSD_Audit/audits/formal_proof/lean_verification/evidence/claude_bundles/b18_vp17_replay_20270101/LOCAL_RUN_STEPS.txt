@@ -1,0 +1,59 @@
+vp17_local.out:=== STEP: Reconstruct exact record and node definitions
+vp17_local.out:COMPACT_GENERATION_ROUNDTRIP_PASS_NOT_KERNEL clauses 22 parts 107 bytes 912412
+vp17_local.out:COMPACT_GENERATION_ROUNDTRIP_PASS_NOT_KERNEL clauses 22 parts 107 bytes 912412
+vp17_local.out:=== END: Reconstruct exact record and node definitions rc=0 secs=2
+vp17_local.out:=== STEP: Strict generic source semantics
+vp17_local.out:=== END: Strict generic source semantics rc=0 secs=236
+vp17_local.out:=== STEP: Strict exact concrete source decoding
+vp17_local.out:=== END: Strict exact concrete source decoding rc=127 secs=2
+vp17_local2.out:=== STEP: Strict exact concrete source decoding
+vp17_local2.out:VP12Nodes: 1 strict declarations, standard dependencies only
+vp17_local2.out:=== END: Strict exact concrete source decoding rc=0 secs=62
+vp17_local2.out:=== STEP: Check previous VP13 exact dependency logs and VP14 checker controls
+vp17_local2.out:VP14 checker: 18 negative controls rejected
+vp17_local2.out:=== END: Check previous VP13 exact dependency logs and VP14 checker controls rc=0 secs=0
+vp17_local2.out:=== STEP: Strict VP14 generic transport
+vp17_local2.out:generic 10 exact ordered roots; only standard Lean axioms
+vp17_local2.out:=== END: Strict VP14 generic transport rc=0 secs=4
+vp17_local2.out:=== STEP: Strict VP14 pinned transport
+vp17_local2.out:pinned 9 exact ordered roots; only standard Lean axioms
+vp17_local2.out:=== END: Strict VP14 pinned transport rc=0 secs=5
+vp17_local2.out:=== STEP: Concrete ZFSet ambient assumptions (early separate gate)
+vp17_local2.out:VP17 checker: 26 negative controls rejected
+vp17_local2.out:ambient 6 exact ordered roots; only standard Lean axioms
+vp17_local2.out:=== END: Concrete ZFSet ambient assumptions (early separate gate) rc=0 secs=4
+vp17_local2.out:=== STEP: Check previous VP14 exact dependency logs and VP15 controls
+vp17_local2.out:VP15 checker: 27 negative controls rejected
+vp17_local2.out:=== END: Check previous VP14 exact dependency logs and VP15 controls rc=0 secs=0
+vp17_local2.out:=== STEP: Strict VP15 omega
+vp17_local2.out:omega 5 exact ordered roots; only standard Lean axioms
+vp17_local2.out:=== END: Strict VP15 omega rc=0 secs=4
+vp17_local2.out:=== STEP: Strict VP15 algebra
+vp17_local2.out:algebra 4 exact ordered roots; only standard Lean axioms
+vp17_local2.out:=== END: Strict VP15 algebra rc=0 secs=5
+vp17_local2.out:=== STEP: Strict VP15 pinned
+vp17_local2.out:pinned 25 exact ordered roots; only standard Lean axioms
+vp17_local2.out:=== END: Strict VP15 pinned rc=0 secs=9
+vp17_local2.out:=== STEP: Check prior VP15 logs and regenerate exact VP16 record
+vp17_local2.out:VP16 checker: 9 negative controls rejected
+vp17_local2.out:=== END: Check prior VP15 logs and regenerate exact VP16 record rc=0 secs=0
+vp17_local2.out:=== STEP: Strict VP16 record and ambient relation decoding
+vp17_local2.out:record 81 exact ordered roots; only standard Lean axioms
+vp17_local2.out:=== END: Strict VP16 record and ambient relation decoding rc=0 secs=17
+vp17_local2.out:=== STEP: Exact record mutation controls and stage candidate
+vp17_local2.out:VP16 checker: 45 negative controls rejected
+vp17_local2.out:=== END: Exact record mutation controls and stage candidate rc=0 secs=0
+vp17_local2.out:=== STEP: Strict VP16 core
+vp17_local2.out:core 29 exact ordered roots; only standard Lean axioms
+vp17_local2.out:=== END: Strict VP16 core rc=0 secs=5
+vp17_local2.out:=== STEP: Strict VP16 assembly
+vp17_local2.out:assembly 3 exact ordered roots; only standard Lean axioms
+vp17_local2.out:=== END: Strict VP16 assembly rc=0 secs=5
+vp17_local2.out:=== STEP: Strict VP16 typing
+vp17_local2.out:typing 2 exact ordered roots; only standard Lean axioms
+vp17_local2.out:=== END: Strict VP16 typing rc=0 secs=4
+vp17_local2.out:=== STEP: Strict VP16 typed_joint
+vp17_local2.out:typed_joint 2 exact ordered roots; only standard Lean axioms
+vp17_local2.out:=== END: Strict VP16 typed_joint rc=0 secs=5
+vp17_local2.out:=== STEP: Compare exact VP16 precursor output logs
+vp17_local2.out:=== END: Compare exact VP16 precursor output logs rc=0 secs=0
