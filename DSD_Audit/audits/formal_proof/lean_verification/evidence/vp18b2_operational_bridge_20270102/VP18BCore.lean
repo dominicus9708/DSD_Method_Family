@@ -333,7 +333,8 @@ theorem raw_core_full_expansion {d : CoreCodes U} (h : WellTyped mem d)
       ((toAnchored h Sig records).zero k)))
     {W : Type u} [AddCommMonoid W] (T : Admitted (toPremodel h) → W) :
     RawCoreLaws mem d ↔ Nonempty (FullExpansion (toInput h Sig records sizes) T) := by
-  exact (raw_core_iff_typed h Sig records).trans (primitive_reduct_exact _ T).symm
+  exact (raw_core_iff_typed h Sig records).trans
+    (primitive_reduct_exact (toInput h Sig records sizes) T).symm
 
 end DSDFormal.VP18BCore
 #print axioms DSDFormal.VP18BCore.tuple4_coords

@@ -151,7 +151,7 @@
   "scope": "Only operational primitive projection; material signature/interpretation, eligible sizes, field algebra, derived raw closure labels, finite families, term space and actual VP17 specialization not discharged.",
   "source_sha256": {
     "audit": "51c3e108c48c2c6e2c7fba8117d6e2ffb9d906f47cb2cdb86b4b9bd8062a1ae1",
-    "core": "a2f990a1bad8c810b534903270bbb4ab480550e9e72d39e3eefea506686e7ea3",
+    "core": "043461fc430a43503eea1acf716b7acf81006a0904e0ccd3371dc94b40fed193",
     "record": "6dfeeec3d2476baf328e40ae404482a54f3caad915b014d5aa33e576f9762088"
   },
   "status": "TEXTUAL_PROJECTION_MATCH_NOT_KERNEL_INSTANTIATION",
