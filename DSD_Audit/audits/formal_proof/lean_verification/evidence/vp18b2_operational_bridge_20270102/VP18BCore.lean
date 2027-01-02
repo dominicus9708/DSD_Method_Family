@@ -16,9 +16,29 @@ variable {U : Type u} {mem : U → U → Prop}
 /-- Field names match the primitive subset of VP16Record.Label. This is a
     projection, not an alternative full 55-field descriptor encoding. -/
 structure CoreCodes (U : Type u) where
-  expr material config kinds roles support : U
-  expr_adm expr_des restriction realization cfg_adm coherent boundary : U
-  matdata active expr_anchors cfg_anchors value_spaces value_zero assign_domains assign_maps role : U
+  expr : U
+  material : U
+  config : U
+  kinds : U
+  roles : U
+  support : U
+  expr_adm : U
+  expr_des : U
+  restriction : U
+  realization : U
+  cfg_adm : U
+  coherent : U
+  boundary : U
+  matdata : U
+  active : U
+  expr_anchors : U
+  cfg_anchors : U
+  value_spaces : U
+  value_zero : U
+  assign_domains : U
+  assign_maps : U
+  role : U
+
 
 def InMapped (mem : U → U → Prop) (g x a : U) : Prop :=
   ∃ S, GraphRel mem g x S ∧ mem a S
