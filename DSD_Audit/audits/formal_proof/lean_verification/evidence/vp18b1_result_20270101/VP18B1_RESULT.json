@@ -1,0 +1,37 @@
+{
+  "artifact_file_sha256": {
+    "FIELD_SHAPE_REVIEW.json": "24ef94f376b5fab0125bd99cd7c5c9204c6b5fe148e65ae521d8476518ce8ed0",
+    "GRAPH_DIFFERENTIAL.json": "b4f49086f26ae0d75c0b65ec4f57c815fbc78efb07414148734aec533ea77d8b",
+    "GRAPH_REPLAY.json": "b4f49086f26ae0d75c0b65ec4f57c815fbc78efb07414148734aec533ea77d8b",
+    "checker_controls.log": "f2d368be22ccb1349ef6ff787af27d93c4115c67f96d7468f22865dfb6f3ad41",
+    "generic.log": "15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a",
+    "graph.log": "833934b7d80f20e8af522947db277c250151be989a990f75fd58b08d17d90885"
+  },
+  "artifact_id": 18403219467,
+  "artifact_sha256": "9999217c5a41dcd5ce4a3e2833dd5b61ba335a6747ecb7d65502fcb3c8b08476",
+  "checker_mutations_rejected": 11,
+  "dependent_outer_comparisons": 64,
+  "finite_differential_comparisons": 20736,
+  "finite_mutations_rejected": 10,
+  "finite_seeds_byte_identical": true,
+  "job_id": 164568756158,
+  "run_id": 53144266618,
+  "scope": "Conditional general exact graph bridge under row, soundness and unique-totality hypotheses; not a proof that every raw descriptor satisfies those hypotheses, not arbitrary external graph existence or full descriptor transport. Original VP17 fixed record not yet instantiated. No manuscript modifications.",
+  "source_and_artifact_replay_match": true,
+  "source_sha256": {
+    "CLAUDE_VP18A_NOTION_REPORT.md": "bd1d09275724241ad7eca20996c2a73b15fab3fc558364b6e90233d47be89a71",
+    "FIELD_SHAPE_REVIEW.json": "24ef94f376b5fab0125bd99cd7c5c9204c6b5fe148e65ae521d8476518ce8ed0",
+    "GRAPH_DIFFERENTIAL.json": "b4f49086f26ae0d75c0b65ec4f57c815fbc78efb07414148734aec533ea77d8b",
+    "README.md": "03af738ecc3ce23dcf74c8056b35a7c960eeba5f18061e9950db02ae65e77b7d",
+    "VP18A_CLAUDE_NOTION_RECEIPT.json": "a1d2791b700925013f28e91684e50151d4596efe609a2d0cf508e355edd1e4dc",
+    "VP18BGraph.lean": "5e0c372b855c5f10b1fa9e518442940184f6bc6a13714c239dd2c2c0f062ec2b",
+    "check_graph.py": "8df92805cbac34dc3113c0d6cffe816548bdc677f7b87695c53eab248a01ab79",
+    "check_vp18b.py": "0f7f113a2beedf7fb8927652a42ce06c226ef78530f6b5de2a9591b0d032adcf",
+    "refine_coverage.py": "6707f0a7cb1b79a77237fab955c198aef022ea0b696da8a081324f0b225408c9"
+  },
+  "standard_lean_dependencies_only": true,
+  "status": "VP18B1_HOSTED_STRICT_KERNEL_PASS_CLAUDE_REPLAY_PENDING",
+  "strict_root_count": 10,
+  "tested_commit": "858ebb5133c8be214ece502645c68848ba067da9",
+  "vp13_decoder_log_byte_identical": true
+}

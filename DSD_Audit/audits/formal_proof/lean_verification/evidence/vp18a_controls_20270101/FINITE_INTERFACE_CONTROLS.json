@@ -1,0 +1,76 @@
+{
+  "anchor_graph_pairs_checked": 729,
+  "arity_checks": {
+    "arity_0": {
+      "annotation_chain_checks": 128,
+      "chains": 64,
+      "material_carrier_size": 3,
+      "relation_chain_checks": 128
+    },
+    "arity_1": {
+      "annotation_chain_checks": 512,
+      "chains": 64,
+      "material_carrier_size": 3,
+      "relation_chain_checks": 512
+    },
+    "arity_2": {
+      "annotation_chain_checks": 32768,
+      "chains": 64,
+      "material_carrier_size": 3,
+      "relation_chain_checks": 32768
+    },
+    "arity_3": {
+      "annotation_chain_checks": 4096,
+      "chains": 16,
+      "material_carrier_size": 2,
+      "relation_chain_checks": 4096
+    }
+  },
+  "mutation_rejections": [
+    "relation_deleted",
+    "relation_added",
+    "relation_junk",
+    "annotation_missing",
+    "annotation_mutated",
+    "annotation_wrong_codomain",
+    "annotation_junk",
+    "nullary_row_erased",
+    "nullary_annotation_erased",
+    "negative_size",
+    "zero_size_nonzero_value",
+    "nonzero_size_zero_value",
+    "zero_threshold",
+    "negative_threshold"
+  ],
+  "scope": "finite independently enumerated semantics; not general proof and not manuscript/source equivalence",
+  "status": "FINITE_DIFFERENTIAL_CONTROLS_PASS_NOT_KERNEL",
+  "status_cases_checked": 192,
+  "status_examples": [
+    [
+      false,
+      true,
+      false
+    ],
+    [
+      false,
+      false,
+      true
+    ],
+    [
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      false,
+      false
+    ]
+  ],
+  "status_examples_in_order": [
+    "defined_zero",
+    "defined_negligible_exact_threshold",
+    "defined_non_negligible",
+    "undefined"
+  ]
+}

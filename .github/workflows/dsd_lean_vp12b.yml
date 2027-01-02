@@ -1,0 +1,86 @@
+name: DSD VP12b finite diagram (isolated)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'fpa/lean-bootstrap-20261225'
+    paths:
+      - 'DSD_Audit/audits/formal_proof/lean_verification/evidence/vp12b_diagram_20261231/**'
+      - '.github/workflows/dsd_lean_vp12b.yml'
+permissions:
+  contents: read
+jobs:
+  diagram-kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean toolchain bootstrap
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSLo "$RUNNER_TEMP/elan-init.sh" https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh
+          sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Obtain pinned Mathlib cache
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version
+          test -f lake-manifest.json
+          lake exe cache get
+      - name: Strict generic diagram and checker soundness
+        id: generic
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/vp12b_diagram_20261231
+          lake env bash -c 'set -euo pipefail; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$lp"; cd evidence/vp12b_diagram_20261231; lean -DwarningAsError=true -o VP12Diagram.olean VP12Diagram.lean' | tee vp12b-generic.log
+          python3 "$d/check_vp12b.py" generic vp12b-generic.log
+      - name: Strict bounded syntax reflection (independent draft)
+        if: always()
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=evidence/vp12b_diagram_20261231
+          lake env lean -DwarningAsError=true "$d/VP12Bounded.lean" | tee vp12b-bounded.log
+          python3 "$d/check_vp12b.py" bounded vp12b-bounded.log
+      - name: Strict Pairing Union and Fin bridge
+        if: always() && steps.generic.outcome == 'success'
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env bash -c 'set -euo pipefail; d=evidence/vp12b_diagram_20261231; export LEAN_PATH="$PWD/$d:$LEAN_PATH"; lean -DwarningAsError=true evidence/vp12c_clause_intake_20261231/VP12Bridge.lean | tee vp12b-bridge.log'
+          python3 evidence/vp12b_diagram_20261231/check_vp12b.py bridge vp12b-bridge.log
+      - name: Regenerate exact VP10 table independently
+        id: regenerate
+        if: always() && steps.generic.outcome == 'success'
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=DSD_Audit/audits/formal_proof/lean_verification/evidence/vp12b_diagram_20261231
+          w=DSD_Audit/audits/formal_proof/verification_program/runs/20261229_VP10/WITNESS.json
+          python3 "$d/generate_witness.py" "$w" "$RUNNER_TEMP/VP12Witness333.lean"
+          cmp "$RUNNER_TEMP/VP12Witness333.lean" "$d/VP12Witness333.lean"
+      - name: Strict concrete 333-node realization
+        if: always() && steps.generic.outcome == 'success' && steps.regenerate.outcome == 'success'
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env bash -c 'set -euo pipefail; d=evidence/vp12b_diagram_20261231; export LEAN_PATH="$PWD/$d:$LEAN_PATH"; lean -DwarningAsError=true "$d/VP12Witness333.lean" | tee vp12b-concrete.log'
+          python3 evidence/vp12b_diagram_20261231/check_vp12b.py concrete vp12b-concrete.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vp12b-dependencies
+          path: |
+            DSD_Audit/audits/formal_proof/lean_verification/vp12b-generic.log
+            DSD_Audit/audits/formal_proof/lean_verification/vp12b-bounded.log
+            DSD_Audit/audits/formal_proof/lean_verification/vp12b-bridge.log
+            DSD_Audit/audits/formal_proof/lean_verification/vp12b-concrete.log
+          if-no-files-found: warn

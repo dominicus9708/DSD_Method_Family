@@ -1,0 +1,55 @@
+{
+  "byte_comparisons": {
+    "controls": true,
+    "snapshot": true
+  },
+  "claude_raw_bytes_received": false,
+  "direct_names_selected_body": 15,
+  "direct_other_names": 489,
+  "direct_reference_inventory_sha256": "2c034835f2429a44cf8122727066bcf882692e8179f45aa4517cf3ce2e1cefdc",
+  "direct_reference_names": 504,
+  "manifest_files": {
+    "CLAUDE_550_FINGERPRINT_REPLAY.md": {
+      "match": true,
+      "sha256": "0f0d2296dcb42ce3a7d74305b827c1aad552b3afcd90dfa1457c358ff72514a4"
+    },
+    "META03B_controls_claude.json": {
+      "match": true,
+      "sha256": "9b632498c83a278abc5aef4c1728396f2b81c88843000c9fa6bcb4217f2f7d77"
+    },
+    "META03B_snapshot_claude.json": {
+      "match": true,
+      "sha256": "f103bc6668bec0e39bce157f2c3c4e45cf328238c302d3fe639a04aec4a07694"
+    },
+    "RAW_HASHES.txt": {
+      "match": true,
+      "sha256": "6ef3548484cb695af12b37e4fb8b069b5159880bb45f89035b3622757175ba7e"
+    }
+  },
+  "manifest_sha256": "76c31913c59605f6be636871221a0699d59defb22b63df42b8432530d89d25e0",
+  "new_card_review_status": "PENDING_COMMIT_REVEAL",
+  "next_card_cohort": [
+    "FAS-V2-001",
+    "FAS-V2-003",
+    "FAS-V2-004",
+    "FAS-V2-005",
+    "FAS-V2-006",
+    "FAS-V2-007",
+    "FAS-V2-008",
+    "FAS-V2-009",
+    "FAS-V2-010",
+    "FAS-V2-011",
+    "FAS-V2-012"
+  ],
+  "pc_runner": "AUTHOR_DIRECTED_CLAUDE_TO_USE_RESULT_PENDING",
+  "previous_separate_101_unchanged": true,
+  "registry_535_unchanged": true,
+  "reported_raw_hashes_match_gpt_artifacts": true,
+  "selected_definition_bodies": 15,
+  "status": "META03B_550_CROSS_REPLAY_MATCH_CANDIDATE",
+  "synthetic_mutations_rejected": 8,
+  "theorem_types": 535,
+  "total_fingerprints": 550,
+  "transitive_closure": "OPEN_DESIGN_ONLY",
+  "vp14_19_unchanged": true
+}

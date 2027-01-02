@@ -1,0 +1,31 @@
+{
+  "status": "ATTACHMENTS_MATCH_PRIOR_DIRECT_JOB_RECEIPT",
+  "manifest_sha256": "59c9c259640f6a9ea01aac1700c647954289c798ec0ed146417cb8cd057bd678",
+  "manifest_entries": {
+    "CLAUDE_PC_RUNNER_VP12E_REPLAY.md": "b6391b092faf4cc7fab8cb16ed3cce066a1a93f25aeab53053c0a36a98c15eba",
+    "PC_RUN_SUMMARY.txt": "df7c8169e9160af3e29a33248bd6caf419822e75102e5861891b5abd83327a9a",
+    "PC_VP12E_DEPENDENCIES.txt": "d86c3aa502e2fa04943970a109d1b0b3a67e72d9f331ce0816f35310e4aa092e",
+    "SOURCES.sha256": "7b91dd04810aec3d15f1ef0e6114a0ae2416c251f780f41cea05655ca2cb6c00",
+    "claude-dsd-lean-pc-replay.yml": "b156fe42f27bd27457601ad5df34fa50ea5ed8ee7f30cb8a68b2f29d96567e8e",
+    "run.ps1": "7048711bc4ebf8c580a69e392886d144154e3fd1067ee0675a903cd037b6d1ca"
+  },
+  "dependency_byte_match_to_gpt_original_and_direct_PC_job_extract": true,
+  "run_id": 53061122071,
+  "prior_receipt": {
+    "status": "VP12E_PC_CROSS_REPLAY_MATCH_VERIFIED_FROM_ACTUAL_JOB_LOG",
+    "run_id": 53061122071,
+    "job_id": 164306116342,
+    "repository": "dominicus9708/Scientific_Academic_Platform",
+    "head": "042eed4c4147b9a08999132b8afa2056d9bc15ce",
+    "runner": "Dominicus-PC-Scientific-Academic-Platform",
+    "source_mismatch_reported": 0,
+    "successful_module_result_lines": 31,
+    "dependency_lines": 57,
+    "sha256_dependencies": "d86c3aa502e2fa04943970a109d1b0b3a67e72d9f331ce0816f35310e4aa092e",
+    "sha256_job_extract": "5fa54d57a4ed40e6309b465ed78f7d3073f96c4fa2a8e7f4bb1d5ba539015a65",
+    "comparison": "Actual GitHub job DEP lines extracted, LF normalized, byte-identical to archived GPT VP12E_DEPENDENCIES.txt",
+    "scope": "Closing prior Claude memory-blocked semantic kernel replay only. No syntactic ZFC derivation or new official root count.",
+    "provenance": "Notion Claude report + direct run/job API and extracted relevant job log lines. Bundle 16 attachments not yet ingested."
+  },
+  "scripts_archived_not_executed": true
+}

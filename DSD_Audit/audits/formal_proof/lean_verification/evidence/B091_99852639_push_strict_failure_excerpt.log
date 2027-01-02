@@ -1,0 +1,33 @@
+2026-12-28T19:13:39.3085753Z ✔ [6669/6676] Built DSDFormal.FormationB09D2
+2026-12-28T19:13:39.8100761Z ✔ [6670/6676] Built DSDFormal.FormationB071
+2026-12-28T19:13:40.4107536Z ✔ [6671/6676] Built DSDFormal.FormationB08
+2026-12-28T19:13:43.3180476Z ✔ [6672/6676] Built DSDFormal.FormationB081
+2026-12-28T19:13:46.5231658Z ⚠ [6673/6676] Built DSDFormal.FormationB09Grid
+2026-12-28T19:13:46.5232206Z warning: ././././DSDFormal/FormationB09Grid.lean:313:8: this tactic is never executed
+2026-12-28T19:13:46.5232883Z note: this linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-28T19:13:46.5233423Z warning: ././././DSDFormal/FormationB09Grid.lean:314:8: this tactic is never executed
+2026-12-28T19:13:46.5233880Z note: this linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-28T19:13:46.5234344Z warning: ././././DSDFormal/FormationB09Grid.lean:320:8: this tactic is never executed
+2026-12-28T19:13:46.5234801Z note: this linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-28T19:13:46.5235233Z warning: ././././DSDFormal/FormationB09Grid.lean:321:8: this tactic is never executed
+2026-12-28T19:13:46.5235668Z note: this linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-28T19:13:46.5236162Z warning: ././././DSDFormal/FormationB09Grid.lean:313:8: 'exact Finset.sum_map _ _' tactic does nothing
+2026-12-28T19:13:46.5236668Z note: this linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-28T19:13:46.5237297Z warning: ././././DSDFormal/FormationB09Grid.lean:314:8: 'simp only [Finset.sum_map]' tactic does nothing
+2026-12-28T19:13:46.5237812Z note: this linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-28T19:13:46.5238295Z warning: ././././DSDFormal/FormationB09Grid.lean:320:8: 'exact (Finset.sum_attach _ _).symm' tactic does nothing
+2026-12-28T19:13:46.5238788Z note: this linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-28T19:13:46.5239256Z warning: ././././DSDFormal/FormationB09Grid.lean:321:8: 'rw [Finset.sum_attach]' tactic does nothing
+2026-12-28T19:13:46.5239712Z note: this linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-28T19:13:51.7285338Z ✔ [6674/6676] Built DSDFormal.FormationB091
+2026-12-28T19:13:53.9328896Z ✔ [6675/6676] Built DSDFormal
+2026-12-28T19:13:53.9334905Z Build completed successfully.
+2026-12-28T19:15:12.3180871Z DSDFormal/FormationB09Grid.lean:313:8: error: this tactic is never executed
+2026-12-28T19:15:12.3181851Z note: this linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-28T19:15:12.3228525Z DSDFormal/FormationB09Grid.lean:314:8: error: this tactic is never executed
+2026-12-28T19:15:12.3229804Z note: this linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-28T19:15:12.3232242Z DSDFormal/FormationB09Grid.lean:320:8: error: this tactic is never executed
+2026-12-28T19:15:12.3232882Z note: this linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-28T19:15:12.3233366Z DSDFormal/FormationB09Grid.lean:321:8: error: this tactic is never executed
+2026-12-28T19:15:12.3233803Z note: this linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-28T19:15:12.3860310Z ##[error]Process completed with exit code 1.

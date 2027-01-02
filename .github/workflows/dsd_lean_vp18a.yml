@@ -1,0 +1,70 @@
+name: DSD VP18A general typed material and size interfaces (isolated)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'fpa/lean-bootstrap-20261225'
+    paths:
+      - 'DSD_Audit/audits/formal_proof/lean_verification/evidence/vp18a_typed_interfaces_20270101/**'
+      - '.github/workflows/dsd_lean_vp18a.yml'
+permissions:
+  contents: read
+jobs:
+  typed-interfaces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean
+        run: |
+          set -euo pipefail
+          curl -fsSLo "$RUNNER_TEMP/elan-init.sh" https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh
+          sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Obtain pinned Mathlib cache
+        run: |
+          set -euo pipefail
+          lean --version
+          test -f lake-manifest.json
+          lake exe cache get
+      - name: Prepare source and strict log checker
+        id: prepare
+        run: |
+          set -euo pipefail
+          e=evidence/vp18a_typed_interfaces_20270101
+          g="$RUNNER_TEMP/vp18a"
+          mkdir "$g"
+          cp "$e/"VP18*.lean "$e/check_vp18.py" "$g/"
+          python3 "$e/check_vp18.py" --selftest | tee "$g/checker_controls.log"
+      - name: Strict general material and anchoring laws
+        id: material
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/vp18a"
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp18a"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; timeout 180 lean -DwarningAsError=true -o VP18Material.olean VP18Material.lean' 2>&1 | tee "$g/material.log"
+          python3 "$g/check_vp18.py" material "$g/material.log"
+      - name: Strict general indexed size laws
+        id: size
+        if: always() && steps.prepare.outcome == 'success'
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/vp18a"
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp18a"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; timeout 180 lean -DwarningAsError=true -o VP18Size.olean VP18Size.lean' 2>&1 | tee "$g/size.log"
+          python3 "$g/check_vp18.py" size "$g/size.log"
+      - name: Strict nonvacuous material and size status examples
+        if: always() && steps.material.outcome == 'success' && steps.size.outcome == 'success'
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/vp18a"
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp18a"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; timeout 180 lean -DwarningAsError=true -o VP18Examples.olean VP18Examples.lean' 2>&1 | tee "$g/examples.log"
+          python3 "$g/check_vp18.py" examples "$g/examples.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vp18a-typed-interfaces
+          path: ${{ runner.temp }}/vp18a/*.log
+          if-no-files-found: warn

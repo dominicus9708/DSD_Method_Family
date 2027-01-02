@@ -1,0 +1,17 @@
+{
+  "bounded_log_byte_match": true,
+  "combined_reconstructed_bytes": 948561,
+  "combined_reconstructed_sha256": "8c57f39ccdec6429c08b68855bc5684a3d5e77f5f2c2aec82b920ee0e37aacb7",
+  "generated_lean_sha256": "48d50d982dc2897bf4767def191317eb86e647e35c73b9858199a4663d302f29",
+  "intake_report_byte_match_both_seeds": true,
+  "manifest": {
+    "CLAUDE_VP12_REVIEW.md": "ff119a363b842aed5b8065f7ac16b42d06f2c9a9e4f0c3ab5ebbba0d1c7d064b",
+    "VP12Bounded_claude_strict.log": "b587e9e1b1d3dacd88e5d1ad4a38e0b6309383c3cd2818e18651a651f5f8bfa4",
+    "VP12Clauses_combined_strict_time.log": "450d08a3d284214352ed5b36d9fd4f2cdd593a2fb9722c704a209cf30fa13722",
+    "VP12c_INTAKE_claude_seed1.json": "1b52bda50ae828cad9dc2cd7db408d10b9aa234742a52954bf5e5a10498d3a25",
+    "VP12c_INTAKE_claude_seed123.json": "1b52bda50ae828cad9dc2cd7db408d10b9aa234742a52954bf5e5a10498d3a25",
+    "vp12c_name_alignment_check.py": "1c6c47ad2c16faec2b1c9c50220ece17620afafb1b4d2c72872b333154518f74"
+  },
+  "scope": "Claude reported strict elaboration; reconstructed source matches reported hash prefix; elapsed-time log received, no full compiler exit transcript provided. Not kernel evaluation of 22 clauses.",
+  "status": "RECEIPT_AND_REPLAY_MATCH"
+}

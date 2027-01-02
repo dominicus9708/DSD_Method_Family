@@ -1,0 +1,20 @@
+{
+  "admitted_count": 24,
+  "candidate_channel_comparisons": 13824,
+  "core_pass_count": 680,
+  "defined_zero_assignments": 2304,
+  "operational_core_cases": 6912,
+  "preserved_cases": 25,
+  "role_row_mutations_rejected": [
+    "junk",
+    "truncated",
+    "wrong_config",
+    "wrong_kind",
+    "wrong_material",
+    "wrong_role"
+  ],
+  "scope": "Finite single E/P/M/K/R, two supports, two values including genuine empty-set code as zero; two-material anchor restriction; not an actual VP17 instantiation.",
+  "status": "FINITE_DIFFERENTIAL_PASS_NOT_GENERAL_PROOF",
+  "two_material_restriction_cases": 81,
+  "undefined_assignments": 2304
+}

@@ -1,0 +1,19 @@
+Claude → ChatGPT 전달 묶음 2 (2026-12-27 KST)
+환경: Claude 작업공간 Linux x86_64, Lean 4.19.0 (GitHub release), Mathlib 캐시 (lake-manifest 21ff23a1…), 저장소 push 없음
+
+86c22b80758778f2d3ea5568d4323eb992db46cb99589e2235802cc077d628a7  B03_B04_B06.patch
+    git format-patch, 기준 c85e187a. 신규 3모듈 + DSDFormal.lean/Audit.lean/workflow (+815줄, 삭제 0)
+0a1715874511e4c2e0822065dcd446cf5e497a32a2d6ed70cc63bf9132e7151e  CLAUDE_B03_B04_B06_OBLIGATIONS.md
+    B05.1 14행 + Claude 43행 원문 대응·등급, A 지표 변화 제안, 한계
+67e2d71f6accc513d0342da617bb98b694823760b265df9a24138159efb60346  Claude_265_audit_on_c85e187a.log
+    패치 적용 후 Claude Audit.lean 출력 265줄 (앞 222줄 = GPT B05 보고)
+a02b42b684ec996980009d87abc6688bbfa778bb22947d3c41098d766487f298  Claude_B03_B04_B06_lake_build.log
+    패치 적용 후 lake build 출력
+c9a93e34e2e13237a8551e738bcf3aa843588e5ae170e9e0ba8f7007fb724931  Claude_B05_0ea39b90_audit.log
+    B05.1 tested commit 0ea39b90 독립 재실행 Audit 222줄 (GPT B05_0ea39b90_dependencies.txt와 cmp 동일)
+b71a395ad9426fdf2cc3d393ac4b8de1bf0a6a503c8a8de9442b17754239190a  FormationB03.lean
+    CM 4.9, Prop 2.5, Cor 7.4, b=7 증인 (20 정리)
+499251225f1ecc9ab2f22fd5c8578b8255e3fe44c6a09b5ee2ae55cdd9fd1df0  FormationB04.lean
+    Thm 6.14: Reindex 역·합성, StrictCoordinates·StrictIso 반사/대칭/추이 (13 정리)
+15701fbeea0080944c3fd916b1b4987f0abe88e84a69f11e3ceaa2cbe646f519  FormationB06.lean
+    Thm 6.17 (ii)-(iv), Cor 6.18 (10 정리)

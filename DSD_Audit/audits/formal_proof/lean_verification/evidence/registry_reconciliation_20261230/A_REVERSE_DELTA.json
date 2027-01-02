@@ -1,0 +1,209 @@
+{
+  "status": "GPT_PROVISIONAL_SOURCE_LOCATOR_RECONCILIATION",
+  "source_refs": {
+    "original_base": "https://github.com/dominicus9708/DSD_Method_Family/blob/94c6b1a1f0149bee44a0e7a44586ad7d545f0abe/DSD_Audit/audits/formal_proof/verification_program/runs/20261227_VP04/claude_originals/A_CORRESPONDENCE_DRAFT.md",
+    "notion_snapshot": "https://github.com/dominicus9708/DSD_Method_Family/blob/683790d054234465971d6de3c180a4b831037670/DSD_Audit/audits/formal_proof/verification_program/runs/20261227_VP04/A_SOURCE_LEAN_CORRESPONDENCE.md",
+    "original_addendum": "https://github.com/dominicus9708/DSD_Method_Family/blob/b5b0b0309ece2969de565277814968e2f3c47f5c/DSD_Audit/audits/formal_proof/verification_program/runs/20261227_VP05/claude_originals/A_ADDENDUM_B02_B023.md"
+  },
+  "baseline_report_sha256": "e7f92967dfefb19a150f14da8d24c21447f93bbce5fbc6f185e2be1251a24a90",
+  "base_linked_rows_are_historical": true,
+  "delta": {
+    "Proposition 2.5": {
+      "representatives": [
+        "B03.prop_2_5",
+        "B12.prop_2_5_full"
+      ],
+      "evidence": "B05_B03_B04_B06, B12",
+      "scope": "actual typed reduction composition/preservation. Initial P/S remains on old declarations.",
+      "status": "PROPOSED_LINK"
+    },
+    "Remark 3.1": {
+      "representatives": [
+        "L01.primitive_I_only",
+        "L01.primitive_II_only"
+      ],
+      "evidence": "A_REMARKS",
+      "scope": "Explanatory correspondence, not a separately printed theorem; Claude review OPEN.",
+      "status": "PROPOSED_LINK"
+    },
+    "Remark 3.4": {
+      "representatives": [
+        "L02.primitive_reduct_exact",
+        "L02.full_expansion_unique"
+      ],
+      "evidence": "A_REMARKS",
+      "scope": "Typed supplied T only; metatheoretic class not proven; Claude review OPEN.",
+      "status": "PROPOSED_LINK"
+    },
+    "Countermodel 4.9": {
+      "representatives": [
+        "B03.cm_core",
+        "B03.countermodel_4_9"
+      ],
+      "evidence": "B05_B03_B04_B06",
+      "scope": "Specific typed singleton witness.",
+      "status": "PROPOSED_LINK"
+    },
+    "Definition 6.1": {
+      "representatives": [
+        "B10D.descriptor_carriers",
+        "B10D.descriptor_components",
+        "B10D.descriptor_unique"
+      ],
+      "evidence": "B10",
+      "scope": "Actual typed descriptor; B103 2 new declarations pending. No literal ZFC tuple.",
+      "status": "PROPOSED_LINK"
+    },
+    "Remark 6.9": {
+      "representatives": [
+        "B13.induced_soundV_fails",
+        "B13.induced_not_full"
+      ],
+      "evidence": "B13, A_REMARKS",
+      "scope": "Specific typed counterexample; Claude source review OPEN.",
+      "status": "PROPOSED_LINK"
+    },
+    "Remark 6.13": {
+      "representatives": [
+        "B02.strict_expr_material",
+        "B02.strict_active_material",
+        "B02.strict_record_relation"
+      ],
+      "evidence": "A_REMARKS",
+      "scope": "Base-fixing explanatory correspondence, Claude review OPEN.",
+      "status": "PROPOSED_LINK"
+    },
+    "Theorem 6.14": {
+      "representatives": [
+        "B04.strict_refl",
+        "B04.strict_symm",
+        "B04.strict_trans",
+        "B04.iso_refl",
+        "B04.iso_symm",
+        "B04.iso_trans"
+      ],
+      "evidence": "B05_B03_B04_B06",
+      "scope": "Common typed S/Sig/field; equivalence.",
+      "status": "PROPOSED_LINK"
+    },
+    "Theorem 6.20": {
+      "representatives": [
+        "B08.static_closure_i",
+        "B081.static_closure_iv_full",
+        "B12.static_closure_ii_full",
+        "B102.stage_four_record_eq"
+      ],
+      "evidence": "B08, B081_B09, B12, B102",
+      "scope": "Mixed F/P source linkage and later whole typed records; not one full single ZFC theorem.",
+      "status": "PROPOSED_LINK"
+    },
+    "Definition 6.21": {
+      "representatives": [
+        "B08.prop_6_22"
+      ],
+      "evidence": "B08",
+      "scope": "Definition used, not separately printed.",
+      "status": "PROPOSED_LINK"
+    },
+    "Proposition 6.22": {
+      "representatives": [
+        "B08.prop_6_22"
+      ],
+      "evidence": "B08",
+      "scope": "Specific typed witness.",
+      "status": "PROPOSED_LINK"
+    },
+    "Theorem 6.23": {
+      "representatives": [
+        "B08.strictIso_iff_all_conditions",
+        "B08.layerwise_obstruction"
+      ],
+      "evidence": "B08",
+      "scope": "Typed conditions.",
+      "status": "PROPOSED_LINK"
+    },
+    "Corollary 6.24": {
+      "representatives": [
+        "B08.assignment_domain_obstruction"
+      ],
+      "evidence": "B08",
+      "scope": "Typed fragment.",
+      "status": "PROPOSED_LINK"
+    },
+    "Corollary 6.25": {
+      "representatives": [
+        "B08.role_obstruction"
+      ],
+      "evidence": "B08",
+      "scope": "Typed fragment.",
+      "status": "PROPOSED_LINK"
+    },
+    "Corollary 6.26": {
+      "representatives": [
+        "B08.channel_cardinality_obstruction",
+        "B081.channel_cardinal_obstruction"
+      ],
+      "evidence": "B08, B081_B09",
+      "scope": "Original Nat.card partial; general same-universe typed Cardinal witness.",
+      "status": "PROPOSED_LINK"
+    },
+    "Theorem 7.1": {
+      "representatives": [
+        "B10.thm_7_1"
+      ],
+      "evidence": "B10",
+      "scope": "Singleton full typed expansion over arbitrary typed field and inhabited support.",
+      "status": "PROPOSED_LINK"
+    },
+    "Corollary 7.2": {
+      "representatives": [],
+      "evidence": "VP10, VP11",
+      "scope": "OPEN for source fidelity and independent kernel formalization; no direct registered Lean locator.",
+      "status": "OPEN_NO_LEAN_LINK"
+    },
+    "Theorem 7.3": {
+      "representatives": [
+        "B10.thm_7_3",
+        "B101.standard_witness_certificate"
+      ],
+      "evidence": "B10, B101",
+      "scope": "Actual typed standard finite-seed witness; source code literal ZFC not proved.",
+      "status": "PROPOSED_LINK"
+    },
+    "Corollary 7.4": {
+      "representatives": [
+        "B03.cor_7_4_exists",
+        "B03.cor_7_4_pairwise",
+        "B101.standard_witness_certificate"
+      ],
+      "evidence": "B05_B03_B04_B06, B10, B101",
+      "scope": "Concrete families and arbitrary finite seed typed clauses.",
+      "status": "PROPOSED_LINK"
+    },
+    "§7.3 D2 witness": {
+      "representatives": [
+        "B09D2.full_models",
+        "B09D2.first_branch_three",
+        "B091.d2_config_counts"
+      ],
+      "evidence": "B081_B09, B091",
+      "scope": "Specific typed witness.",
+      "status": "PROPOSED_LINK"
+    },
+    "§7.4 3×3 witness": {
+      "representatives": [
+        "B09Grid.full_models",
+        "B09Grid.first_branch_five",
+        "B091.mask_bijection",
+        "B091.actual_mismatch_count",
+        "B091.actual_mismatch_coincidences"
+      ],
+      "evidence": "B081_B09, B091",
+      "scope": "Specific typed grid witness; exact counts and index bijection.",
+      "status": "PROPOSED_LINK"
+    }
+  },
+  "historical_base_sha256": "c23dde74403bff4bf4ead340c5a7f9f0389a6ab661dec607d704673c7d4fa9dc",
+  "historical_addendum_sha256": "50657d82fc963ee1df494d1b103b231332e1a569b58f3a571508d36f6c836af0",
+  "notion_snapshot_sha256": "6f5a64435a692d3b17c86232a3474563b69d964611cd639147c5fdb61cfbdfed"
+}

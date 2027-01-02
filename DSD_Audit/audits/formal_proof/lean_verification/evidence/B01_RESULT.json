@@ -1,0 +1,70 @@
+{
+  "schema": "dsd.fpa.b01.concrete-v2-witness.audit.v1",
+  "tested_commit": "8012e3d5d7503ed8e5a77e8c48a1c37991c74967",
+  "source_sha256": "53cef8aef4c47b83df4693ec8b43d08d35d3f265fef79d4869df82cf41aa6c95",
+  "baseline": "8b38ff8720201b51b7e5ce63d87d09d0ce0d948c",
+  "source_v2_sha256": {
+    "EN": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7",
+    "KR": "0d1e71bf16b16b71c0c78af10af11847733d4e68034e677c3e596b2009641da3"
+  },
+  "failed_runs": [
+    {
+      "commit": "800f00bb1856d37d05a32c0e2c8777c208ca628d",
+      "run": 51993523473,
+      "reason": "Fin-index proof branches and lints"
+    },
+    {
+      "commit": "8df888e0a29098b0875ec59916ee07299fdc712d",
+      "run": 51993976398,
+      "reason": "redundant tactic after simp closed goal"
+    }
+  ],
+  "passed_runs": [
+    {
+      "event": "push",
+      "id": 51994343299,
+      "job": 160759620320,
+      "artifact": 17930188098,
+      "artifact_digest_api": "sha256:b6cab29e4f073deeb141c2f9b1cff9cec56fee9bde9e883a565efab04a722fa3"
+    },
+    {
+      "event": "pull_request",
+      "id": 51994353431,
+      "job": 160759651165,
+      "artifact": 17930302350,
+      "artifact_digest_api": "sha256:ea3ec80583027a021ba82eb44048f1592ec8980d086858e555e7fb033e906dcc"
+    }
+  ],
+  "lake_build": "PASS in both",
+  "strict_modules": 8,
+  "dependency_gate": "PASS",
+  "registered_reports": 182,
+  "prior_reports": 140,
+  "new_reports": 42,
+  "formation_related": 171,
+  "property_related": 11,
+  "prior_reports_byte_identical": true,
+  "push_pr_reports_byte_identical": true,
+  "registered_names_match": true,
+  "dependency_distribution": {
+    "distro": {
+      "propext": 1,
+      "propext, Quot.sound": 1,
+      "none": 1,
+      "propext, Classical.choice, Quot.sound": 39
+    },
+    "all": {
+      "propext, Quot.sound": 34,
+      "none": 68,
+      "propext": 10,
+      "propext, Classical.choice, Quot.sound": 70
+    },
+    "old_exact": true,
+    "names_match": true
+  },
+  "dependency_report_sha256": "0acf9803df5855b0bc1e5e408927a06f91ba7e605ae33a849d3f4a36186974f3",
+  "artifact_zip_verification": "API download returned file references, local signed URL repeatedly HTTP 503; ZIP bytes not independently verified. Both job logs retrieved and exact reports independently compared; digests above are API metadata.",
+  "source_scope": "Concrete V2 §7.5 Lean model using L01/L02; fixed carriers and empty signature, real values and term space. General ZFC coding and all E1-E9 transport not certified. Claude independent source/Lean review pending; overall FPA OPEN.",
+  "author_approval": "PENDING",
+  "main_modified": false
+}

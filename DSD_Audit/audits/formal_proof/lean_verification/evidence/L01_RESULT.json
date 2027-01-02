@@ -1,0 +1,365 @@
+{
+  "stage": "L01",
+  "tested_commit": "1749d7906552d7531390fe2be88cfb808554f094",
+  "status": "KERNEL_CHECKED_STANDARD_DEPENDENCIES_AUDITED",
+  "source_correspondence": "P13 typed anchored-premodel fragment reviewed against §§2–4; generalized full ZFC/model closure and exact source-carrier isomorphism review still open",
+  "run_results": [
+    {
+      "id": 51636163700,
+      "job": 159607268523,
+      "result": "success"
+    },
+    {
+      "id": 51636173380,
+      "job": 159607300285,
+      "result": "success"
+    }
+  ],
+  "failed_initial_runs": [
+    {
+      "id": 51635690394,
+      "job": 159605685203,
+      "diagnosis": "lake build succeeded; strict linter failed 18 constructor-name-as-variable warnings; audit skipped"
+    },
+    {
+      "id": 51635700878,
+      "job": 159605719027,
+      "result": "failure"
+    }
+  ],
+  "theorem_count": 50,
+  "new_count": 28,
+  "formation_total": 39,
+  "property_total": 11,
+  "identical_reports": true,
+  "artifact_id": 17787528743,
+  "artifact_sha256": "abfee593d50ed250672c0dca5b0791ad46eee4f1a3488bda92d612ecbd7efba8",
+  "report_sha256": "e806568f42950a4c278f467e4c9417b3e4b2e0980de68acb2a1ee41b39d952c2",
+  "manifest_sha256": "21ff23a1984bdcbeb8363d648ca6e65b77b14291f6f9336ed2fac5529e622062",
+  "manifest_identical_L00": true,
+  "dependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "theorems": [
+    {
+      "name": "DSDFormal.Formation.closureIV_unique",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.closureVI_unique",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.channel_iff_trace",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Formation.undefined_ne_defined",
+      "deps": [
+        "propext"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.assignment_value_unique",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Formation.channel_defined_zero",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Formation.role_obstruction",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Formation.distinct_roles",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Formation.absent_no_term_domain",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Formation.composite_empty",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.composite_singleton",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Property.empty_prerequisites",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Property.defined_implies_both",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Property.reduce_complete",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Property.complete_reduce",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Property.independence_I_witness",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Property.independence_II_witness",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Property.no_converse_witness",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Property.deps_transport",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Property.defined_transport",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Property.status_transport",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Property.record_transport",
+      "deps": [
+        "propext"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.anchor_preserves_iff",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.anchor_identity_forces_domain",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.anchor_preserves_trans",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.induced_relation_inherits",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Formation.L01.induced_annotation_inherits",
+      "deps": []
+    },
+    {
+      "name": "DSDFormal.Formation.L01.restriction_domain_inherits",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.realization_domain_inherits",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.restriction_chain_two",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.restriction_then_realize",
+      "deps": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.psi_exact",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.active_union_exact",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.seed_admitted",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.admitted_unique",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.seed_composite",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.desc_iff",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.restriction_anchor_iff",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.target_iff",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.identity_iff",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.realization_iff",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.assignment_iff",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.residual_truth_table",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.faultOf_injective",
+      "deps": [
+        "propext"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.six_residual_independent",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.positive_core",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.primitive_I_only",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.primitive_II_only",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.primitive_III_only",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "DSDFormal.Formation.L01.primitive_V_only",
+      "deps": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "full_fpa": "OPEN"
+}

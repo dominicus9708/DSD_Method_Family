@@ -1,0 +1,942 @@
+{
+  "family_and_composite_tables_verified": true,
+  "field_GF2_tables_verified": true,
+  "field_label_ordinals": {
+    "W": 296,
+    "W_add": 304,
+    "W_neg": 308,
+    "W_zero": 300,
+    "active": 200,
+    "active_star": 256,
+    "active_union": 268,
+    "add": 4,
+    "assign_domains": 240,
+    "assign_graphs": 272,
+    "assign_maps": 244,
+    "base": 55,
+    "boundary": 236,
+    "cfg_adm": 228,
+    "cfg_anchors": 208,
+    "cfg_class": 264,
+    "channel_pred": 288,
+    "channels": 292,
+    "coherent": 232,
+    "composite": 324,
+    "config": 147,
+    "desc": 260,
+    "expr": 136,
+    "expr_adm": 212,
+    "expr_anchors": 204,
+    "expr_des": 216,
+    "families": 320,
+    "field": 0,
+    "inv": 43,
+    "kinds": 157,
+    "local_domains": 276,
+    "local_graphs": 280,
+    "matdata": 196,
+    "material": 96,
+    "material_ann": 121,
+    "material_rel": 108,
+    "mul": 11,
+    "neg": 30,
+    "negligible_kinds": 181,
+    "one": 2,
+    "psi": 252,
+    "realization": 224,
+    "restriction": 220,
+    "role": 248,
+    "roles": 162,
+    "scalar": 312,
+    "sig": 83,
+    "sizes": 187,
+    "support": 70,
+    "term": 316,
+    "thresholds": 192,
+    "universe": 284,
+    "value_spaces": 167,
+    "value_zero": 173,
+    "zero": 1
+  },
+  "generated_declarations": [
+    "graph_record",
+    "graph_base",
+    "graph_sig",
+    "graph_add",
+    "graph_mul",
+    "graph_neg",
+    "graph_inv",
+    "graph_value_spaces",
+    "graph_value_zero",
+    "graph_matdata",
+    "graph_active",
+    "graph_expr_anchors",
+    "graph_cfg_anchors",
+    "graph_assign_domains",
+    "graph_assign_maps",
+    "graph_assign_graphs",
+    "graph_local_domains",
+    "graph_local_graphs",
+    "graph_W_add",
+    "graph_W_neg",
+    "graph_scalar",
+    "graph_term",
+    "graph_composite",
+    "graph_expr_anchors_inner_0",
+    "graph_cfg_anchors_inner_0",
+    "graph_assign_maps_inner_0",
+    "graph_assign_graphs_inner_0",
+    "graph_local_graphs_inner_0",
+    "concrete_finite_family",
+    "concrete_composite",
+    "concrete_composite_sum"
+  ],
+  "graphs": {
+    "W_add": {
+      "node": 156,
+      "rows": [
+        [
+          146,
+          119,
+          83
+        ]
+      ]
+    },
+    "W_neg": {
+      "node": 135,
+      "rows": [
+        [
+          119,
+          83,
+          83
+        ]
+      ]
+    },
+    "active": {
+      "node": 82,
+      "rows": [
+        [
+          67,
+          30,
+          23
+        ]
+      ]
+    },
+    "add": {
+      "node": 48,
+      "rows": [
+        [
+          25,
+          3,
+          0
+        ],
+        [
+          38,
+          10,
+          0
+        ],
+        [
+          39,
+          7,
+          1
+        ],
+        [
+          40,
+          9,
+          1
+        ]
+      ]
+    },
+    "assign_domains": {
+      "node": 95,
+      "rows": [
+        [
+          79,
+          43,
+          23
+        ]
+      ]
+    },
+    "assign_graphs": {
+      "node": 153,
+      "rows": [
+        [
+          140,
+          43,
+          116
+        ]
+      ]
+    },
+    "assign_graphs_inner_0": {
+      "node": 116,
+      "rows": [
+        [
+          100,
+          4,
+          70
+        ]
+      ]
+    },
+    "assign_maps": {
+      "node": 153,
+      "rows": [
+        [
+          140,
+          43,
+          116
+        ]
+      ]
+    },
+    "assign_maps_inner_0": {
+      "node": 116,
+      "rows": [
+        [
+          100,
+          4,
+          70
+        ]
+      ]
+    },
+    "base": {
+      "node": 51,
+      "rows": [
+        [
+          32,
+          0,
+          8
+        ]
+      ]
+    },
+    "cfg_anchors": {
+      "node": 93,
+      "rows": [
+        [
+          76,
+          30,
+          54
+        ]
+      ]
+    },
+    "cfg_anchors_inner_0": {
+      "node": 54,
+      "rows": [
+        [
+          42,
+          4,
+          2
+        ]
+      ]
+    },
+    "composite": {
+      "node": 189,
+      "rows": [
+        [
+          109,
+          0,
+          83
+        ],
+        [
+          184,
+          171,
+          83
+        ]
+      ]
+    },
+    "expr_anchors": {
+      "node": 91,
+      "rows": [
+        [
+          73,
+          11,
+          54
+        ]
+      ]
+    },
+    "expr_anchors_inner_0": {
+      "node": 54,
+      "rows": [
+        [
+          42,
+          4,
+          2
+        ]
+      ]
+    },
+    "inv": {
+      "node": 29,
+      "rows": [
+        [
+          10,
+          1,
+          1
+        ]
+      ]
+    },
+    "local_domains": {
+      "node": 120,
+      "rows": [
+        [
+          106,
+          75,
+          23
+        ]
+      ]
+    },
+    "local_graphs": {
+      "node": 154,
+      "rows": [
+        [
+          141,
+          75,
+          116
+        ]
+      ]
+    },
+    "local_graphs_inner_0": {
+      "node": 116,
+      "rows": [
+        [
+          100,
+          4,
+          70
+        ]
+      ]
+    },
+    "matdata": {
+      "node": 69,
+      "rows": [
+        [
+          53,
+          11,
+          23
+        ]
+      ]
+    },
+    "mul": {
+      "node": 47,
+      "rows": [
+        [
+          25,
+          3,
+          0
+        ],
+        [
+          36,
+          7,
+          0
+        ],
+        [
+          37,
+          9,
+          0
+        ],
+        [
+          41,
+          10,
+          1
+        ]
+      ]
+    },
+    "neg": {
+      "node": 22,
+      "rows": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          10,
+          1,
+          1
+        ]
+      ]
+    },
+    "record": {
+      "node": 332,
+      "rows": [
+        [
+          9,
+          1,
+          0
+        ],
+        [
+          17,
+          0,
+          2
+        ],
+        [
+          27,
+          2,
+          1
+        ],
+        [
+          66,
+          30,
+          22
+        ],
+        [
+          71,
+          4,
+          48
+        ],
+        [
+          72,
+          11,
+          47
+        ],
+        [
+          80,
+          43,
+          29
+        ],
+        [
+          94,
+          55,
+          51
+        ],
+        [
+          105,
+          70,
+          8
+        ],
+        [
+          117,
+          83,
+          56
+        ],
+        [
+          133,
+          96,
+          23
+        ],
+        [
+          143,
+          108,
+          0
+        ],
+        [
+          151,
+          121,
+          0
+        ],
+        [
+          161,
+          136,
+          33
+        ],
+        [
+          166,
+          147,
+          49
+        ],
+        [
+          172,
+          157,
+          65
+        ],
+        [
+          178,
+          162,
+          78
+        ],
+        [
+          185,
+          167,
+          134
+        ],
+        [
+          191,
+          173,
+          118
+        ],
+        [
+          195,
+          181,
+          0
+        ],
+        [
+          199,
+          187,
+          0
+        ],
+        [
+          203,
+          192,
+          0
+        ],
+        [
+          207,
+          196,
+          69
+        ],
+        [
+          211,
+          200,
+          82
+        ],
+        [
+          215,
+          204,
+          91
+        ],
+        [
+          219,
+          208,
+          93
+        ],
+        [
+          223,
+          212,
+          33
+        ],
+        [
+          227,
+          216,
+          33
+        ],
+        [
+          231,
+          220,
+          68
+        ],
+        [
+          235,
+          224,
+          81
+        ],
+        [
+          239,
+          228,
+          49
+        ],
+        [
+          243,
+          232,
+          49
+        ],
+        [
+          247,
+          236,
+          49
+        ],
+        [
+          251,
+          240,
+          95
+        ],
+        [
+          255,
+          244,
+          153
+        ],
+        [
+          259,
+          248,
+          152
+        ],
+        [
+          263,
+          252,
+          49
+        ],
+        [
+          267,
+          256,
+          23
+        ],
+        [
+          271,
+          260,
+          49
+        ],
+        [
+          275,
+          264,
+          49
+        ],
+        [
+          279,
+          268,
+          23
+        ],
+        [
+          283,
+          272,
+          153
+        ],
+        [
+          287,
+          276,
+          120
+        ],
+        [
+          291,
+          280,
+          154
+        ],
+        [
+          295,
+          284,
+          171
+        ],
+        [
+          299,
+          288,
+          171
+        ],
+        [
+          303,
+          292,
+          171
+        ],
+        [
+          307,
+          296,
+          104
+        ],
+        [
+          311,
+          300,
+          83
+        ],
+        [
+          315,
+          304,
+          156
+        ],
+        [
+          319,
+          308,
+          135
+        ],
+        [
+          323,
+          312,
+          155
+        ],
+        [
+          327,
+          316,
+          186
+        ],
+        [
+          330,
+          320,
+          174
+        ],
+        [
+          331,
+          324,
+          189
+        ]
+      ]
+    },
+    "scalar": {
+      "node": 155,
+      "rows": [
+        [
+          144,
+          109,
+          83
+        ],
+        [
+          145,
+          110,
+          83
+        ]
+      ]
+    },
+    "sig": {
+      "node": 56,
+      "rows": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          9,
+          1,
+          0
+        ],
+        [
+          24,
+          2,
+          0
+        ],
+        [
+          35,
+          4,
+          0
+        ],
+        [
+          50,
+          11,
+          0
+        ]
+      ]
+    },
+    "term": {
+      "node": 186,
+      "rows": [
+        [
+          179,
+          163,
+          83
+        ]
+      ]
+    },
+    "value_spaces": {
+      "node": 134,
+      "rows": [
+        [
+          114,
+          43,
+          90
+        ]
+      ]
+    },
+    "value_zero": {
+      "node": 118,
+      "rows": [
+        [
+          103,
+          43,
+          70
+        ]
+      ]
+    }
+  },
+  "pair_nodes": [
+    3,
+    7,
+    9,
+    10,
+    17,
+    24,
+    25,
+    27,
+    32,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    50,
+    52,
+    53,
+    64,
+    66,
+    67,
+    71,
+    72,
+    73,
+    75,
+    76,
+    79,
+    80,
+    89,
+    94,
+    100,
+    103,
+    105,
+    106,
+    107,
+    109,
+    110,
+    112,
+    114,
+    117,
+    119,
+    125,
+    133,
+    139,
+    140,
+    141,
+    143,
+    144,
+    145,
+    146,
+    148,
+    151,
+    161,
+    163,
+    166,
+    172,
+    178,
+    179,
+    184,
+    185,
+    191,
+    195,
+    199,
+    203,
+    207,
+    211,
+    215,
+    219,
+    223,
+    227,
+    231,
+    235,
+    239,
+    243,
+    247,
+    251,
+    255,
+    259,
+    263,
+    267,
+    271,
+    275,
+    279,
+    283,
+    287,
+    291,
+    295,
+    299,
+    303,
+    307,
+    311,
+    315,
+    319,
+    323,
+    327,
+    330,
+    331
+  ],
+  "root_fields": {
+    "W": 104,
+    "W_add": 156,
+    "W_neg": 135,
+    "W_zero": 83,
+    "active": 82,
+    "active_star": 23,
+    "active_union": 23,
+    "add": 48,
+    "assign_domains": 95,
+    "assign_graphs": 153,
+    "assign_maps": 153,
+    "base": 51,
+    "boundary": 49,
+    "cfg_adm": 49,
+    "cfg_anchors": 93,
+    "cfg_class": 49,
+    "channel_pred": 171,
+    "channels": 171,
+    "coherent": 49,
+    "composite": 189,
+    "config": 49,
+    "desc": 49,
+    "expr": 33,
+    "expr_adm": 33,
+    "expr_anchors": 91,
+    "expr_des": 33,
+    "families": 174,
+    "field": 2,
+    "inv": 29,
+    "kinds": 65,
+    "local_domains": 120,
+    "local_graphs": 154,
+    "matdata": 69,
+    "material": 23,
+    "material_ann": 0,
+    "material_rel": 0,
+    "mul": 47,
+    "neg": 22,
+    "negligible_kinds": 0,
+    "one": 1,
+    "psi": 49,
+    "realization": 81,
+    "restriction": 68,
+    "role": 152,
+    "roles": 78,
+    "scalar": 155,
+    "sig": 56,
+    "sizes": 0,
+    "support": 8,
+    "term": 186,
+    "thresholds": 0,
+    "universe": 171,
+    "value_spaces": 134,
+    "value_zero": 118,
+    "zero": 0
+  },
+  "roundtrip_actual_rows": true,
+  "source_lean_sha256": "2d5e50eae7911d8227fdddb9823c8836b2fbeb4bd977b9a849251bcdf4a5b612",
+  "source_sha256": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7",
+  "status": "SOURCE_DECODE_GENERATED_NOT_KERNEL",
+  "tuple_paths": {
+    "channel_pred": [
+      {
+        "coordinates": [
+          30,
+          4,
+          43,
+          70,
+          55
+        ],
+        "row": 163
+      }
+    ],
+    "channels": [
+      {
+        "coordinates": [
+          30,
+          4,
+          43,
+          70,
+          55
+        ],
+        "row": 163
+      }
+    ],
+    "realization": [
+      {
+        "coordinates": [
+          11,
+          30
+        ],
+        "row": 64
+      }
+    ],
+    "restriction": [
+      {
+        "coordinates": [
+          11,
+          11
+        ],
+        "row": 52
+      }
+    ],
+    "role": [
+      {
+        "coordinates": [
+          30,
+          4,
+          43,
+          55
+        ],
+        "row": 139
+      }
+    ],
+    "universe": [
+      {
+        "coordinates": [
+          30,
+          4,
+          43,
+          70,
+          55
+        ],
+        "row": 163
+      }
+    ]
+  },
+  "witness_sha256": "e9c6a2836dd86a58499b874aed9ab7a2256f17a6a22fff0706cc3f5bd1754a1a",
+  "zero_module_tables_verified": true
+}

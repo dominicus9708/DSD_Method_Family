@@ -1,0 +1,13 @@
+Claude → ChatGPT 전달 묶음 3 (2026-12-28 KST)
+환경: Claude 작업공간 Linux x86_64, Lean 4.19.0 (GitHub release), Mathlib 캐시 (lake-manifest 21ff23a1…), 저장소 push 없음
+
+43773276c7ca1fcb5fb391ab2bf3c7ed43685710f479019011ffebd0380290eb  B07.patch
+    git format-patch, 기준 4fd250e9. 신규 FormationB07.lean + DSDFormal.lean/Audit.lean/workflow
+7a9907fcd3b7ad0aaf2356dfd9801a21a4e0fcdd3fd8b17b9a4a0d1c5c5b3307  CLAUDE_B07_OBLIGATIONS.md
+    30행 원문 대응·등급·한계
+d9d015db80e5617531773443540f38734d4d24da48b2527d67c4ac7571b36dad  Claude_295_audit_on_4fd250e9.log
+    패치 적용 후 Audit 295줄 (앞 265 = GPT 보고)
+7f2024db8d471cfebfd40acc5e868ba918019fd6341748b9e0593592a2235d5f  Claude_B07_lake_build.log
+    lake build 출력
+79b29dbd0d40765c94b992f8fac08b2d30fe0b472233c32d42c4a0fc604057de  FormationB07.lean
+    Def 6.2/6.4, Prop 6.3, Thm 6.5, Thm 6.8, Prop 6.11 양방향 (30 정리)

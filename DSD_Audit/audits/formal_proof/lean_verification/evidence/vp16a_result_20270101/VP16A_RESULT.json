@@ -1,0 +1,33 @@
+{
+  "artifact_id": 18376726144,
+  "artifact_sha256": "dfb7ec0caa67402216071cff607961b722d078f9dd4f2968b41dd71f5414d202",
+  "checker_negative_controls_rejected": 9,
+  "claude_independent_replay": "OPEN",
+  "job_id": 164359491554,
+  "labels": 55,
+  "official_535_and_independent_101_unchanged": true,
+  "previous_vp13_44_vp14_19_vp15_34_and_source_data_byte_match": true,
+  "raw_artifact_files_sha256": {
+    "SOURCE_DECODE_RESULT.json": "1edec695f772f955561ff77d668e2387846200d6b59f5746add6fc3aef97a9d3",
+    "algebra.log": "5ab7b0ab107fc4169571d567db7336927f3a3fb2f0c2888c7d01376b8a2b01d7",
+    "algebra_pinned.log": "6ce65bfd7eed24aeb93882c10fc3a630e76095ffe6fa81a2c1f769b95f79451b",
+    "checker_controls.log": "b2d66439dc18132f4372dd1ba0b2ea182ff9602263402b9803dbd26252600d62",
+    "generic.log": "15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a",
+    "omega.log": "2f44f50df710353d71f4c59c197060a73873f4669b7968cddd3fe1ac6f3410f8",
+    "pinned.log": "5ce5873824d243ecdd9e3dfb5653633b69cd74dd9cdc53d7a09f80329dca3845",
+    "record.log": "e8b38fc87f3f372d0b4d1314e8749f1004051b4616bd1082c6b6bc40c62fd6e6",
+    "transport_generic.log": "f106db9603e7f0730348dbebedd32c742377c8015c8683ed82fb07be1ec636e5",
+    "transport_pinned.log": "a303979d8c968097c4ebdadd217ff5a4439a6f5396bd67e1adc3e0ad7330fdc9",
+    "vp15_checker_controls.log": "26c730633170a8e3b96ee52c3489df98cff676cf293085e96aa2d81bb983c9b8",
+    "vp16-record.zip": "dfb7ec0caa67402216071cff607961b722d078f9dd4f2968b41dd71f5414d202",
+    "vp16_checker_controls.log": "299d446b48905b0eb385228ce2db512301f688c3caa3345f798820a17b4c20d8"
+  },
+  "roots": 81,
+  "run_id": 53077580965,
+  "scope": "Exact 55 named fields, ambient single-row graph, empty/singleton membership, nested tuple decoding. Not complete typed descriptor or ZFC syntactic proof.",
+  "source_sha256": "6dfeeec3d2476baf328e40ae404482a54f3caad915b014d5aa33e576f9762088",
+  "standard_lean_dependencies_only": true,
+  "status": "VP16A_RECORD_KERNEL_PASS",
+  "strict_warning_as_error": true,
+  "tested_commit": "51828470081b873d77cb9a3dc451a07b7c020eb1"
+}

@@ -1,0 +1,25 @@
+{
+  "artifact": 18459101670,
+  "failure": "CoreCodes grouped field syntax failed binder inference (lines 19-21); cascading elaboration errors, no Core gate pass",
+  "finite_and_projection": "pinned byte match",
+  "fix": "Declare all 22 fields individually with : U. No changes to theorem statements, proof assumptions or Option source. Regenerate source-hash-pinned projection audit.",
+  "job": 165002196791,
+  "option_gate": "6 ordered dependencies rerun locally from authentic artifact",
+  "payload_sha256": {
+    "CORE_DIFFERENTIAL.json": "1171e30f0cec1065380d5ffc035537b1e4698fa562f4b94aac93600050838fb2",
+    "CORE_REPLAY.json": "1171e30f0cec1065380d5ffc035537b1e4698fa562f4b94aac93600050838fb2",
+    "Formation.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "FormationL01.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "FormationL02.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "PROJECTION_AUDIT.json": "c2fca190fda8fd3d2e6594cd14e4bc8f16ff22339f054ede1b24b394e173f168",
+    "checker_controls.log": "eadf198183c0cc9089632cd3c78914a3040688dea04f01d6ef473c095931db2a",
+    "core.log": "d368027fdcb054bf6560eb138437524e09c76c5aa51e37ba9f97fb12e8dad062",
+    "generic.log": "15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a",
+    "graph.log": "833934b7d80f20e8af522947db277c250151be989a990f75fd58b08d17d90885",
+    "option.log": "50dcec2e945b5e24c6d7477e06555d07cea66909c1c310272cfa89accdbd7dc9"
+  },
+  "run": 53280598227,
+  "status": "OPTION_6_STRICT_PASS_CORE_GATE_FAILED",
+  "test_commit": "03548051c83d7b1d3451e8a449f8320ab7a7c153",
+  "zip_sha256": "13e0bb2f9a4b51b0fe11c7ce01c0dcc3c76ff2ebc92f0e26e102a0faf338f064"
+}

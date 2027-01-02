@@ -1,0 +1,89 @@
+name: DSD META02 frozen gate and META03 diagnostic shadow
+on:
+  workflow_dispatch:
+  push:
+    branches: ['fpa/lean-bootstrap-20261225']
+    paths:
+      - 'DSD_Audit/audits/formal_proof/verification_program/runs/20270101_META02/**'
+      - 'DSD_Audit/audits/formal_proof/verification_program/runs/20270101_META03_PILOT/**'
+      - 'DSD_Audit/audits/formal_proof/lean_verification/Audit.lean'
+      - 'DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean'
+      - 'DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/**'
+      - 'DSD_Audit/audits/formal_proof/lean_verification/lean-toolchain'
+      - 'DSD_Audit/audits/formal_proof/lean_verification/lake*'
+      - '.github/workflows/dsd_meta02_shadow.yml'
+permissions:
+  contents: read
+jobs:
+  recorded-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify pinned baseline and mutation controls
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=DSD_Audit/audits/formal_proof/verification_program/runs/20270101_META02
+          s=DSD_Audit/audits/formal_proof/verification_program/runs/20270101_META03_PILOT
+          l=DSD_Audit/audits/formal_proof/lean_verification/evidence/B103_d4baedbf_dependencies.txt
+          python3 -I "$p/verify_frozen.py" --repo . --log "$l" --out "$RUNNER_TEMP/meta02_baseline.json"
+          cmp "$p/BASELINE_RESULT.json" "$RUNNER_TEMP/meta02_baseline.json"
+          PYTHONHASHSEED=1 python3 "$p/run_negative_controls.py" --repo . --log "$l" --out "$RUNNER_TEMP/meta02_controls1.json"
+          PYTHONHASHSEED=123 python3 "$p/run_negative_controls.py" --repo . --log "$l" --out "$RUNNER_TEMP/meta02_controls123.json"
+          cmp "$p/META02_RESULT.json" "$RUNNER_TEMP/meta02_controls1.json"
+          cmp "$RUNNER_TEMP/meta02_controls1.json" "$RUNNER_TEMP/meta02_controls123.json"
+          python3 -I "$s/run_semantic_pilot.py" --repo . --out "$RUNNER_TEMP/meta03_pilot.json"
+          cmp "$s/META03_PILOT_RESULT.json" "$RUNNER_TEMP/meta03_pilot.json"
+  live-shadow:
+    needs: recorded-gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSLo "$RUNNER_TEMP/elan-init.sh" https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh
+          sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build pinned project
+        id: build
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version
+          test -f lake-manifest.json
+          lake exe cache get
+          lake build
+      - name: Strict live Audit.lean and frozen gate
+        id: live
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean -DwarningAsError=true Audit.lean | tee "$RUNNER_TEMP/meta02_live.log"
+          cd "$GITHUB_WORKSPACE"
+          p=DSD_Audit/audits/formal_proof/verification_program/runs/20270101_META02
+          python3 -I "$p/verify_frozen.py" --repo . --log "$RUNNER_TEMP/meta02_live.log" --out "$RUNNER_TEMP/meta02_live_result.json"
+          cmp "$p/BASELINE_RESULT.json" "$RUNNER_TEMP/meta02_live_result.json"
+      - name: Plausible diagnostic (not proof)
+        id: plausible
+        if: always() && steps.build.outcome == 'success'
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean -DwarningAsError=true ../verification_program/runs/20270101_META03_PILOT/PlausiblePilot.lean | tee "$RUNNER_TEMP/meta03_plausible.log"
+          grep -Fx 'META03_PLAUSIBLE_DIAGNOSTIC_COMPLETE_NOT_PROOF' "$RUNNER_TEMP/meta03_plausible.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: meta02-meta03-shadow
+          path: |
+            ${{ runner.temp }}/meta02_live.log
+            ${{ runner.temp }}/meta02_live_result.json
+            ${{ runner.temp }}/meta03_plausible.log
+          if-no-files-found: warn

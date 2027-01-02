@@ -1,0 +1,14 @@
+2026-12-28T19:05:18.9972525Z ✔ [6671/6675] Built DSDFormal.FormationB09D2
+2026-12-28T19:05:21.6032075Z ✔ [6672/6675] Built DSDFormal.FormationB081
+2026-12-28T19:05:24.7069717Z error: build failed
+2026-12-28T19:05:24.7070692Z ✖ [6673/6675] Building DSDFormal.FormationB09Grid
+2026-12-28T19:05:24.7073160Z trace: .> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib/lean:././.lake/packages/batteries/.lake/build/lib/lean:././.lake/packages/Qq/.lake/build/lib/lean:././.lake/packages/aesop/.lake/build/lib/lean:././.lake/packages/proofwidgets/.lake/build/lib/lean:././.lake/packages/importGraph/.lake/build/lib/lean:././.lake/packages/LeanSearchClient/.lake/build/lib/lean:././.lake/packages/plausible/.lake/build/lib/lean:././.lake/packages/mathlib/.lake/build/lib/lean:././.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.19.0/bin/lean ././././DSDFormal/FormationB09Grid.lean -R ./././. -o ././.lake/build/lib/lean/DSDFormal/FormationB09Grid.olean -i ././.lake/build/lib/lean/DSDFormal/FormationB09Grid.ilean -c ././.lake/build/ir/DSDFormal/FormationB09Grid.c --json
+2026-12-28T19:05:24.7101142Z error: ././././DSDFormal/FormationB09Grid.lean:318:6: simp made no progress
+2026-12-28T19:05:24.7119121Z error: ././././DSDFormal/FormationB09Grid.lean:349:80: unsolved goals
+2026-12-28T19:05:24.7119609Z h0 : 0 ∉ {1, 2}
+2026-12-28T19:05:24.7119816Z h1 : 1 ∉ {2}
+2026-12-28T19:05:24.7120149Z ⊢ (if 0 = 2 then -2 else 1) + ((if 1 = 2 then -2 else 1) + -2) = 0
+2026-12-28T19:05:24.7120444Z error: Lean exited with code 1
+2026-12-28T19:05:24.7120773Z Some required builds logged failures:
+2026-12-28T19:05:24.7121007Z - DSDFormal.FormationB09Grid
+2026-12-28T19:05:24.7413157Z ##[error]Process completed with exit code 1.

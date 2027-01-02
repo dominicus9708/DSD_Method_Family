@@ -1,0 +1,36 @@
+{
+  "cases": {
+    "duplicate_registered_name": {
+      "outcome": "REJECTED",
+      "reason": "duplicate registered declaration"
+    },
+    "false_open_lean_link": {
+      "outcome": "REJECTED",
+      "reason": "open row falsely claims representatives: Corollary 7.2"
+    },
+    "historical_source_drift": {
+      "outcome": "REJECTED",
+      "reason": "historical base hash mismatch"
+    },
+    "missing_delta_locator": {
+      "outcome": "REJECTED",
+      "reason": "reverse delta does not cover exactly the original unlinked rows"
+    },
+    "nonstandard_axiom": {
+      "outcome": "REJECTED",
+      "reason": "nonstandard dependency: DSDFormal.Formation.bad"
+    },
+    "positive_baseline": {
+      "outcome": "ACCEPTED"
+    },
+    "report_hash_drift": {
+      "outcome": "REJECTED",
+      "reason": "baseline hash mismatch"
+    },
+    "unregistered_representative": {
+      "outcome": "REJECTED",
+      "reason": "unknown/ambiguous representative: Remark 3.1, B102.not_a_registered_theorem"
+    }
+  },
+  "status": "PASS"
+}

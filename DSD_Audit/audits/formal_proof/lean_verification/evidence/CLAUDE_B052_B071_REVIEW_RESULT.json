@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-28 KST",
+  "bundle": "Claude bundle 4 / B052 B071",
+  "tested_commit": "3e9a51d8adb11d35e9fe196a0c97d7403a9efade",
+  "base_commit": "bd702dde912bf74d867a81ed6e07a227d57fb264",
+  "manifest_files": 6,
+  "manifest_verified": true,
+  "patch_apply_exact": true,
+  "originals_and_changes_readback_exact": 11,
+  "source_sha256": "0926b79391cc17992582d5ba3336d4cb267cbbf5aa53aefc662c495306f5266e",
+  "B052": {
+    "status": "CLAUDE_INDEPENDENT_REPLAY_PASS_SOURCE_FIDELITY_ACCEPTED_TYPED_FRAGMENT",
+    "count": 326,
+    "sha256": "f71237cdfc5a435430340aec97628dc0af0e4f83deb176d7c18f362e62857e96",
+    "newGrades": {
+      "F": 28,
+      "H": 3
+    },
+    "theorem_6_19": "S -> F typed fragment"
+  },
+  "B071": {
+    "status": "KERNEL_CHECKED_FRAGMENT_CROSS_REPLAY_MATCH",
+    "total": 332,
+    "newCount": 6,
+    "report_sha256": "ebe0ccf2355603926e73437aeb8af7399faecc0dfb2a3b33c2ce123fb32aa539",
+    "full_reports_identical": true,
+    "previous_prefix_exact": true,
+    "row_names_order_dependencies_match": 37,
+    "newGrades": {
+      "F": 5,
+      "H": 1
+    },
+    "new_deps": {
+      "none": 1,
+      "pQ": 1,
+      "pCQ": 4
+    },
+    "runs": [
+      {
+        "event": "push",
+        "run": 52166980080,
+        "job": 161312912987,
+        "success": true,
+        "strict_modules": [
+          "Formation.lean",
+          "Property.lean",
+          "FormationL01.lean",
+          "FormationL02.lean",
+          "FormationL03Comparison.lean",
+          "FormationL03Maps.lean",
+          "FormationL03cRestriction.lean",
+          "FormationB01.lean",
+          "FormationB02.lean",
+          "FormationB023.lean",
+          "FormationB05.lean",
+          "FormationB04.lean",
+          "FormationB06.lean",
+          "FormationB03.lean",
+          "FormationB07.lean",
+          "FormationB052.lean",
+          "FormationB071.lean"
+        ],
+        "nonstandard_axioms": [],
+        "runner_warnings": [
+          "2026-12-27T20:32:37.8919538Z (node:3886) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.",
+          "2026-12-27T20:32:38.1339742Z (node:3886) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.",
+          "2026-12-27T20:32:39.6348375Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+        ],
+        "gate": [
+          "2026-12-27T20:32:37.7397906Z AXIOM DEPENDENCY GATE: 332 registered theorem reports; allowed standard dependencies only."
+        ]
+      },
+      {
+        "event": "pull_request",
+        "run": 52166984423,
+        "job": 161312927676,
+        "success": true,
+        "strict_modules": [
+          "Formation.lean",
+          "Property.lean",
+          "FormationL01.lean",
+          "FormationL02.lean",
+          "FormationL03Comparison.lean",
+          "FormationL03Maps.lean",
+          "FormationL03cRestriction.lean",
+          "FormationB01.lean",
+          "FormationB02.lean",
+          "FormationB023.lean",
+          "FormationB05.lean",
+          "FormationB04.lean",
+          "FormationB06.lean",
+          "FormationB03.lean",
+          "FormationB07.lean",
+          "FormationB052.lean",
+          "FormationB071.lean"
+        ],
+        "nonstandard_axioms": [],
+        "runner_warnings": [
+          "2026-12-27T20:32:42.0952026Z (node:3887) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.",
+          "2026-12-27T20:32:42.4906419Z (node:3887) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.",
+          "2026-12-27T20:32:43.4541338Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+        ],
+        "gate": [
+          "2026-12-27T20:32:41.9486272Z AXIOM DEPENDENCY GATE: 332 registered theorem reports; allowed standard dependencies only."
+        ]
+      }
+    ],
+    "closed_typed_obligations": [
+      "R1 image-eq converse",
+      "full embedding wrapper with injective linear J and F6"
+    ]
+  },
+  "cumulative": {
+    "C": 66,
+    "Cx": 22,
+    "F": 175,
+    "P": 14,
+    "S": 27,
+    "H": 28,
+    "total": 332,
+    "reverse_rows": 80,
+    "unmatched": 17
+  },
+  "VP08": {
+    "commit": "fbd307f35f5990ace494075a42e3060db6d23bc1",
+    "total": 2187,
+    "premises_met": 450,
+    "failures": 0,
+    "local_negative_controls": 2,
+    "scope": "finite not full formation models or general proof"
+  },
+  "editorial_candidate": "Stagewise equivalence relation; not an error; author adoption pending",
+  "V2_main_publication_modified": false
+}

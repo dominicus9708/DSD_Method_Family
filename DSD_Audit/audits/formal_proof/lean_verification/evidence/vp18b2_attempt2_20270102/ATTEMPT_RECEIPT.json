@@ -1,0 +1,25 @@
+{
+  "artifact": 18458079099,
+  "failure": "Only raw_core_full_expansion: application mismatch in inference of PrimitiveInput parameter; sixteen other Core roots printed standard dependencies but entire gate not passed",
+  "finite_and_projection": "pinned byte match",
+  "fix": "Specify existing toInput h Sig records sizes explicitly in primitive_reduct_exact, no theorem or assumption changes. Regenerate projection audit source hash.",
+  "job": 165003241843,
+  "option_gate": "6 ordered roots standard dependencies; byte-match attempt1",
+  "payload_sha256": {
+    "CORE_DIFFERENTIAL.json": "1171e30f0cec1065380d5ffc035537b1e4698fa562f4b94aac93600050838fb2",
+    "CORE_REPLAY.json": "1171e30f0cec1065380d5ffc035537b1e4698fa562f4b94aac93600050838fb2",
+    "Formation.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "FormationL01.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "FormationL02.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "PROJECTION_AUDIT.json": "50b71fe40a3265def025b3c13571cb9871b46d4ec217d95670875845bae2d10f",
+    "checker_controls.log": "eadf198183c0cc9089632cd3c78914a3040688dea04f01d6ef473c095931db2a",
+    "core.log": "620bc0fbb121955293621c9c2a2b9fef721c7c15bab615bdf5161c5c13f86dfc",
+    "generic.log": "15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a",
+    "graph.log": "833934b7d80f20e8af522947db277c250151be989a990f75fd58b08d17d90885",
+    "option.log": "50dcec2e945b5e24c6d7477e06555d07cea66909c1c310272cfa89accdbd7dc9"
+  },
+  "run": 53280928420,
+  "status": "OPTION_6_STRICT_PASS_CORE_GATE_FAILED",
+  "test_commit": "4c6ea32067a900fc6ec2a41341b11cecdbc58262",
+  "zip_sha256": "be485530acc8d2cf04f1a1c691eecb8aa7595bc7f1348511d0f96ccbd7ccf193"
+}

@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-29 KST",
+  "tested_commit": "4d4ac081fc4a7dcdd64abe79490faada71c8c249",
+  "base_commit": "fab8b21eea54401d5de2fa656a971cb0f5932704",
+  "source_sha256": "71da03b2184c9ac67be3ead20e99d5acca752ad4a38f948abb8761bedf1d5038",
+  "manifest_verified": 5,
+  "patch_exact": true,
+  "readback_exact": 10,
+  "ci": [
+    {
+      "event": "push",
+      "run": 52355265655,
+      "job": 161932964520,
+      "count": 351,
+      "match": true,
+      "oldPrefix": true,
+      "mods": [
+        "Formation.lean",
+        "Property.lean",
+        "FormationL01.lean",
+        "FormationL02.lean",
+        "FormationL03Comparison.lean",
+        "FormationL03Maps.lean",
+        "FormationL03cRestriction.lean",
+        "FormationB01.lean",
+        "FormationB02.lean",
+        "FormationB023.lean",
+        "FormationB05.lean",
+        "FormationB04.lean",
+        "FormationB06.lean",
+        "FormationB03.lean",
+        "FormationB07.lean",
+        "FormationB052.lean",
+        "FormationB071.lean",
+        "FormationB08.lean"
+      ],
+      "bad": [],
+      "warnings": [
+        "2026-12-28T18:14:58.6909819Z (node:3925) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.",
+        "2026-12-28T18:14:59.0401650Z (node:3925) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.",
+        "2026-12-28T18:14:59.7856433Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+      ],
+      "gate": [
+        "2026-12-28T18:14:58.5600615Z AXIOM DEPENDENCY GATE: 351 registered theorem reports; allowed standard dependencies only."
+      ]
+    },
+    {
+      "event": "pull_request",
+      "run": 52355274435,
+      "job": 161932993008,
+      "count": 351,
+      "match": true,
+      "oldPrefix": true,
+      "mods": [
+        "Formation.lean",
+        "Property.lean",
+        "FormationL01.lean",
+        "FormationL02.lean",
+        "FormationL03Comparison.lean",
+        "FormationL03Maps.lean",
+        "FormationL03cRestriction.lean",
+        "FormationB01.lean",
+        "FormationB02.lean",
+        "FormationB023.lean",
+        "FormationB05.lean",
+        "FormationB04.lean",
+        "FormationB06.lean",
+        "FormationB03.lean",
+        "FormationB07.lean",
+        "FormationB052.lean",
+        "FormationB071.lean",
+        "FormationB08.lean"
+      ],
+      "bad": [],
+      "warnings": [
+        "2026-12-28T18:15:37.4178455Z (node:3935) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.",
+        "2026-12-28T18:15:37.7251640Z (node:3935) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.",
+        "2026-12-28T18:15:38.5204570Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+      ],
+      "gate": [
+        "2026-12-28T18:15:37.2693258Z AXIOM DEPENDENCY GATE: 351 registered theorem reports; allowed standard dependencies only."
+      ]
+    }
+  ],
+  "registered": 351,
+  "prior": 332,
+  "new": 19,
+  "byte_identical": true,
+  "dependency_report_sha256": "81f92fcd32b58cda5f2f1d29baedf6c64150795f9e00f7665976432983a26f04",
+  "Claude_grades": {
+    "C": 8,
+    "F": 8,
+    "P": 2,
+    "H": 1
+  },
+  "GPT_grades": {
+    "C": 8,
+    "F": 6,
+    "P": 4,
+    "H": 1
+  },
+  "grade_changes": [
+    "channel_cardinality_obstruction: F→P (Nat.card misses unequal infinite cardinalities)",
+    "static_closure_iv: F→P (single wrapper only, combined source coverage F typed)"
+  ],
+  "cumulative": {
+    "C": 74,
+    "Cx": 22,
+    "F": 181,
+    "P": 18,
+    "S": 27,
+    "H": 29,
+    "total": 351,
+    "reverse_rows": 80,
+    "unmatched": 10
+  },
+  "grades_pending_Claude_review": true,
+  "typed_fragment": true,
+  "B081_draft_status": "not registered, not kernel-checked",
+  "V2_main_publication_modified": false
+}

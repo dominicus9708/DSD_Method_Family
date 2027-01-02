@@ -1,0 +1,171 @@
+L02 first push 51638972405, job 159616634367, commit 526e940858a2b49436f8bc72cf26cf30247764c5
+Extracted actual diagnostic lines (internal panic stack frames omitted); full raw CI log remains linked.
+2026-12-24T17:58:11.2415596Z ✔ [6653/6658] Built DSDFormal.Formation
+2026-12-24T17:58:14.5464023Z ✔ [6654/6658] Built DSDFormal.Property
+2026-12-24T17:58:35.8678346Z ✔ [6655/6658] Built DSDFormal.FormationL01
+2026-12-24T17:58:40.1718689Z ✖ [6656/6658] Building DSDFormal.FormationL02
+2026-12-24T17:58:40.1723486Z trace: .> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib/lean:././.lake/packages/batteries/.lake/build/lib/lean:././.lake/packages/Qq/.lake/build/lib/lean:././.lake/packages/aesop/.lake/build/lib/lean:././.lake/packages/proofwidgets/.lake/build/lib/lean:././.lake/packages/importGraph/.lake/build/lib/lean:././.lake/packages/LeanSearchClient/.lake/build/lib/lean:././.lake/packages/plausible/.lake/build/lib/lean:././.lake/packages/mathlib/.lake/build/lib/lean:././.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.19.0/bin/lean ././././DSDFormal/FormationL02.lean -R ./././. -o ././.lake/build/lib/lean/DSDFormal/FormationL02.olean -i ././.lake/build/lib/lean/DSDFormal/FormationL02.ilean -c ././.lake/build/ir/DSDFormal/FormationL02.c --json
+2026-12-24T17:58:40.1728590Z error: ././././DSDFormal/FormationL02.lean:49:52: application type mismatch
+2026-12-24T17:58:40.1729349Z   congrArg Subtype.val he
+2026-12-24T17:58:40.1729764Z argument
+2026-12-24T17:58:40.1730079Z   he
+2026-12-24T17:58:40.1730479Z has type
+2026-12-24T17:58:40.1731292Z   (fun c => ⟨↑c, ⋯⟩) x = (fun c => ⟨↑c, ⋯⟩) y : Prop
+2026-12-24T17:58:40.1731852Z but is expected to have type
+2026-12-24T17:58:40.1732274Z   x = y : Prop
+2026-12-24T17:58:40.1733158Z error: ././././DSDFormal/FormationL02.lean:64:29: application type mismatch
+2026-12-24T17:58:40.1733847Z   Finset.mem_map.mp hd
+2026-12-24T17:58:40.1734221Z argument
+2026-12-24T17:58:40.1734519Z   hd
+2026-12-24T17:58:40.1734829Z has type
+2026-12-24T17:58:40.1735268Z   d ∈ liftFamily D F h : Prop
+2026-12-24T17:58:40.1735696Z but is expected to have type
+2026-12-24T17:58:40.1736230Z   ?m.2620 ∈ Finset.map ?m.2618 ?m.2619 : Prop
+2026-12-24T17:58:40.1736864Z error: ././././DSDFormal/FormationL02.lean:71:4: type mismatch
+2026-12-24T17:58:40.1737846Z   Finset.mem_map.mpr (Exists.intro ⟨c, hc⟩ ⟨Finset.mem_attach F ⟨c, hc⟩, rfl⟩)
+2026-12-24T17:58:40.1738523Z has type
+2026-12-24T17:58:40.1739013Z   ?m.2846 ⟨c, hc⟩ ∈ Finset.map ?m.2846 F.attach : Prop
+2026-12-24T17:58:40.1739560Z but is expected to have type
+2026-12-24T17:58:40.1739933Z   ⟨c, ⋯⟩ ∈ liftFamily D F h : Prop
+2026-12-24T17:58:40.1740582Z error: ././././DSDFormal/FormationL02.lean:230:2: too many variable names provided at alternative 'start', #1 provided, but #0 expected
+2026-12-24T17:58:40.1741327Z error: ././././DSDFormal/FormationL02.lean:335:57: unexpected token ':='; expected '}'
+2026-12-24T17:58:40.1741886Z error: ././././DSDFormal/FormationL02.lean:342:8: (kernel) application type mismatch
+2026-12-24T17:58:40.1742300Z   And.intro True.intro
+2026-12-24T17:58:40.1742751Z argument has type
+2026-12-24T17:58:40.1743016Z   True
+2026-12-24T17:58:40.1743209Z but function has type
+2026-12-24T17:58:40.1744058Z   (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).restriction () () →
+2026-12-24T17:58:40.1744629Z     (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).exprDes () ∧
+2026-12-24T17:58:40.1745168Z         (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).realization () () ∧
+2026-12-24T17:58:40.1745696Z           (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).cfgAdm () ∧
+2026-12-24T17:58:40.1746209Z             (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).coherent () ∧
+2026-12-24T17:58:40.1746729Z               (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).boundary () →
+2026-12-24T17:58:40.1747262Z       (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).restriction () () ∧
+2026-12-24T17:58:40.1747788Z         (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).exprDes () ∧
+2026-12-24T17:58:40.1748325Z           (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).realization () () ∧
+2026-12-24T17:58:40.1748878Z             (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).cfgAdm () ∧
+2026-12-24T17:58:40.1749584Z               (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).coherent () ∧
+2026-12-24T17:58:40.1750067Z                 (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).boundary ()
+2026-12-24T17:58:40.1750511Z error: ././././DSDFormal/FormationL02.lean:357:60: type mismatch
+2026-12-24T17:58:40.1750836Z   he
+2026-12-24T17:58:40.1751015Z has type
+2026-12-24T17:58:40.1751344Z   (oneModel M0 R0 Z q z rpred).cfgAnchor p x✝¹ = some x✝ : Prop
+2026-12-24T17:58:40.1751694Z but is expected to have type
+2026-12-24T17:58:40.1752057Z   (oneModel M0 R0 Z q z rpred).exprAnchor e x✝¹ = some x✝ : Prop
+2026-12-24T17:58:40.1752759Z error: ././././DSDFormal/FormationL02.lean:345:8: (kernel) application type mismatch
+2026-12-24T17:58:40.1753369Z   And.intro fun e he => he
+2026-12-24T17:58:40.1753618Z argument has type
+2026-12-24T17:58:40.1753870Z   ∀ (e : Unit),
+2026-12-24T17:58:40.1754230Z     (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).exprDes e →
+2026-12-24T17:58:40.1754707Z       (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)).exprDes e
+2026-12-24T17:58:40.1755073Z but function has type
+2026-12-24T17:58:40.1755411Z   soundI (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)) →
+2026-12-24T17:58:40.1755824Z     L01.primitiveII (oneModel M0 R0 Z q z rpred) ∧
+2026-12-24T17:58:40.1756185Z         L01.primitiveIII (oneModel M0 R0 Z q z rpred) ∧
+2026-12-24T17:58:40.1756614Z           soundV (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)) →
+2026-12-24T17:58:40.1757106Z       soundI (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred)) ∧
+2026-12-24T17:58:40.1757515Z         L01.primitiveII (oneModel M0 R0 Z q z rpred) ∧
+2026-12-24T17:58:40.1757872Z           L01.primitiveIII (oneModel M0 R0 Z q z rpred) ∧
+2026-12-24T17:58:40.1758262Z             soundV (L01.AnchoredPremodel.base (oneModel M0 R0 Z q z rpred))
+2026-12-24T17:58:40.1758759Z error: ././././DSDFormal/FormationL02.lean:362:8: (kernel) application type mismatch
+2026-12-24T17:58:40.1759267Z   letFun hc.right.right.left
+2026-12-24T17:58:40.1759553Z argument has type
+2026-12-24T17:58:40.1760022Z   (L01.AnchoredPremodel.base emptyModel).assignment (Channel.kind c) (Channel.material c) = some (Channel.value c)
+2026-12-24T17:58:40.1760543Z but function has type
+2026-12-24T17:58:40.1760820Z   ∀ (v : none = some (Channel.value c)),
+2026-12-24T17:58:40.1761268Z     (∀ (x : none = some (Channel.value c)), (fun he => False) x) → (fun he => False) v
+2026-12-24T17:58:40.1761797Z error: ././././DSDFormal/FormationL02.lean:369:8: (kernel) application type mismatch
+2026-12-24T17:58:40.1762209Z   And.intro True.intro
+2026-12-24T17:58:40.1762426Z argument has type
+2026-12-24T17:58:40.1762833Z   True
+2026-12-24T17:58:40.1763025Z but function has type
+2026-12-24T17:58:40.1763338Z   (L01.AnchoredPremodel.base emptyModel).active () () →
+2026-12-24T17:58:40.1764165Z     () ∉ @localDomain Unit Unit Unit Unit Unit (fun x => Unit) (L01.AnchoredPremodel.base emptyModel) () () →
+2026-12-24T17:58:40.1764753Z       (L01.AnchoredPremodel.base emptyModel).active () () ∧
+2026-12-24T17:58:40.1765353Z         () ∉ @localDomain Unit Unit Unit Unit Unit (fun x => Unit) (L01.AnchoredPremodel.base emptyModel) () ()
+2026-12-24T17:58:40.1765983Z error: ././././DSDFormal/FormationL02.lean:389:8: (kernel) application type mismatch
+2026-12-24T17:58:40.1766413Z   And.intro True.intro
+2026-12-24T17:58:40.1766636Z argument has type
+2026-12-24T17:58:40.1766835Z   True
+2026-12-24T17:58:40.1767022Z but function has type
+2026-12-24T17:58:40.1767328Z   (L01.AnchoredPremodel.base noRoleModel).active () () →
+2026-12-24T17:58:40.1767933Z     () ∈ @assignmentDomain Unit Unit Unit Unit Unit (fun x => Unit) (L01.AnchoredPremodel.base noRoleModel) () →
+2026-12-24T17:58:40.1768507Z       (L01.AnchoredPremodel.base noRoleModel).active () () ∧
+2026-12-24T17:58:40.1769110Z         () ∈ @assignmentDomain Unit Unit Unit Unit Unit (fun x => Unit) (L01.AnchoredPremodel.base noRoleModel) ()
+2026-12-24T17:58:40.1769871Z error: ././././DSDFormal/FormationL02.lean:412:57: unexpected token ':='; expected '}'
+2026-12-24T17:58:40.1770353Z error: ././././DSDFormal/FormationL02.lean:426:60: type mismatch
+2026-12-24T17:58:40.1770674Z   he
+2026-12-24T17:58:40.1770849Z has type
+2026-12-24T17:58:40.1771132Z   nontransModel.exprAnchor e x✝¹ = some x✝ : Prop
+2026-12-24T17:58:40.1771450Z but is expected to have type
+2026-12-24T17:58:40.1771771Z   nontransModel.exprAnchor H x✝¹ = some x✝ : Prop
+2026-12-24T17:58:40.1772141Z error: ././././DSDFormal/FormationL02.lean:432:60: type mismatch
+2026-12-24T17:58:40.1772461Z   he
+2026-12-24T17:58:40.1772894Z has type
+2026-12-24T17:58:40.1773184Z   nontransModel.cfgAnchor p x✝¹ = some x✝ : Prop
+2026-12-24T17:58:40.1773501Z but is expected to have type
+2026-12-24T17:58:40.1773821Z   nontransModel.exprAnchor e x✝¹ = some x✝ : Prop
+2026-12-24T17:58:40.1774260Z error: ././././DSDFormal/FormationL02.lean:437:4: unknown metavariable '?_uniq.19588'
+2026-12-24T17:58:40.1775009Z info: ././././DSDFormal/FormationL02.lean:419:0: PANIC at Lean.MetavarContext.getDecl Lean.MetavarContext:430:17: unknown metavariable
+2026-12-24T17:58:40.1896770Z error: ././././DSDFormal/FormationL02.lean:437:4: (kernel) declaration has metavariables 'DSDFormal.Formation.L02.nontransModel.eq_1'
+2026-12-24T17:58:40.1897483Z warning: ././././DSDFormal/FormationL02.lean:437:4: declaration uses 'sorry'
+2026-12-24T17:58:40.1898008Z error: ././././DSDFormal/FormationL02.lean:419:8: (kernel) application type mismatch
+2026-12-24T17:58:40.1898426Z   And.intro fun e he => he
+2026-12-24T17:58:40.1898662Z argument has type
+2026-12-24T17:58:40.1899012Z   ∀ (e : L01.Expr),
+2026-12-24T17:58:40.1899558Z     (L01.AnchoredPremodel.base nontransModel).exprDes e → (L01.AnchoredPremodel.base nontransModel).exprDes e
+2026-12-24T17:58:40.1900083Z but function has type
+2026-12-24T17:58:40.1900391Z   soundI (L01.AnchoredPremodel.base nontransModel) →
+2026-12-24T17:58:40.1901076Z     L01.primitiveII nontransModel ∧ L01.primitiveIII nontransModel ∧ soundV (L01.AnchoredPremodel.base nontransModel) →
+2026-12-24T17:58:40.1901706Z       soundI (L01.AnchoredPremodel.base nontransModel) ∧
+2026-12-24T17:58:40.1902065Z         L01.primitiveII nontransModel ∧
+2026-12-24T17:58:40.1902687Z           L01.primitiveIII nontransModel ∧ soundV (L01.AnchoredPremodel.base nontransModel)
+2026-12-24T17:58:40.1903604Z error: ././././DSDFormal/FormationL02.lean:440:28: invalid dotted identifier notation, expected type is not of the form (... → C ...) where C is a constant
+2026-12-24T17:58:40.1904231Z   ?m.20055
+2026-12-24T17:58:40.1904530Z error: ././././DSDFormal/FormationL02.lean:459:39: application type mismatch
+2026-12-24T17:58:40.1904942Z   negligibleStatus statusModel () () realSpec
+2026-12-24T17:58:40.1905219Z argument
+2026-12-24T17:58:40.1905398Z   realSpec
+2026-12-24T17:58:40.1905577Z has type
+2026-12-24T17:58:40.1905813Z   NegligibleSpec ℝ 0 : Type
+2026-12-24T17:58:40.1906076Z but is expected to have type
+2026-12-24T17:58:40.1906395Z   NegligibleSpec ℝ (statusModel.zero ()) : Type
+2026-12-24T17:58:40.1906801Z error: ././././DSDFormal/FormationL02.lean:460:66: application type mismatch
+2026-12-24T17:58:40.1907199Z   ⟨True.intro, rfl⟩
+2026-12-24T17:58:40.1907402Z argument
+2026-12-24T17:58:40.1907580Z   rfl
+2026-12-24T17:58:40.1907759Z has type
+2026-12-24T17:58:40.1907947Z   ?m.24939 = ?m.24939 : Prop
+2026-12-24T17:58:40.1908185Z but is expected to have type
+2026-12-24T17:58:40.1908614Z   statusModel.base.assignment () AssignmentItem.zeroItem = some (statusModel.zero ()) : Prop
+2026-12-24T17:58:40.1909217Z error: ././././DSDFormal/FormationL02.lean:469:4: (kernel) application type mismatch
+2026-12-24T17:58:40.1909628Z   And.intro True.intro
+2026-12-24T17:58:40.1909846Z argument has type
+2026-12-24T17:58:40.1910045Z   True
+2026-12-24T17:58:40.1910235Z but function has type
+2026-12-24T17:58:40.1910502Z   (L01.AnchoredPremodel.base threeRoleModel).active
+2026-12-24T17:58:40.1911050Z       { config := (), material := (), kind := (), value := (), role := r }.config
+2026-12-24T17:58:40.1911553Z       { config := (), material := (), kind := (), value := (), role := r }.material →
+2026-12-24T17:58:40.1911982Z     (L01.AnchoredPremodel.base threeRoleModel).assignment
+2026-12-24T17:58:40.1912397Z             { config := (), material := (), kind := (), value := (), role := r }.kind
+2026-12-24T17:58:40.1913001Z             { config := (), material := (), kind := (), value := (), role := r }.material =
+2026-12-24T17:58:40.1913518Z           some { config := (), material := (), kind := (), value := (), role := r }.value ∧
+2026-12-24T17:58:40.1913944Z         (L01.AnchoredPremodel.base threeRoleModel).role
+2026-12-24T17:58:40.1914340Z           { config := (), material := (), kind := (), value := (), role := r }.config
+2026-12-24T17:58:40.1914787Z           { config := (), material := (), kind := (), value := (), role := r }.material
+2026-12-24T17:58:40.1915371Z           { config := (), material := (), kind := (), value := (), role := r }.kind
+2026-12-24T17:58:40.1915850Z           { config := (), material := (), kind := (), value := (), role := r }.role →
+2026-12-24T17:58:40.1916266Z       (L01.AnchoredPremodel.base threeRoleModel).active
+2026-12-24T17:58:40.1916658Z           { config := (), material := (), kind := (), value := (), role := r }.config
+2026-12-24T17:58:40.1917141Z           { config := (), material := (), kind := (), value := (), role := r }.material ∧
+2026-12-24T17:58:40.1917578Z         (L01.AnchoredPremodel.base threeRoleModel).assignment
+2026-12-24T17:58:40.1917994Z               { config := (), material := (), kind := (), value := (), role := r }.kind
+2026-12-24T17:58:40.1918457Z               { config := (), material := (), kind := (), value := (), role := r }.material =
+2026-12-24T17:58:40.1918971Z             some { config := (), material := (), kind := (), value := (), role := r }.value ∧
+2026-12-24T17:58:40.1919488Z           (L01.AnchoredPremodel.base threeRoleModel).role
+2026-12-24T17:58:40.1920202Z             { config := (), material := (), kind := (), value := (), role := r }.config
+2026-12-24T17:58:40.1920976Z             { config := (), material := (), kind := (), value := (), role := r }.material
+2026-12-24T17:58:40.1921433Z             { config := (), material := (), kind := (), value := (), role := r }.kind
+2026-12-24T17:58:40.1921867Z             { config := (), material := (), kind := (), value := (), role := r }.role
+2026-12-24T17:58:40.1922229Z error: Lean exited with code 1
+2026-12-24T17:58:40.2743595Z error: build failed

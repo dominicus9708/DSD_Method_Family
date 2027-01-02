@@ -1,0 +1,261 @@
+{
+  "aggregate_sha256": "3446893c29d44e7f3766e83b3092f19a9ae0b70cf8b88645d42ada7f08c7dce6",
+  "clauses": [
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 37462,
+      "module": "VP12Clause00",
+      "name": "record_labels",
+      "parts": 11,
+      "pure_ast_sha256": "2a65fc2965e9794dc36b963b3e2e03a35c51035984a87942bc00c67f84a92892",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_record_labels",
+      "source_bytes": 95677,
+      "source_sha256": "189449193f54b83e34274041651f68f1aa507b96cf3572e8c3f284536f222a32"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 7040,
+      "module": "VP12Clause01",
+      "name": "empty_signature_and_negligible",
+      "parts": 1,
+      "pure_ast_sha256": "107fb7edddc678a80d7d2248c7582267ed8ea8770abdc6168d9f2ab9e6993716",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_empty_signature_and_negligible",
+      "source_bytes": 8677,
+      "source_sha256": "0436e34dff745ceff6cffa198721f62989a4bdfdd9484a0bb31c448600cd1724"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 96,
+      "module": "VP12Clause02",
+      "name": "I",
+      "parts": 1,
+      "pure_ast_sha256": "7400f46b81d0a352e397f6bc7a4492c3d71ad1f8e378b27394742bc2cee33e60",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_I",
+      "source_bytes": 421,
+      "source_sha256": "db87bdf3a5503349f2892afb760f6136322ae2cfcde895fc3ca57de10d38e62e"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 6649,
+      "module": "VP12Clause03",
+      "name": "II",
+      "parts": 1,
+      "pure_ast_sha256": "d3ff94c67e40b5211b7837dfff74631a5c3a6a185b72e9529253c64bd41f62d8",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_II",
+      "source_bytes": 8633,
+      "source_sha256": "c7094f9cace5fe973368f6d26122f6b2bbb721b4b4b02495b4ca695c1a15f3ad"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 6058,
+      "module": "VP12Clause04",
+      "name": "III",
+      "parts": 1,
+      "pure_ast_sha256": "b497e45682a0cbbf86f1ed7fbb97db1310e68c4b47a66740bd851bfa711e75d7",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_III",
+      "source_bytes": 7755,
+      "source_sha256": "f98dad980802a68fabc81bdafe2c1a924573d8bbf01ee0cee90fd1d9730d0a1a"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 3718,
+      "module": "VP12Clause05",
+      "name": "V",
+      "parts": 1,
+      "pure_ast_sha256": "f4761055f18460f9f6f4846e2f5a52550e38bc0259990359feed255c8c782992",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_V",
+      "source_bytes": 4824,
+      "source_sha256": "b12cae2968f95f40c2db2fbb1740b4721c84b78545595d59cb55931c07b5521a"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 5588,
+      "module": "VP12Clause06",
+      "name": "IV",
+      "parts": 4,
+      "pure_ast_sha256": "d5e0f756da46f3cc9a6fcf9af5962b440fda6007d1439166f2bb4ccc9f8d1150",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_IV",
+      "source_bytes": 15494,
+      "source_sha256": "fc72b8edecaf5fa69cd5f8fb69d487e4ececbf302e0a058e1a945f48868e3184"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 6156,
+      "module": "VP12Clause07",
+      "name": "local_graph_restriction",
+      "parts": 1,
+      "pure_ast_sha256": "9c94b680bf30bbb04f63753f82fc21061e0920d6b94fca2ffc735c9f51e6fe8c",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_local_graph_restriction",
+      "source_bytes": 7905,
+      "source_sha256": "4c6f43933e56475148b4ad39e5a1f412a9e63d7d7421b74b9e2d763aa5e06e40"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 24436,
+      "module": "VP12Clause08",
+      "name": "VI",
+      "parts": 3,
+      "pure_ast_sha256": "e00a0600e7b7cdbe4b704b86e70996e374182e96d564f0d319d049a23a481ec8",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_VI",
+      "source_bytes": 36986,
+      "source_sha256": "2c3e0d280acb652d3f95c9b3f800625fc755f857e10f425b2308229544363135"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 2292,
+      "module": "VP12Clause09",
+      "name": "VII_singleton_case",
+      "parts": 1,
+      "pure_ast_sha256": "795850fd27875fe4a781930aadcaebccf2eed48aa74ff17f5c3f6a7080d437bc",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_VII_singleton_case",
+      "source_bytes": 3040,
+      "source_sha256": "443bd330fe78e9ec463dc6cf2afabd05b00a74a921f6c827b934051d2f95ccf8"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 7558,
+      "module": "VP12Clause10",
+      "name": "field_types",
+      "parts": 3,
+      "pure_ast_sha256": "88db8c08894a32472f1b0c9ac5738450aa3bd1b2b789115598f8e3c79af97377",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_field_types",
+      "source_bytes": 20282,
+      "source_sha256": "bf3510cdf3742ae1a90905ba3917efe73831824ac5bcb4b8fff96a9ffd9a3a0e"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 8487,
+      "module": "VP12Clause11",
+      "name": "field_laws",
+      "parts": 43,
+      "pure_ast_sha256": "51d9e0668c58d9e2778fcba2923b8c89c1008fa17e6acb9709dfcf26354fa35e",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_field_laws",
+      "source_bytes": 382779,
+      "source_sha256": "8fa8628d07705cd76cce6e52beba48064f9dd2b95cd1711a9806f4f054cf08ce"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 5467,
+      "module": "VP12Clause12",
+      "name": "module_types",
+      "parts": 3,
+      "pure_ast_sha256": "cc7bdd4b8f892a20de4f44e523f14aede51d9e6c56f90bd0cd7b3915b5062b9b",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_module_types",
+      "source_bytes": 17929,
+      "source_sha256": "35533b13f6bf224f546427226dadce8b9c82ac168b3170573b1febc672e97c99"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 8503,
+      "module": "VP12Clause13",
+      "name": "module_laws",
+      "parts": 15,
+      "pure_ast_sha256": "ff6580968fe79b66ec5d24c8bcacad79b173513e7b23e3db6b978d446eac0653",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_module_laws",
+      "source_bytes": 130380,
+      "source_sha256": "fd878fdf72e7457ed8555e74ac2d6d6f1e96834c227fe370cdc0e52adf996929"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 6359,
+      "module": "VP12Clause14",
+      "name": "base_and_predicate_types",
+      "parts": 1,
+      "pure_ast_sha256": "c78289310815d0b5dd20e4a6356968c58568bb7741661e6274b1b7fda1918274",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_base_and_predicate_types",
+      "source_bytes": 7805,
+      "source_sha256": "9c12581a3ad0675afa0b424ac0cc954cdb3be9ec15e2d9ae00f89785b8bc6c8b"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 4604,
+      "module": "VP12Clause15",
+      "name": "pointed_values",
+      "parts": 2,
+      "pure_ast_sha256": "c28312081683a7dc899c0a9925906e5c900d3199e889b954201d89d60374ed58",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_pointed_values",
+      "source_bytes": 11983,
+      "source_sha256": "d6f880e29ba2ea1309ba2ad13071bd16072eee1c3077f927d1b2e3899c4ed0a9"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 5871,
+      "module": "VP12Clause16",
+      "name": "material_and_active_maps",
+      "parts": 1,
+      "pure_ast_sha256": "f48601e5b62768fc7a1e3b2fb87c7868a8422df42f3fca3acd9a5e562b8bff2e",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_material_and_active_maps",
+      "source_bytes": 7370,
+      "source_sha256": "1054d617b0673463af3846a693e3bf72ea4d0270cbba412ee906086c71546a64"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 5566,
+      "module": "VP12Clause17",
+      "name": "anchor_maps",
+      "parts": 4,
+      "pure_ast_sha256": "2451d0697c1cf567a4f927a7bd84529027f2a87403f8c35042743d393ab563de",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_anchor_maps",
+      "source_bytes": 26479,
+      "source_sha256": "c6b05ea3248e77fb3d2db91655f33b17e4bdd69391ba9e05c02430254308d370"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 6458,
+      "module": "VP12Clause18",
+      "name": "assignment_map_types",
+      "parts": 4,
+      "pure_ast_sha256": "faaf7b6fed3010551465e7847d06b081ff1fcde8e06074c02cc40792f5383c3e",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_assignment_map_types",
+      "source_bytes": 25723,
+      "source_sha256": "1822e2c378c6a11b7909312d39c8e39d30ee7b6bd1a84631d1e5ceb3c4baef8f"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 9010,
+      "module": "VP12Clause19",
+      "name": "local_domain_graph_types",
+      "parts": 4,
+      "pure_ast_sha256": "38121c5fe5dd6a07479077319345feb149f3a9a9d19553b654a4b4be841f5953",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_local_domain_graph_types",
+      "source_bytes": 33437,
+      "source_sha256": "46234db5bcab8b2ffae275a07ecebb70425e7c4c1962adc9a843403a4905cfdc"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 5681,
+      "module": "VP12Clause20",
+      "name": "term_and_composite_types",
+      "parts": 1,
+      "pure_ast_sha256": "6a8e878c9a4d47d80b16d23fbe8646837245c2c0540a96b85f54d06b37afa7b2",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_term_and_composite_types",
+      "source_bytes": 7240,
+      "source_sha256": "072c4701613977045ca1727065fe18b713938b1bee275929b3ee3a1ddc1b4f62"
+    },
+    {
+      "actual_source_roundtrip": true,
+      "max_leaf_ast_bytes": 4614,
+      "module": "VP12Clause21",
+      "name": "singleton_profile",
+      "parts": 1,
+      "pure_ast_sha256": "92ff98a207d5a72c19233a6ac4b35266a131d60fdb8d09ca630a437c8acfc9b7",
+      "root_theorem": "DSDFormal.VP12Concrete.eval_clause_singleton_profile",
+      "source_bytes": 5761,
+      "source_sha256": "ae4689893bb55eca9850d8be46f74e89bea4702a6d171b1e408d9a8ae572681f"
+    }
+  ],
+  "compact_bytes": 912412,
+  "count": 22,
+  "negative_controls": 5,
+  "nodes": 333,
+  "nodes_sha256": "6042266641e46735e21ebe38469061c445dfce97efbd1f9f0de2d59db1151c1a",
+  "pins": {
+    "contract": "a79a2949fffbbf01deb3411397eb72822799b286fa02b6266fc0b91d4c6c4d7f",
+    "sentence": "da4599635e1da1dfeb56df7d9f1ded59a22611ed0a50b148795014786ca97fa0",
+    "witness": "e9c6a2836dd86a58499b874aed9ab7a2256f17a6a22fff0706cc3f5bd1754a1a"
+  },
+  "references": 2017,
+  "split_limit_bytes": 8000,
+  "status": "COMPACT_GENERATION_ROUNDTRIP_PASS_NOT_KERNEL",
+  "unbounded_clause_sha256": "20c2132c9b359fad808de69d85ef6756006347f022fcbfec0cb48c3e012e2767"
+}

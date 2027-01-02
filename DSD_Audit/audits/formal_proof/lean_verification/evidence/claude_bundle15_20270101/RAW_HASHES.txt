@@ -1,0 +1,2 @@
+0234d906ee82de36a3f8e96e8c59c0708ee8a3ecd06093a028b9878cacd5bbf2  /home/claude/snap/DSDMetaTypeSnapshot.lean
+1cf45cc60e46820040a0595927144d5fc6ec750f32c511e2d2c5ad1955321eba  /home/claude/snap/types1.log

@@ -1,0 +1,159 @@
+{
+  "projected": [
+    {
+      "field": "expr",
+      "label_node": 136,
+      "value_node": 33
+    },
+    {
+      "field": "material",
+      "label_node": 96,
+      "value_node": 23
+    },
+    {
+      "field": "config",
+      "label_node": 147,
+      "value_node": 49
+    },
+    {
+      "field": "kinds",
+      "label_node": 157,
+      "value_node": 65
+    },
+    {
+      "field": "roles",
+      "label_node": 162,
+      "value_node": 78
+    },
+    {
+      "field": "support",
+      "label_node": 70,
+      "value_node": 8
+    },
+    {
+      "field": "expr_adm",
+      "label_node": 212,
+      "value_node": 33
+    },
+    {
+      "field": "expr_des",
+      "label_node": 216,
+      "value_node": 33
+    },
+    {
+      "field": "restriction",
+      "label_node": 220,
+      "value_node": 68
+    },
+    {
+      "field": "realization",
+      "label_node": 224,
+      "value_node": 81
+    },
+    {
+      "field": "cfg_adm",
+      "label_node": 228,
+      "value_node": 49
+    },
+    {
+      "field": "coherent",
+      "label_node": 232,
+      "value_node": 49
+    },
+    {
+      "field": "boundary",
+      "label_node": 236,
+      "value_node": 49
+    },
+    {
+      "field": "matdata",
+      "label_node": 196,
+      "value_node": 69
+    },
+    {
+      "field": "active",
+      "label_node": 200,
+      "value_node": 82
+    },
+    {
+      "field": "expr_anchors",
+      "label_node": 204,
+      "value_node": 91
+    },
+    {
+      "field": "cfg_anchors",
+      "label_node": 208,
+      "value_node": 93
+    },
+    {
+      "field": "value_spaces",
+      "label_node": 167,
+      "value_node": 134
+    },
+    {
+      "field": "value_zero",
+      "label_node": 173,
+      "value_node": 118
+    },
+    {
+      "field": "assign_domains",
+      "label_node": 240,
+      "value_node": 95
+    },
+    {
+      "field": "assign_maps",
+      "label_node": 244,
+      "value_node": 153
+    },
+    {
+      "field": "role",
+      "label_node": 248,
+      "value_node": 152
+    }
+  ],
+  "projected_count": 22,
+  "remaining": [
+    "zero",
+    "field",
+    "one",
+    "neg",
+    "add",
+    "mul",
+    "inv",
+    "base",
+    "sig",
+    "material_rel",
+    "material_ann",
+    "negligible_kinds",
+    "sizes",
+    "thresholds",
+    "psi",
+    "active_star",
+    "desc",
+    "cfg_class",
+    "active_union",
+    "assign_graphs",
+    "local_domains",
+    "local_graphs",
+    "universe",
+    "channel_pred",
+    "channels",
+    "W",
+    "W_zero",
+    "W_add",
+    "W_neg",
+    "scalar",
+    "term",
+    "families",
+    "composite"
+  ],
+  "remaining_count": 33,
+  "scope": "Only operational primitive projection; material signature/interpretation, eligible sizes, field algebra, derived raw closure labels, finite families, term space and actual VP17 specialization not discharged.",
+  "source_sha256": {
+    "audit": "51c3e108c48c2c6e2c7fba8117d6e2ffb9d906f47cb2cdb86b4b9bd8062a1ae1",
+    "core": "043461fc430a43503eea1acf716b7acf81006a0904e0ccd3371dc94b40fed193",
+    "record": "6dfeeec3d2476baf328e40ae404482a54f3caad915b014d5aa33e576f9762088"
+  },
+  "status": "TEXTUAL_PROJECTION_MATCH_NOT_KERNEL_INSTANTIATION",
+  "tuple4_textual_definition_match": true
+}

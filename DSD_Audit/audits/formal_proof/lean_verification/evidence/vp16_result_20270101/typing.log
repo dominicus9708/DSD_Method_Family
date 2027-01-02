@@ -1,0 +1,2 @@
+'DSDFormal.VP16Typing.singleton_total' does not depend on any axioms
+'DSDFormal.VP16Typing.pinned_typed_interfaces' depends on axioms: [propext, Quot.sound]

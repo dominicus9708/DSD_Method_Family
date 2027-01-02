@@ -1,0 +1,42 @@
+{
+  "artifact_id": 18360626486,
+  "artifact_sha256": "79bf3b15cd37d863a7875e1c9354985e2f0b8461ac197d9a505e79012ab24b92",
+  "checker_synthetic_negative_controls_rejected": 18,
+  "clause00_independent_replay": "BLOCKED_BY_MEMORY",
+  "first_attempt": {
+    "artifact_id": 18360108853,
+    "artifact_sha256": "790609c33713d3847368381abaa598ee599eb09d1121305888363595bab4c3d5",
+    "generic_roots_passed": 10,
+    "job_id": 164234159207,
+    "pinned_pass": false,
+    "repair": "anonymous binder instead of unused c; no theorem statement change",
+    "run_id": 53039186032,
+    "status": "FAILED_STRICT_UNUSED_LAMBDA_BINDER"
+  },
+  "generic_roots": 10,
+  "independently_confirmed_previous_101_unchanged": true,
+  "job_id": 164235501722,
+  "least_inductive_omega_link": "OPEN",
+  "new_19_independent_claude_replay": "OPEN",
+  "new_roots": 19,
+  "official_535_unchanged": true,
+  "pinned_roots": 9,
+  "previous_vp13_roots_replayed_exactly": 44,
+  "raw_artifact_files_sha256": {
+    "SOURCE_DECODE_RESULT.json": "1edec695f772f955561ff77d668e2387846200d6b59f5746add6fc3aef97a9d3",
+    "checker_controls.log": "b2d66439dc18132f4372dd1ba0b2ea182ff9602263402b9803dbd26252600d62",
+    "generic.log": "15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a",
+    "pinned.log": "5ce5873824d243ecdd9e3dfb5653633b69cd74dd9cdc53d7a09f80329dca3845",
+    "transport_generic.log": "f106db9603e7f0730348dbebedd32c742377c8015c8683ed82fb07be1ec636e5",
+    "transport_pinned.log": "a303979d8c968097c4ebdadd217ff5a4439a6f5396bd67e1adc3e0ad7330fdc9",
+    "vp14-transport.zip": "79bf3b15cd37d863a7875e1c9354985e2f0b8461ac197d9a505e79012ab24b92"
+  },
+  "run_id": 53039590909,
+  "scope": "Actual internal zero/singleton graph bijections conditional on ambient Pairing and supplied inductive omega; exact family enumeration and term-graph constrained sum in fixed singleton witness. hf is explicit exact powerset assumption seen in prior VP12 family bridge. No full typed model, general family theorem, or syntactic ZFC derivation.",
+  "standard_dependencies_only": true,
+  "status": "VP14_INTERNAL_FAMILY_AND_EXACT_COMPOSITE_KERNEL_PASS",
+  "strict_warning_as_error": true,
+  "syntactic_ZFC_derivation": "OPEN",
+  "tested_commit": "44c4f86b4d92946eff8ac13de430d1e67951cef2",
+  "typed_GF2_zero_module_and_full_formation_assembly": "OPEN"
+}

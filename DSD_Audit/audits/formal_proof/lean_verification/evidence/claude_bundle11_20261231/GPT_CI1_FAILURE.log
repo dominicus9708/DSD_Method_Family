@@ -1,0 +1,5 @@
+2026-12-31T02:55:11.5260501Z VP12FamilyBridge.lean:45:27: error: tactic 'subst' failed, invalid equality proof, it is not of the form (x = t) or (t = x)
+2026-12-31T02:55:11.5264289Z   k = idx171 ∨ k ∈ []
+2026-12-31T02:55:11.5278134Z h✝ : k = idx171 ∨ k ∈ []
+2026-12-31T03:00:37.5754162Z ##[error]Process completed with exit code 143.
+2026-12-31T03:00:37.5942882Z ##[error]The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.

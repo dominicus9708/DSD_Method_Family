@@ -1,0 +1,26 @@
+# Claude independent replay of memory-heavy DSD VP12 Lean modules on the author's PC runner.
+# Isolated orphan branch; touches nothing else in this repository.
+# Reads public DSD_Method_Family at a pinned commit; no secrets used; no artifacts uploaded.
+name: Claude DSD Lean PC replay (isolated)
+on:
+  push:
+    branches: ['claude/dsd-lean-pc-replay-20270101']
+permissions:
+  contents: read
+concurrency:
+  group: claude-dsd-lean-pc-replay
+  cancel-in-progress: false
+jobs:
+  replay:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 240
+    env:
+      DSD_COMMIT: 5a5a453318d202b60bd8453f787bd99f56a4dc92
+      LEAN_VER: '4.19.0'
+    steps:
+      - uses: actions/checkout@v4
+      # Same pattern as this repository's build.yml: cmd shell, Windows PowerShell 5.1 with
+      # -ExecutionPolicy Bypass for this process only; no change to PC or runner policy.
+      - name: Replay (prepare, fetch, verify, compile, cleanup in one process)
+        shell: cmd
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File dsd_pc_replay\run.ps1

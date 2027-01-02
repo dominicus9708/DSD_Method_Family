@@ -1,0 +1,10 @@
+VP16Typing.lean:64:23: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+VP16Typing.lean:67:31: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+VP16Typing.lean:73:26: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+VP16Typing.lean:76:30: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'DSDFormal.VP16Typing.singleton_total' does not depend on any axioms
+'DSDFormal.VP16Typing.pinned_typed_interfaces' depends on axioms: [propext, Quot.sound]

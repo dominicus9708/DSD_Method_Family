@@ -1,0 +1,12 @@
+'DSDFormal.VP18Material.induced_relation_iff' does not depend on any axioms
+'DSDFormal.VP18Material.induced_annotation_eq' does not depend on any axioms
+'DSDFormal.VP18Material.retained_relation_iff' does not depend on any axioms
+'DSDFormal.VP18Material.retained_annotation_eq' does not depend on any axioms
+'DSDFormal.VP18Material.lift_tuple_chain' depends on axioms: [Quot.sound]
+'DSDFormal.VP18Material.exposed_boundary_inherited' does not depend on any axioms
+'DSDFormal.VP18Material.retained_relation_chain' does not depend on any axioms
+'DSDFormal.VP18Material.retained_annotation_chain' does not depend on any axioms
+'DSDFormal.VP18Material.anchor_graph_domain' does not depend on any axioms
+'DSDFormal.VP18Material.anchor_restriction_forces_subset' does not depend on any axioms
+'DSDFormal.VP18Material.restrict_graph_chain' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP18Material.anchor_restriction_chain' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,38 @@
+{
+  "b1_hosted_byte_matches": 6,
+  "b2_hosted_byte_matches": 6,
+  "b2_original_failed_core_log_byte_match": true,
+  "bundle19_uploaded_repeat": {
+    "already_archived_commit": "048595299ad0a1e48c468f912cef9207a524f71a",
+    "both_remote_bytes_match": true,
+    "no_duplicate_storage": true,
+    "review_sha256": "77ed0ef11c8d368650fc2f5034768bb35b15792a6eed6cc7e555d59b215a2d73",
+    "zip_sha256": "5e8b61acd8483392edf3cc4c57f315139099350df073dec1eb97a2275d85929b"
+  },
+  "claude_backup_commit": "5b1f6c13bea696e225edc68ff56694adea41cb2a",
+  "claude_backup_path": "DSD_Audit/audits/formal_proof/lean_verification/evidence/claude_bundles/b20_vp18b1_replay_vp18b2_prelim_20270102",
+  "manifest_payloads_verified": 16,
+  "payload_sha256": {
+    "CLAUDE_VP18B1_REPLAY_REVIEW.md": "cda4440d7ff99ead181d225602bd2f1b7afa0f7139bb774be4331fd1dace2479",
+    "REPLAY_COMMANDS.txt": "8cba04b8f31a508f0117d31c337bab78d499bb3b6ec0e46f803b1625239c0d52",
+    "replay/FIELD_SHAPE_REVIEW.json": "24ef94f376b5fab0125bd99cd7c5c9204c6b5fe148e65ae521d8476518ce8ed0",
+    "replay/GRAPH_DIFFERENTIAL.json": "b4f49086f26ae0d75c0b65ec4f57c815fbc78efb07414148734aec533ea77d8b",
+    "replay/GRAPH_REPLAY.json": "b4f49086f26ae0d75c0b65ec4f57c815fbc78efb07414148734aec533ea77d8b",
+    "replay/checker_controls.log": "f2d368be22ccb1349ef6ff787af27d93c4115c67f96d7468f22865dfb6f3ad41",
+    "replay/generic.log": "15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a",
+    "replay/graph.log": "833934b7d80f20e8af522947db277c250151be989a990f75fd58b08d17d90885",
+    "vp18b2_prelim/CORE_DIFFERENTIAL.json": "1171e30f0cec1065380d5ffc035537b1e4698fa562f4b94aac93600050838fb2",
+    "vp18b2_prelim/CORE_REPLAY.json": "1171e30f0cec1065380d5ffc035537b1e4698fa562f4b94aac93600050838fb2",
+    "vp18b2_prelim/PROJECTION_AUDIT.json": "a307624a96a7052235bc069e9443f390a173596e80660c01f22a2435f30e66d8",
+    "vp18b2_prelim/VP18BCore_fix.patch": "1ce1e3346401b4e7b8b72a698aa6e588a9fb6f31a8bd37e9d3db068edbf128c8",
+    "vp18b2_prelim/checker_controls.log": "eadf198183c0cc9089632cd3c78914a3040688dea04f01d6ef473c095931db2a",
+    "vp18b2_prelim/core.log": "5434c2f6a417358f02ae8c295349692c8198d91cd755c966b6ce5ac2f5aa7df6",
+    "vp18b2_prelim/core_orig.log": "620bc0fbb121955293621c9c2a2b9fef721c7c15bab615bdf5161c5c13f86dfc",
+    "vp18b2_prelim/option.log": "50dcec2e945b5e24c6d7477e06555d07cea66909c1c310272cfa89accdbd7dc9"
+  },
+  "remote_tree_blobs_verified": 18,
+  "scope": "Directly retrieved original from Claude backup branch, not repeated kernel execution. B2 formal semantic review pending. No promotion or manuscript changes. No need to duplicate ZIP across branches.",
+  "status": "BUNDLE20_INTAKE_VERIFIED_VP18B1_CROSS_REPLAY_MATCH_VP18B2_PRELIMINARY_REPLAY_MATCH_SEMANTIC_REVIEW_PENDING",
+  "zip_git_blob_sha": "02a7d4d48c0d7f3c9047102215282784f50ce45b",
+  "zip_sha256": "86ae51e1a55796fdffe3c63b2a38954c6ce1d8715536690142df788b0edbd12b"
+}

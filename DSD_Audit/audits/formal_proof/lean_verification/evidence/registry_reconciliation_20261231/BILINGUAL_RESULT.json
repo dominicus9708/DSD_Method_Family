@@ -1,0 +1,78 @@
+{
+  "baseline": {
+    "blocks": 149,
+    "citation_count": 3,
+    "display_en": 179,
+    "display_kr": 179,
+    "inline_en": 647,
+    "inline_kr": 647,
+    "inline_reviewed_exceptions": [
+      {
+        "EN_line": 1345,
+        "KR_line": 1374,
+        "block": 109,
+        "why": "index 0 printed in Korean prose"
+      },
+      {
+        "EN_line": 1609,
+        "KR_line": 1643,
+        "block": 136,
+        "why": "basis vector name explicitly repeated in Korean"
+      }
+    ],
+    "label_count": 14,
+    "numbered_environments": 76,
+    "numbered_statement_math_checks": 76,
+    "proof_environments": 33,
+    "unreviewed_math_differences": []
+  },
+  "candidate": {
+    "blocks": 149,
+    "citation_count": 3,
+    "display_en": 180,
+    "display_kr": 180,
+    "inline_en": 648,
+    "inline_kr": 648,
+    "inline_reviewed_exceptions": [
+      {
+        "EN_line": 1353,
+        "KR_line": 1382,
+        "block": 109,
+        "why": "index 0 printed in Korean prose"
+      },
+      {
+        "EN_line": 1617,
+        "KR_line": 1651,
+        "block": 136,
+        "why": "basis vector name explicitly repeated in Korean"
+      }
+    ],
+    "label_count": 14,
+    "numbered_environments": 76,
+    "numbered_statement_math_checks": 76,
+    "proof_environments": 33,
+    "unreviewed_math_differences": []
+  },
+  "hashes": {
+    "EN": {
+      "candidate": "ac4943ee35382ecaa679cb3c3b53097eed656a602ce1a9cef83607c3d5abb17b",
+      "v2": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7"
+    },
+    "KR": {
+      "candidate": "10252aa5a02ae04e6a6afa08f8c167b881de5407f866e60dce44c93d982e94a0",
+      "v2": "0d1e71bf16b16b71c0c78af10af11847733d4e68034e677c3e596b2009641da3"
+    }
+  },
+  "proof_only_replacement": {
+    "EN": {
+      "old_end_line": 983,
+      "old_start_line": 978
+    },
+    "KR": {
+      "old_end_line": 1003,
+      "old_start_line": 998
+    }
+  },
+  "scope": "Reviewed display punctuation normalization and inline reordering/2 explicit differences. Not proof of prose translation equivalence, general LaTeX parser, compilation, or semantic correctness. V2 and candidate input files are not modified.",
+  "status": "PASS_BOUNDED_STRUCTURAL_MATH_REGRESSION"
+}

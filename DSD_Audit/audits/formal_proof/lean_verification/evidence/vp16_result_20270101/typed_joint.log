@@ -1,0 +1,2 @@
+'DSDFormal.VP16TypedJoint.pinned_algebra_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP16TypedJoint.joint_typed_stage_record' depends on axioms: [propext, Classical.choice, Quot.sound]

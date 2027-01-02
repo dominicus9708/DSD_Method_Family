@@ -1,0 +1,25 @@
+VP18Examples.lean:16:15: error: failed to synthesize
+  OfNat (Fin (sampleSignature.relArity x✝)) 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  Fin (sampleSignature.relArity x✝)
+due to the absence of the instance above
+
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+VP18Examples.lean:16:29: error: failed to synthesize
+  OfNat (Fin (sampleSignature.relArity x✝)) 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  Fin (sampleSignature.relArity x✝)
+due to the absence of the instance above
+
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+VP18Examples.lean:17:15: error: failed to synthesize
+  OfNat (Fin (sampleSignature.annArity x✝)) 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  Fin (sampleSignature.annArity x✝)
+due to the absence of the instance above
+
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+VP18Examples.lean:26:8: error: declaration uses 'sorry'
+'DSDFormal.VP18Examples.nonvacuous_material' depends on axioms: [sorryAx]
+'DSDFormal.VP18Examples.retained_annotation_mutation_detected' depends on axioms: [sorryAx]
+'DSDFormal.VP18Examples.all_three_statuses_inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]

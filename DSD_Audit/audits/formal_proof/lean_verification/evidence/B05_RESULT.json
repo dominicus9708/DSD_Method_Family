@@ -1,0 +1,73 @@
+{
+  "date_kst": "2026-12-27",
+  "obligation": "B05.1",
+  "status": "KERNEL_CHECKED_FRAGMENT",
+  "claude_review": "PENDING",
+  "paper_source_sha256": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7",
+  "tested_commit": "0ea39b905afc9e428f73714e0b0bf9e2a3834831",
+  "source_sha256": "e0c50c107293af2ed044cf59ea417d003de748a54f5bbe546b596e9c9dfe25d1",
+  "first_attempt": {
+    "commit": "6d19ca3be9967ad691b198eff4b99c1332d7f918",
+    "push_run": 52082160346,
+    "job": 161041262036,
+    "result": "failure",
+    "errors": "Two dependent StageZero transport type mismatches in early_term_irrelevant; three unused-section-variable warnings. No statement or hypothesis changes.",
+    "log_excerpt": "B05_6d19ca3b_failure_excerpt.log"
+  },
+  "CI": [
+    {
+      "event": "push",
+      "run": 52082662316,
+      "job": 161042849271,
+      "conclusion": "success"
+    },
+    {
+      "event": "pull_request",
+      "run": 52082668248,
+      "job": 161042868190,
+      "conclusion": "success"
+    }
+  ],
+  "warning_as_error_modules": 11,
+  "audit_warning_as_error": true,
+  "b05_warnings": 0,
+  "prior_count": 208,
+  "new_count": 14,
+  "total_registered_reports": 222,
+  "exact_old_prefix": true,
+  "new_names_match_preregistration": true,
+  "identical_extracted_dependency_reports": true,
+  "report_sha256": "c9a93e34e2e13237a8551e738bcf3aa843588e5ae170e9e0ba8f7007fb724931",
+  "nonstandard_dependency_count": 0,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_declarations": [
+    "DSDFormal.Formation.B05.stage_zero_iff",
+    "DSDFormal.Formation.B05.nested",
+    "DSDFormal.Formation.B05.early_term_irrelevant",
+    "DSDFormal.Formation.B05.coordinates_of_requirements",
+    "DSDFormal.Formation.B05.stage_zero_of_strict",
+    "DSDFormal.Formation.B05.stage_four_of_strict",
+    "DSDFormal.Formation.B05.stage_five_of_strict",
+    "DSDFormal.Formation.B05.stage_seven_iff_strict",
+    "DSDFormal.Formation.B05.strict_nonempty_iff",
+    "DSDFormal.Formation.B05.final_empty_iff_not_strict",
+    "DSDFormal.Formation.B05.first_branch_exists_unique",
+    "DSDFormal.Formation.B05.branch_excludes_strict",
+    "DSDFormal.Formation.B05.branch_exists_iff_not_strict",
+    "DSDFormal.Formation.B05.branch_zero_iff"
+  ],
+  "scope": "typed common-base/field fragment; actual stages, early arbitrary J, nestedness, strict endpoint and first branch. Not full paper theorem count, full descriptor/ZFC encoding, symmetry or invariance, general I3=I4 or B03 witnesses.",
+  "next": {
+    "B03": "Claude",
+    "B04": "Claude",
+    "B05_2": "GPT after B04 inverse/compose",
+    "B06": "Claude; stable B05.1 interface can now be used",
+    "cross_review": "Claude independent Lean replay + row-level source fidelity"
+  },
+  "V2_changed": false,
+  "main_changed": false
+}

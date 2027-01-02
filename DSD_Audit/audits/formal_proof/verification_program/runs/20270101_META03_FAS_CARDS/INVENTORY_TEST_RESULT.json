@@ -1,0 +1,25 @@
+{
+  "count": 76,
+  "negative_controls": [
+    {
+      "language": "EN",
+      "new": "\\Longrightarrow",
+      "old": "\\Longleftrightarrow",
+      "outcome": "REJECTED_BY_SOURCE_HASH"
+    },
+    {
+      "language": "EN",
+      "new": "\\begin{lemma}",
+      "old": "\\begin{theorem}",
+      "outcome": "REJECTED_BY_SOURCE_HASH"
+    },
+    {
+      "language": "KR",
+      "new": "\\mathbf",
+      "old": "\\mathcal",
+      "outcome": "REJECTED_BY_SOURCE_HASH"
+    }
+  ],
+  "proofs": 33,
+  "scope": "source hash guard only, not semantic mutation detection"
+}

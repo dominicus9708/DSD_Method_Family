@@ -1,0 +1,7 @@
+2026-12-26T19:03:36.6339600Z [36;1mlake env lean -DwarningAsError=true DSDFormal/FormationB01.lean[0m
+2026-12-26T19:04:07.2612948Z error: build failed
+2026-12-26T19:04:07.2613556Z ✖ [6660/6662] Building DSDFormal.FormationB01
+2026-12-26T19:04:07.2619072Z trace: .> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib/lean:././.lake/packages/batteries/.lake/build/lib/lean:././.lake/packages/Qq/.lake/build/lib/lean:././.lake/packages/aesop/.lake/build/lib/lean:././.lake/packages/proofwidgets/.lake/build/lib/lean:././.lake/packages/importGraph/.lake/build/lib/lean:././.lake/packages/LeanSearchClient/.lake/build/lib/lean:././.lake/packages/plausible/.lake/build/lib/lean:././.lake/packages/mathlib/.lake/build/lib/lean:././.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.19.0/bin/lean ././././DSDFormal/FormationB01.lean -R ./././. -o ././.lake/build/lib/lean/DSDFormal/FormationB01.olean -i ././.lake/build/lib/lean/DSDFormal/FormationB01.ilean -c ././.lake/build/ir/DSDFormal/FormationB01.c --json
+2026-12-26T19:04:07.2621827Z error: ././././DSDFormal/FormationB01.lean:356:4: no goals to be solved
+2026-12-26T19:04:07.2622189Z error: Lean exited with code 1
+2026-12-26T19:04:07.2622843Z - DSDFormal.FormationB01

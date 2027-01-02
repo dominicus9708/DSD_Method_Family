@@ -1,0 +1,35 @@
+{
+  "status": "VP18A_HOSTED_STRICT_KERNEL_PASS_CLAUDE_REPLAY_PENDING",
+  "run_id": 53123133364,
+  "job_id": 164502690145,
+  "tested_commit": "62313f53feb0f38ab968b1117a433b2c98eabe49",
+  "artifact_id": 18394139764,
+  "artifact_sha256": "5d5bce1c9b91f19a7a726c16fcbfa980552fb798ef71974996f569cd8fb33469",
+  "log_sha256": {
+    "size.log": "8c60a270d5c5b5b37028efa2d03134915a329ff96afc55907e5c81a0907509c0",
+    "checker_controls.log": "93c3c3af2d0b91d065f38670ed74ba18a2e1c745dfa20adce7adf056b868eec3",
+    "material.log": "29c5e8af1ef4d4ba281677251def213feb3c40ac75dbdf2e28a497d46746d969",
+    "examples.log": "d2e9eb9014db100106e1ba9bb14f65a53d0affff34a67e2e8181981e1937a10d"
+  },
+  "source_sha256": {
+    "VP18Examples.lean": "1d1182147d8877d845af972a5888f7341d1449249a7d77757e8a896b211766dc",
+    "DESCRIPTOR_CORRESPONDENCE_AUDIT.json": "51c3e108c48c2c6e2c7fba8117d6e2ffb9d906f47cb2cdb86b4b9bd8062a1ae1",
+    "check_vp18.py": "411cfcf851a1aed215466146eedcbd6fe528cd09bddf4baa9328fd43afe79bda",
+    "VP18Material.lean": "0fddfbdbb464f2ed6a8508c071ed6918695ef7577d2551aecc48367ac1d7756f",
+    "README.md": "5356693ca9697db6fddcaaf71ec4b06a668f7af37e7c476c2ebe91656f7ecdd9",
+    "descriptor_manifest.py": "a005034b2a50262a80e80ffa50afb41148ee381191197135ae1cd6202ad9a88c",
+    "VP18Size.lean": "ec40f936eac446e951dd6795fb6ae46a6bd5f93775909b3a65ee6475ff398043"
+  },
+  "root_counts": {
+    "material": 12,
+    "size": 4,
+    "examples": 3
+  },
+  "total_ordered_roots": 19,
+  "standard_lean_dependencies_only": true,
+  "material_log_byte_identical_attempt2": true,
+  "size_log_byte_identical_attempt1_attempt2": true,
+  "checker_negative_controls_rejected": 27,
+  "source_blobs_match_tested_commit": 7,
+  "scope": "General typed material and anchor laws, eligible-kind size and assignment status, concrete nonempty typed examples. Not a complete raw-to-typed descriptor bridge, arbitrary field model existence, FOL ZFC proof or manuscript change. Prior official counts unchanged. Independent cross replay pending."
+}

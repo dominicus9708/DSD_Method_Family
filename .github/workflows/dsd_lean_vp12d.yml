@@ -1,0 +1,70 @@
+name: DSD VP12d concrete clause kernel (isolated)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'fpa/lean-bootstrap-20261225'
+    paths:
+      - 'DSD_Audit/audits/formal_proof/lean_verification/evidence/vp12d_concrete_20261231/**'
+      - '.github/workflows/dsd_lean_vp12d.yml'
+permissions:
+  contents: read
+jobs:
+  concrete-kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 210
+    defaults:
+      run:
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean bootstrap
+        run: |
+          set -euo pipefail
+          curl -fsSLo "$RUNNER_TEMP/elan-init.sh" https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh
+          sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Obtain pinned Mathlib cache
+        run: |
+          set -euo pipefail
+          lean --version
+          test -f lake-manifest.json
+          lake exe cache get
+      - name: Recreate and check exact compact source twice
+        id: generation
+        run: |
+          set -euo pipefail
+          e=evidence/vp12d_concrete_20261231
+          c=evidence/vp12c_clause_intake_20261231
+          p=../verification_program/runs
+          g="$RUNNER_TEMP/vp12d"
+          PYTHONHASHSEED=1 python3 "$e/generate_kernel_clauses.py" "$p/20261229_VP11/FORMULA.zlib.b64" "$p/20261229_VP10/WITNESS.json" "$c" "$g"
+          PYTHONHASHSEED=123 python3 "$e/generate_kernel_clauses.py" "$p/20261229_VP11/FORMULA.zlib.b64" "$p/20261229_VP10/WITNESS.json" "$c" "$RUNNER_TEMP/vp12d-replay"
+          cmp "$e/GENERATION_RESULT.json" "$g/GENERATION_RESULT.json"
+          diff -qr "$g" "$RUNNER_TEMP/vp12d-replay"
+          cp evidence/vp12b_diagram_20261231/VP12{Bounded,Diagram,Witness333}.lean "$g/"
+          cp "$c/VP12Bridge.lean" evidence/registry_reconciliation_20261231/VP12FiniteRules.lean "$g/"
+          cp "$e/VP12FamilyBridge.lean" "$e/VP12SemanticSentence.lean" "$g/"
+      - name: Strict shared syntax and compact nodes
+        id: base
+        run: lake env bash evidence/vp12d_concrete_20261231/run_kernel.sh base "$RUNNER_TEMP/vp12d"
+      - name: Canonical table equality and ambient singleton family
+        id: family
+        if: always() && steps.base.outcome == 'success'
+        run: lake env bash evidence/vp12d_concrete_20261231/run_kernel.sh family "$RUNNER_TEMP/vp12d"
+      - name: Strict 22 bounded clauses and aggregate
+        id: clauses
+        if: always() && steps.base.outcome == 'success'
+        run: lake env bash evidence/vp12d_concrete_20261231/run_kernel.sh clauses "$RUNNER_TEMP/vp12d"
+      - name: Strict combined semantic witness
+        if: always() && steps.family.outcome == 'success' && steps.clauses.outcome == 'success'
+        run: lake env bash evidence/vp12d_concrete_20261231/run_kernel.sh combined "$RUNNER_TEMP/vp12d"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vp12d-kernel-logs
+          path: |
+            ${{ runner.temp }}/vp12d/logs/
+            ${{ runner.temp }}/vp12d/GENERATION_RESULT.json
+          if-no-files-found: warn

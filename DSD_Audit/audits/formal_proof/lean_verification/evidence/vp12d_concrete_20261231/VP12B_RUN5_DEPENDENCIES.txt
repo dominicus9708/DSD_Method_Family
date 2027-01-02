@@ -1,0 +1,20 @@
+'DSDFormal.VP12Diagram.atom_iff' depends on axioms: [propext]
+'DSDFormal.VP12Diagram.extend_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP12Diagram.realize_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP12Diagram.not_atom_iff' depends on axioms: [propext]
+'DSDFormal.VP12Diagram.eq_atom_iff' does not depend on any axioms
+'DSDFormal.VP12Diagram.earlier_of_check' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Diagram.pair_of_check' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Diagram.separate_of_check' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Bounded.term_lift' does not depend on any axioms
+'DSDFormal.VP12Bounded.bind_lift' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Bounded.evaluate_iff_holds' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Bounded.evaluate_false_iff_not_holds' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Bridge.adjunction_of_pair_union' depends on axioms: [propext]
+'DSDFormal.VP12Bridge.finKids_mem' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Bridge.fin_exact' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Bridge.fin_injective' does not depend on any axioms
+'DSDFormal.VP12Bridge.realize_fin_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP12Witness333.earlier333' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Witness333.separate333' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP12Witness333.witness333' depends on axioms: [propext, Classical.choice, Quot.sound]

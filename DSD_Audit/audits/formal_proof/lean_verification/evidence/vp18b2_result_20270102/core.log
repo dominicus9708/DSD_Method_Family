@@ -1,0 +1,17 @@
+'DSDFormal.VP18BCore.tuple4_coords' does not depend on any axioms
+'DSDFormal.VP18BCore.rel2_sound' does not depend on any axioms
+'DSDFormal.VP18BCore.rel4_sound' does not depend on any axioms
+'DSDFormal.VP18BCore.mapped_typed' does not depend on any axioms
+'DSDFormal.VP18BCore.expr_material_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP18BCore.psi_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP18BCore.active_union_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP18BCore.assignment_domain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP18BCore.assignment_graph_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP18BCore.local_graph_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP18BCore.admitted_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP18BCore.raw_core_to_typed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP18BCore.typed_core_to_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP18BCore.raw_core_iff_typed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP18BCore.raw_core_full_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP18BCore.raw_II_restriction' depends on axioms: [Classical.choice]
+'DSDFormal.VP18BCore.raw_III_realization' depends on axioms: [Classical.choice]

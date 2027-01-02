@@ -1,0 +1,16 @@
+2026-12-30T21:29:24.4220841Z VP12Diagram.lean:1:0: error: unknown module prefix 'Mathlib'
+2026-12-30T21:29:24.4221818Z 
+2026-12-30T21:29:24.4222609Z No directory 'Mathlib' or file 'Mathlib.olean' in the search path entries:
+2026-12-30T21:29:24.4224241Z ././.lake/packages/Cli/.lake/build/lib/lean
+2026-12-30T21:29:24.4225486Z ././.lake/packages/batteries/.lake/build/lib/lean
+2026-12-30T21:29:24.4226745Z ././.lake/packages/Qq/.lake/build/lib/lean
+2026-12-30T21:29:24.4227845Z ././.lake/packages/aesop/.lake/build/lib/lean
+2026-12-30T21:29:24.4229042Z ././.lake/packages/proofwidgets/.lake/build/lib/lean
+2026-12-30T21:29:24.4230119Z ././.lake/packages/importGraph/.lake/build/lib/lean
+2026-12-30T21:29:24.4231198Z ././.lake/packages/LeanSearchClient/.lake/build/lib/lean
+2026-12-30T21:29:24.4231806Z ././.lake/packages/plausible/.lake/build/lib/lean
+2026-12-30T21:29:24.4232335Z ././.lake/packages/mathlib/.lake/build/lib/lean
+2026-12-30T21:29:24.4232828Z ././.lake/build/lib/lean
+2026-12-30T21:29:24.4233371Z /home/runner/.elan/toolchains/leanprover--lean4---v4.19.0/lib/lean
+2026-12-30T21:29:24.4234142Z /home/runner/.elan/toolchains/leanprover--lean4---v4.19.0/lib/lean
+2026-12-30T21:29:24.4422930Z ##[error]Process completed with exit code 1.

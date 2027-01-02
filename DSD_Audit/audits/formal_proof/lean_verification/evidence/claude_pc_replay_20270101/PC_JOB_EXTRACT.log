@@ -1,0 +1,91 @@
+2027-01-01T00:34:34.5186295Z source mismatches: 0
+2027-01-01T00:34:51.0737570Z RESULT VP12Bounded exit=0 secs=16 logsha=b587e9e1b1d3dacd88e5d1ad4a38e0b6309383c3cd2818e18651a651f5f8bfa4
+2027-01-01T00:35:07.3597343Z RESULT VP12Nodes exit=0 secs=16 logsha=8d80fe2ad09ea59b6b1eb1cab784080b7b686f9632a79cef7ec0996946911294
+2027-01-01T00:35:21.3711870Z RESULT VP12Diagram exit=0 secs=14 logsha=6951b79c89d32449e5c2181851e03d08bc1840b742b7f3e4e975cdec573ea66b
+2027-01-01T00:37:38.5421661Z RESULT VP12Witness333 exit=0 secs=137 logsha=5dd35a8ac667bd91dd655e8ad06809e91acb1671ace78a4a9f21c000e9f8bdaa
+2027-01-01T00:37:52.4002107Z RESULT VP12Bridge exit=0 secs=14 logsha=7fcb916c51f3df7b3e01ac022564a8659dc542132c12e8cb97b7dea4d4ef8993
+2027-01-01T00:38:06.2524860Z RESULT VP12FiniteRules exit=0 secs=14 logsha=19168c77d6553cf2f2bc7db751ff6617c53c2661eb42f8bc79669d4b1c5588c1
+2027-01-01T00:38:57.2330389Z RESULT VP12FamilyBridge exit=0 secs=51 logsha=473f3faaf26ad9e68f3f137db77741782b6b2e1ce1b770026eb5f1ff4b764a08
+2027-01-01T00:39:37.1817351Z RESULT VP12Clause11 exit=0 secs=40 logsha=e00e10eefacf56c4c386c4493626a8269c9f00a84ec7597608ec0829ca858053
+2027-01-01T00:40:18.5587061Z RESULT VP12Clause13 exit=0 secs=41 logsha=3f88cbefdb16c81e167e33b3d4248a7766e92c099341de9c02292c356388c8dd
+2027-01-01T00:43:09.2726658Z RESULT VP12Clause00 exit=0 secs=171 logsha=af8e7bfb2a5dc7ecd4900c381b28c991d371a85fb71dd41e035acfea9c864599
+2027-01-01T00:43:23.0937720Z RESULT VP12Clause02 exit=0 secs=14 logsha=0ec675be2bb2f8cd3470f17e30dfd8eb72b8185358dbecf5e8890b8407c8d27e
+2027-01-01T00:43:37.8745049Z RESULT VP12Clause01 exit=0 secs=15 logsha=12b5ebc71c56aefeb0ac860b7641a5e8125cbbb0a22af4253df1ef619841f78b
+2027-01-01T00:43:53.6655232Z RESULT VP12Clause03 exit=0 secs=16 logsha=5303b278ec0ea9fbb63a54c76f5020b234f3b5f9376e1623851de9bf0fc43bff
+2027-01-01T00:44:09.3372977Z RESULT VP12Clause04 exit=0 secs=16 logsha=7665d9f23eb9a7ff22fd3e8335d729328fd4fa9c1df581d5b617128f5ef63a8b
+2027-01-01T00:44:23.9833530Z RESULT VP12Clause05 exit=0 secs=15 logsha=57b8535b53cf0a464128879f2707dd1dacb2b2f116f1319ce30e29e683e1159b
+2027-01-01T00:44:41.0833439Z RESULT VP12Clause07 exit=0 secs=17 logsha=053732f29f436d2c6275f60036a134d19583e2288bf566c43a046d62e236d6f2
+2027-01-01T00:44:56.3951128Z RESULT VP12Clause09 exit=0 secs=15 logsha=8291b73cbc7cff4e8caa498164befbf42872341e925ad32ad6229f0057748eb7
+2027-01-01T00:45:12.2340539Z RESULT VP12Clause14 exit=0 secs=16 logsha=bbbae8e00f1b60790895f5d795d87d792be59ac015f9c9a7db4bb79debec53ff
+2027-01-01T00:45:27.9691372Z RESULT VP12Clause16 exit=0 secs=16 logsha=d6f846a21038c7e1f4be29f78e796c78741f10f65e1b8329f68df333dc548823
+2027-01-01T00:45:50.1212116Z RESULT VP12Clause20 exit=0 secs=22 logsha=cb6df5a3580de165c33b470499189657de1e6044f288a45ca444a092f08c2a9b
+2027-01-01T00:46:06.5996164Z RESULT VP12Clause21 exit=0 secs=16 logsha=8a0c640c66865449064152bb887fe4cf4a2d2ec6a4f26b1e39e94327e6b02b31
+2027-01-01T00:46:21.8053334Z RESULT VP12Clause06 exit=0 secs=15 logsha=5bb060c5ead4cab5bf066b61a0b4f4e14708ec5d10a8f59186fd6b892b1d9e9c
+2027-01-01T00:46:43.6880105Z RESULT VP12Clause10 exit=0 secs=22 logsha=71825600147116d4ca6182156cebf60353a68139f52c33d20875f37212c5a24f
+2027-01-01T00:47:07.8517730Z RESULT VP12Clause12 exit=0 secs=24 logsha=ddf6bc8a563acfdc2ff9c9d864d1b4a5cbaa543620f0b44a1f4d2f7473f732d6
+2027-01-01T00:47:26.9920434Z RESULT VP12Clause15 exit=0 secs=19 logsha=1a94e1a92c460eecf1f1b084b4dddb882216e8e4ad85f8bbb04ce7fee229ab6b
+2027-01-01T00:47:45.0168364Z RESULT VP12Clause17 exit=0 secs=18 logsha=3dabf1bc0550a80d492eafb85239bcbe0539485b8a3ce1a0a3e1c1e7e9c22d4e
+2027-01-01T00:48:06.2503148Z RESULT VP12Clause18 exit=0 secs=21 logsha=f651873fc07122f4e26e0043f2b26e584d2e9ec46b1ff512efa63189cba796e8
+2027-01-01T00:48:28.5365603Z RESULT VP12Clause19 exit=0 secs=22 logsha=1e0fa3ad784898a35b50d564af7dc2db3d39dbbf0544c012618021e7fbbfffaa
+2027-01-01T00:48:56.5321938Z RESULT VP12Clause08 exit=0 secs=28 logsha=2e002c2b68231fd6b7e710d2490dfacb39a1a09a76cd70d9956230bf148a911e
+2027-01-01T00:49:24.7669359Z RESULT VP12AllClauses exit=0 secs=28 logsha=4a0f68948c769ab82880c7b98c73d67781300c167c6fbeb49fa06db38da1bba0
+2027-01-01T00:49:38.4575520Z RESULT VP12SemanticSentence exit=0 secs=14 logsha=41ad1ea499d00ef2c7b329307baadf61f05d6cc8ae8172cfd8d5d8b877d06310
+2027-01-01T00:49:38.4859555Z CONCAT_SHA256 d86c3aa502e2fa04943970a109d1b0b3a67e72d9f331ce0816f35310e4aa092e
+2027-01-01T00:49:38.4893404Z DEP 'DSDFormal.VP12Bounded.term_lift' does not depend on any axioms
+2027-01-01T00:49:38.4894165Z DEP 'DSDFormal.VP12Bounded.bind_lift' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.4894759Z DEP 'DSDFormal.VP12Bounded.evaluate_iff_holds' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.4895397Z DEP 'DSDFormal.VP12Bounded.evaluate_false_iff_not_holds' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.4895984Z DEP 'DSDFormal.VP12Concrete.eval_conj_true' depends on axioms: [propext]
+2027-01-01T00:49:38.4896451Z DEP 'DSDFormal.VP12Diagram.atom_iff' depends on axioms: [propext]
+2027-01-01T00:49:38.4897019Z DEP 'DSDFormal.VP12Diagram.extend_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T00:49:38.4934282Z DEP 'DSDFormal.VP12Diagram.realize_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T00:49:38.4934933Z DEP 'DSDFormal.VP12Diagram.not_atom_iff' depends on axioms: [propext]
+2027-01-01T00:49:38.4935408Z DEP 'DSDFormal.VP12Diagram.eq_atom_iff' does not depend on any axioms
+2027-01-01T00:49:38.4936012Z DEP 'DSDFormal.VP12Diagram.earlier_of_check' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.4936597Z DEP 'DSDFormal.VP12Diagram.pair_of_check' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.4937167Z DEP 'DSDFormal.VP12Diagram.separate_of_check' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.4937741Z DEP 'DSDFormal.VP12Witness333.earlier333' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.4943374Z DEP 'DSDFormal.VP12Witness333.separate333' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.4948638Z DEP 'DSDFormal.VP12Witness333.witness333' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T00:49:38.4959495Z DEP 'DSDFormal.VP12Bridge.adjunction_of_pair_union' depends on axioms: [propext]
+2027-01-01T00:49:38.4960082Z DEP 'DSDFormal.VP12Bridge.finKids_mem' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.4974466Z DEP 'DSDFormal.VP12Bridge.fin_exact' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.4975068Z DEP 'DSDFormal.VP12Bridge.fin_injective' does not depend on any axioms
+2027-01-01T00:49:38.4975729Z DEP 'DSDFormal.VP12Bridge.realize_fin_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T00:49:38.4989195Z DEP 'DSDFormal.VP12Draft.exists_exact_members' depends on axioms: [propext]
+2027-01-01T00:49:38.4989736Z DEP 'DSDFormal.VP12Draft.bounded_all_iff' does not depend on any axioms
+2027-01-01T00:49:38.4990238Z DEP 'DSDFormal.VP12Draft.bounded_exists_iff' does not depend on any axioms
+2027-01-01T00:49:38.4991328Z DEP 'DSDFormal.VP12Draft.neg_bounded_exists_iff' does not depend on any axioms
+2027-01-01T00:49:38.5008591Z DEP 'DSDFormal.VP12Draft.neg_bounded_all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T00:49:38.5009421Z DEP 'DSDFormal.VP12Draft.distinct_of_membership' does not depend on any axioms
+2027-01-01T00:49:38.5010231Z DEP 'DSDFormal.VP12Draft.singleton_subset_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T00:49:38.5011091Z DEP 'DSDFormal.VP12Draft.singleton_family_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T00:49:38.5043899Z DEP 'DSDFormal.VP12Concrete.fastKids_eq' depends on axioms: [propext]
+2027-01-01T00:49:38.5044715Z DEP 'DSDFormal.VP12Concrete.singleton_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T00:49:38.5045593Z DEP 'DSDFormal.VP12Concrete.realize_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T00:49:38.5046386Z DEP 'DSDFormal.VP12Concrete.eval_clause_field_laws' depends on axioms: [propext]
+2027-01-01T00:49:38.5047183Z DEP 'DSDFormal.VP12Concrete.eval_clause_module_laws' depends on axioms: [propext]
+2027-01-01T00:49:38.5047961Z DEP 'DSDFormal.VP12Concrete.eval_clause_record_labels' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.5048954Z DEP 'DSDFormal.VP12Concrete.eval_clause_I' depends on axioms: [propext]
+2027-01-01T00:49:38.5049671Z DEP 'DSDFormal.VP12Concrete.eval_clause_empty_signature_and_negligible' depends on axioms: [propext]
+2027-01-01T00:49:38.5072659Z DEP 'DSDFormal.VP12Concrete.eval_clause_II' depends on axioms: [propext]
+2027-01-01T00:49:38.5087408Z DEP 'DSDFormal.VP12Concrete.eval_clause_III' depends on axioms: [propext]
+2027-01-01T00:49:38.5089099Z DEP 'DSDFormal.VP12Concrete.eval_clause_V' depends on axioms: [propext]
+2027-01-01T00:49:38.5090107Z DEP 'DSDFormal.VP12Concrete.eval_clause_local_graph_restriction' depends on axioms: [propext]
+2027-01-01T00:49:38.5092795Z DEP 'DSDFormal.VP12Concrete.eval_clause_VII_singleton_case' depends on axioms: [propext]
+2027-01-01T00:49:38.5100289Z DEP 'DSDFormal.VP12Concrete.eval_clause_base_and_predicate_types' depends on axioms: [propext]
+2027-01-01T00:49:38.5124955Z DEP 'DSDFormal.VP12Concrete.eval_clause_material_and_active_maps' depends on axioms: [propext]
+2027-01-01T00:49:38.5125906Z DEP 'DSDFormal.VP12Concrete.eval_clause_term_and_composite_types' depends on axioms: [propext]
+2027-01-01T00:49:38.5126823Z DEP 'DSDFormal.VP12Concrete.eval_clause_singleton_profile' depends on axioms: [propext]
+2027-01-01T00:49:38.5129368Z DEP 'DSDFormal.VP12Concrete.eval_clause_IV' depends on axioms: [propext]
+2027-01-01T00:49:38.5162994Z DEP 'DSDFormal.VP12Concrete.eval_clause_field_types' depends on axioms: [propext]
+2027-01-01T00:49:38.5183543Z DEP 'DSDFormal.VP12Concrete.eval_clause_module_types' depends on axioms: [propext]
+2027-01-01T00:49:38.5184569Z DEP 'DSDFormal.VP12Concrete.eval_clause_pointed_values' depends on axioms: [propext]
+2027-01-01T00:49:38.5187821Z DEP 'DSDFormal.VP12Concrete.eval_clause_anchor_maps' depends on axioms: [propext]
+2027-01-01T00:49:38.5188481Z DEP 'DSDFormal.VP12Concrete.eval_clause_assignment_map_types' depends on axioms: [propext]
+2027-01-01T00:49:38.5189124Z DEP 'DSDFormal.VP12Concrete.eval_clause_local_domain_graph_types' depends on axioms: [propext]
+2027-01-01T00:49:38.5189705Z DEP 'DSDFormal.VP12Concrete.eval_clause_VI' depends on axioms: [propext]
+2027-01-01T00:49:38.5190244Z DEP 'DSDFormal.VP12Concrete.all_evaluate' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.5190797Z DEP 'DSDFormal.VP12Concrete.all_holds' depends on axioms: [propext, Quot.sound]
+2027-01-01T00:49:38.5191435Z DEP 'DSDFormal.VP12Concrete.semantic_sentence' depends on axioms: [propext, Classical.choice, Quot.sound]
+2027-01-01T00:49:45.8251920Z cleanup done

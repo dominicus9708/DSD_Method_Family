@@ -1,0 +1,9 @@
+{
+  "status": "CLAUDE_REPORTED_CROSS_REPLAY_MATCH_NOTION_ONLY_BUNDLE_PENDING",
+  "tested_commit": "62313f53feb0f38ab968b1117a433b2c98eabe49",
+  "room_url": "https://app.notion.com/44281f51e7fa80a1aaa6f75592039e6a",
+  "bundle_reported_sha256": "5e8b61acd8483392edf3cc4c57f315139099350df073dec1eb97a2275d85929b",
+  "bundle_payload_count_reported": 12,
+  "bundle_received": false,
+  "notes": "Notion report states 19 ordered roots, 4 byte-identical logs, 27 checker controls, 14 finite mutations, 4 raw boundary controls, 55 label source manifest and 6 mutations reproduced. Not blind. Eight material roots are definitional checks; remaining four anchor proofs. No source defect; optional editorial clarity only. Notion evidence preserved; bundle not available in workspace or Library search, so no independent verification of Claude payload bytes yet."
+}

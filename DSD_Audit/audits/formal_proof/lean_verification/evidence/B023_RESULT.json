@@ -1,0 +1,71 @@
+{
+  "status": "KERNEL_CHECKED_FRAGMENT",
+  "independent_claude_review_pending": true,
+  "source_sha": "4b8248af050c545b6fccd3e59a54520e548f2c4e",
+  "source_module_sha256": "0387edb0fefd387b702f71774529bc7b03fd4f7d591589b22c5d30c6c13dd2da",
+  "source_module_git_blob": "bcf94259257d623511141b8f6a2c5806d1e5bd18",
+  "v2_en_sha256": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7",
+  "lean_version": "4.19.0",
+  "mathlib_pin": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "runs": [
+    {
+      "id": 52066530255,
+      "event": "push",
+      "job": 160991315040,
+      "conclusion": "success",
+      "artifact": {
+        "id": 17958548146,
+        "digest": "sha256:ac0e24fdc2388d9789d04f7ca62be00d2ee6338351d577b86f70babad698fa32",
+        "bytes": 2905
+      }
+    },
+    {
+      "id": 52066536932,
+      "event": "pull_request",
+      "job": 160991334303,
+      "conclusion": "success",
+      "artifact": {
+        "id": 17958168459,
+        "digest": "sha256:d6f18643642a485d7aa4c2024d09c6402fecba84f39a88c6319dbfca241be103",
+        "bytes": 2905
+      }
+    }
+  ],
+  "first_attempt": {
+    "commit": "230bf329d51eb30362d76b41a3fa42087466e582",
+    "push": 52066284272,
+    "pr": 52066289242,
+    "conclusion": "failure",
+    "reason": "two Finset.map rewrite errors at lambda-applied equality; change at he; theorem statements unchanged"
+  },
+  "strict_modules": 10,
+  "registered": 208,
+  "prior_193_prefix_byte_equal": true,
+  "new_declarations": 15,
+  "new_names_match_registration": true,
+  "job_reports_byte_equal": true,
+  "report_sha256": "b8ca058f5aa09be4d319adf8c9e4638ff6f028afebefec23cfbc3b747464e46d",
+  "dependencies_total": {
+    "none": 69,
+    "propext": 11,
+    "propext_quot_sound": 37,
+    "standard_three": 91,
+    "nonstandard": 0
+  },
+  "dependencies_B023": {
+    "none": 0,
+    "propext": 1,
+    "propext_quot_sound": 2,
+    "standard_three": 12,
+    "nonstandard": 0
+  },
+  "artifact_zip_verified": false,
+  "related_vp05_commit": "4d6e88a53eb5b5e13ce494e6d004aca7202792e7",
+  "limitations": [
+    "full generalized forward/embedding maps (not necessarily bijective) OPEN",
+    "full descriptor inverse/identity/composition and strict equivalence OPEN",
+    "general stage transport and realizations OPEN",
+    "same base-object identity and ZFC correspondence OPEN",
+    "Claude independent replay and source-semantic correspondence review pending"
+  ]
+}

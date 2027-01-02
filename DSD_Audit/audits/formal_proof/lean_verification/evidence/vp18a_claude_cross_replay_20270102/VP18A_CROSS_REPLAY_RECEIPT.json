@@ -1,0 +1,28 @@
+{
+  "aux_seed_files_byte_match": 6,
+  "bundle_members": 13,
+  "bundle_sha256": "5e8b61acd8483392edf3cc4c57f315139099350df073dec1eb97a2275d85929b",
+  "hosted_logs_byte_match": 4,
+  "hosted_run": 53123133364,
+  "manifest_payload_hashes_verified": 12,
+  "manifest_sha256": "f9135bf094b993d0f6c0368b5cdcbd3b2986ccca8ccfe5a64346a36953bdd1f3",
+  "payload_sha256": {
+    "CLAUDE_VP18A_REPLAY_REVIEW.md": "77ed0ef11c8d368650fc2f5034768bb35b15792a6eed6cc7e555d59b215a2d73",
+    "REPLAY_COMMANDS.txt": "a9c21eb1eda94c8b71106d21741b9333bb2dfa6ade99ac9cc85ba3fcc09c82ae",
+    "aux/DCA_1.json": "51c3e108c48c2c6e2c7fba8117d6e2ffb9d906f47cb2cdb86b4b9bd8062a1ae1",
+    "aux/DCA_123.json": "51c3e108c48c2c6e2c7fba8117d6e2ffb9d906f47cb2cdb86b4b9bd8062a1ae1",
+    "aux/FIC_1.json": "bb2e4187c1f4825b105bc1ae58ee22b5c7f7dc7450d580a82718389401321c65",
+    "aux/FIC_123.json": "bb2e4187c1f4825b105bc1ae58ee22b5c7f7dc7450d580a82718389401321c65",
+    "aux/RAW_1.json": "73580c05edbf62e235f53424c713e812b81bf14715c5f798d713ffcb41244a40",
+    "aux/RAW_123.json": "73580c05edbf62e235f53424c713e812b81bf14715c5f798d713ffcb41244a40",
+    "logs/checker_controls.log": "93c3c3af2d0b91d065f38670ed74ba18a2e1c745dfa20adce7adf056b868eec3",
+    "logs/examples.log": "d2e9eb9014db100106e1ba9bb14f65a53d0affff34a67e2e8181981e1937a10d",
+    "logs/material.log": "29c5e8af1ef4d4ba281677251def213feb3c40ac75dbdf2e28a497d46746d969",
+    "logs/size.log": "8c60a270d5c5b5b37028efa2d03134915a329ff96afc55907e5c81a0907509c0"
+  },
+  "review_sha256": "77ed0ef11c8d368650fc2f5034768bb35b15792a6eed6cc7e555d59b215a2d73",
+  "scope": "Claude independently reported local nonblind kernel replay. GPT verified provided artifacts against archived results and reran the strict log checker; this does not constitute another GPT kernel run. Official counts unchanged.",
+  "separate_review_byte_match": true,
+  "status": "CROSS_REPLAY_MATCH_BUNDLE_INTAKE_VERIFIED",
+  "tested_commit": "62313f53feb0f38ab968b1117a433b2c98eabe49"
+}

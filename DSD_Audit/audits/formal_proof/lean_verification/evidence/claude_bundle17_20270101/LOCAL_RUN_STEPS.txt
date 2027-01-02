@@ -1,0 +1,22 @@
+COMPACT_GENERATION_ROUNDTRIP_PASS_NOT_KERNEL clauses 22 parts 107 bytes 912412
+=== END: Reconstruct exact record and node definitions rc=0 secs=0
+=== END: Strict generic source semantics rc=0 secs=5
+=== END: Strict exact concrete source decoding rc=0 secs=29
+VP14 checker: 18 negative controls rejected
+=== END: Check previous VP13 exact dependency logs and VP14 checker controls rc=0 secs=0
+=== END: Strict VP14 generic transport rc=0 secs=4
+=== END: Strict VP14 pinned transport rc=0 secs=4
+VP15 checker: 27 negative controls rejected
+=== END: Check previous VP14 exact dependency logs and VP15 controls rc=0 secs=0
+=== END: Strict VP15 omega rc=0 secs=4
+=== END: Strict VP15 algebra rc=0 secs=4
+=== END: Strict VP15 pinned rc=0 secs=7
+VP16 checker: 9 negative controls rejected
+=== END: Check prior VP15 logs and regenerate exact VP16 record rc=0 secs=0
+=== END: Strict VP16 record and ambient relation decoding rc=0 secs=10
+VP16 checker: 45 negative controls rejected
+=== END: Exact record mutation controls and stage candidate rc=0 secs=0
+=== END: Strict VP16 core rc=0 secs=5
+=== END: Strict VP16 assembly rc=0 secs=4
+=== END: Strict VP16 typing rc=0 secs=4
+=== END: Strict VP16 typed_joint rc=0 secs=4

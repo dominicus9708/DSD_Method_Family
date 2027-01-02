@@ -1,0 +1,881 @@
+From 5cc9199c0b3300763384b30b6a296a4c11e6ad9e Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 27 Dec 2026 18:10:39 +0900
+Subject: [PATCH] Claude draft B03/B04/B06: CM 4.9, Prop 2.5, Cor 7.4, b=7
+ witness; Thm 6.14; Thm 6.17(ii)-(iv), Cor 6.18 (43 reports, 222->265)
+
+---
+ .github/workflows/dsd_lean_formal_audit.yml   |   3 +
+ .../formal_proof/lean_verification/Audit.lean |  46 +++
+ .../lean_verification/DSDFormal.lean          |   3 +
+ .../DSDFormal/FormationB03.lean               | 335 ++++++++++++++++++
+ .../DSDFormal/FormationB04.lean               | 313 ++++++++++++++++
+ .../DSDFormal/FormationB06.lean               | 115 ++++++
+ 6 files changed, 815 insertions(+)
+ create mode 100644 DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB03.lean
+ create mode 100644 DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB04.lean
+ create mode 100644 DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB06.lean
+
+diff --git a/.github/workflows/dsd_lean_formal_audit.yml b/.github/workflows/dsd_lean_formal_audit.yml
+index bc622f07..147ca056 100644
+--- a/.github/workflows/dsd_lean_formal_audit.yml
++++ b/.github/workflows/dsd_lean_formal_audit.yml
+@@ -53,6 +53,9 @@ jobs:
+           lake env lean -DwarningAsError=true DSDFormal/FormationB02.lean
+           lake env lean -DwarningAsError=true DSDFormal/FormationB023.lean
+           lake env lean -DwarningAsError=true DSDFormal/FormationB05.lean
++          lake env lean -DwarningAsError=true DSDFormal/FormationB04.lean
++          lake env lean -DwarningAsError=true DSDFormal/FormationB06.lean
++          lake env lean -DwarningAsError=true DSDFormal/FormationB03.lean
+           lake env lean -DwarningAsError=true Audit.lean | tee lean-audit.log
+           python3 check_axioms.py lean-audit.log
+       - uses: actions/upload-artifact@v4
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean b/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean
+index fb51f458..59b76de5 100644
+--- a/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean
++++ b/DSD_Audit/audits/formal_proof/lean_verification/Audit.lean
+@@ -236,3 +236,49 @@ import DSDFormal.FormationL03cRestriction
+ #print axioms DSDFormal.Formation.B05.branch_excludes_strict
+ #print axioms DSDFormal.Formation.B05.branch_exists_iff_not_strict
+ #print axioms DSDFormal.Formation.B05.branch_zero_iff
++
++#print axioms DSDFormal.Formation.B04.symm_value_heq
++#print axioms DSDFormal.Formation.B04.channel_symm_channel
++#print axioms DSDFormal.Formation.B04.channel_trans
++#print axioms DSDFormal.Formation.B04.channel_refl
++#print axioms DSDFormal.Formation.B04.assignment_heq
++#print axioms DSDFormal.Formation.B04.zero_heq
++#print axioms DSDFormal.Formation.B04.strict_refl
++#print axioms DSDFormal.Formation.B04.strict_symm
++#print axioms DSDFormal.Formation.B04.strict_trans
++#print axioms DSDFormal.Formation.B04.iso_refl
++#print axioms DSDFormal.Formation.B04.iso_symm
++#print axioms DSDFormal.Formation.B04.iso_trans
++#print axioms DSDFormal.Formation.B04.iso_iff_stage_seven
++
++#print axioms DSDFormal.Formation.B06.psi_iff_of_stages
++#print axioms DSDFormal.Formation.B06.stage_four_of_stages
++#print axioms DSDFormal.Formation.B06.stage_six_candidate_bijective
++#print axioms DSDFormal.Formation.B06.three_subset_four
++#print axioms DSDFormal.Formation.B06.stage_three_eq_four
++#print axioms DSDFormal.Formation.B06.first_branch_ne_four
++#print axioms DSDFormal.Formation.B06.not_first_branch_four
++#print axioms DSDFormal.Formation.B06.stage_six_admitted_iff
++#print axioms DSDFormal.Formation.B06.stage_six_admitted_bijective
++#print axioms DSDFormal.Formation.B06.stage_seven_composites
++
++#print axioms DSDFormal.Formation.B03.cm_core
++#print axioms DSDFormal.Formation.B03.countermodel_4_9
++#print axioms DSDFormal.Formation.B03.reduce_refl
++#print axioms DSDFormal.Formation.B03.reduce_comp
++#print axioms DSDFormal.Formation.B03.reduce_truncate
++#print axioms DSDFormal.Formation.B03.reduce_apply
++#print axioms DSDFormal.Formation.B03.prop_2_5
++#print axioms DSDFormal.Formation.B03.const_preserves
++#print axioms DSDFormal.Formation.B03.n_core
++#print axioms DSDFormal.Formation.B03.cor_7_4_exists
++#print axioms DSDFormal.Formation.B03.cor_7_4_pairwise
++#print axioms DSDFormal.Formation.B03.q_core
++#print axioms DSDFormal.Formation.B03.chan_admitted
++#print axioms DSDFormal.Formation.B03.admitted_exact
++#print axioms DSDFormal.Formation.B03.q_full_models
++#print axioms DSDFormal.Formation.B03.q_admitted_two
++#print axioms DSDFormal.Formation.B03.identity_in_six
++#print axioms DSDFormal.Formation.B03.seven_empty
++#print axioms DSDFormal.Formation.B03.first_branch_seven
++#print axioms DSDFormal.Formation.B03.not_strict_seven
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean
+index 87df89cb..dd17b4e5 100644
+--- a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean
++++ b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal.lean
+@@ -9,3 +9,6 @@ import DSDFormal.FormationB01
+ import DSDFormal.FormationB02
+ import DSDFormal.FormationB023
+ import DSDFormal.FormationB05
++import DSDFormal.FormationB04
++import DSDFormal.FormationB06
++import DSDFormal.FormationB03
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB03.lean b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB03.lean
+new file mode 100644
+index 00000000..5c928cad
+--- /dev/null
++++ b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB03.lean
+@@ -0,0 +1,335 @@
++import DSDFormal.FormationB04
++
++/- B03 (Claude draft): concrete and typed-record items of FAS V2.
++   (a) Countermodel 4.9 (admission is not sufficient), with the identity
++       restriction required by Axiom II and an actual closure expansion.
++   (b) Prop 2.5 (formation-reduction laws) as coordinate erasure on typed
++       ordered records, instantiated by the stage data of an actual
++       FixedInput. The erasure lemmas are definitional.
++   (c) Cor 7.4 (arbitrarily large finite formation types): for every n ≥ 1
++       a formation-finite full model with |M| = n; models with different n
++       are not strictly isomorphic (B04.StrictIso). Arbitrary seed data
++       (Thm 7.3) is NOT claimed.
++   (d) A full-model branching witness with b(L,M) = 7: identical through
++       Stage 6, different only in the supplied terms (1,1) versus (1,2).
++       Not part of V2; candidate witness only.
++   Typed same-universe fragment; ZFC coding OPEN. -/
++namespace DSDFormal.Formation.B03
++
++noncomputable section
++open L01 L02 B02 B023 B05 B04
++
++/- ---------- (a) Countermodel 4.9 ---------- -/
++
++def cmV : Empty → Type := fun k => Empty.elim k
++
++def cmBase : Formation.Premodel Unit Empty Empty Empty Empty cmV where
++  exprAdm := fun _ => True
++  exprDes := fun _ => False
++  restriction := fun x y => x = y
++  realization := fun _ p => Empty.elim p
++  cfgAdm := fun p => Empty.elim p
++  coherent := fun p => Empty.elim p
++  boundary := fun p => Empty.elim p
++  active := fun p _ => Empty.elim p
++  assignment := fun k => Empty.elim k
++  role := fun p _ _ _ => Empty.elim p
++
++def cmRecords : MaterialInterpretation emptySignature Empty where
++  relation := fun r => nomatch r
++  annotation := fun i => nomatch i
++
++def cmAnchored : AnchoredPremodel Unit Empty Empty Empty Empty Unit cmV where
++  base := cmBase
++  signature := emptySignature
++  records := cmRecords
++  exprAnchor := fun _ a => Empty.elim a
++  cfgAnchor := fun p _ => Empty.elim p
++  active_exact := fun p _ => Empty.elim p
++  zero := fun k => Empty.elim k
++
++def cmInput : PrimitiveInput Unit Empty Empty Empty Empty Unit cmV where
++  anchored := cmAnchored
++  sizes := fun k => Empty.elim k
++
++theorem cm_core : primitiveCore cmAnchored := by
++  refine ⟨?_,⟨?_,?_,?_⟩,?_,?_⟩
++  · intro _ h; exact False.elim h
++  · intro _ _ _
++    funext a
++    exact Empty.elim a
++  · intro _ _ _; trivial
++  · intro _ _; rfl
++  · intro _ p; exact Empty.elim p
++  · intro k; exact Empty.elim k
++
++/- Countermodel 4.9: Axiom I holds (indeed the whole primitive core, with the
++   identity restriction Res(x,x)), a unique closure expansion exists, and
++   AdmE(x) does not imply DesE(x). -/
++theorem countermodel_4_9 {W : Type} [AddCommMonoid W]
++    (T : Admitted cmAnchored.base → W) :
++    primitiveCore cmAnchored ∧ Nonempty (FullExpansion cmInput T) ∧
++      cmBase.restriction () () ∧ cmBase.exprAdm () ∧ ¬ cmBase.exprDes () ∧
++      ¬ (∀ x, cmBase.exprAdm x → cmBase.exprDes x) :=
++  ⟨cm_core,(primitive_reduct_exact cmInput T).mpr cm_core,rfl,trivial,id,
++    fun h => h () trivial⟩
++
++/- ---------- (b) Prop 2.5: typed ordered records and coordinate erasure ---------- -/
++
++section Truncation
++
++universe w
++variable (D : ℕ → Type w)
++
++/- A Stage-k record keeps the coordinates first recorded at stages 0..k. -/
++def Rec (k : ℕ) : Type w := (n : Fin (k + 1)) → D n.val
++
++/- π_{j,i}: erase the coordinates first recorded after stage i. -/
++def reduce {i j : ℕ} (h : i ≤ j) (x : Rec D j) : Rec D i :=
++  fun n => x (Fin.castLE (Nat.succ_le_succ h) n)
++
++def truncate (full : (n : ℕ) → D n) (k : ℕ) : Rec D k := fun n => full n.val
++
++theorem reduce_refl (k : ℕ) (x : Rec D k) : reduce D (le_refl k) x = x := rfl
++
++theorem reduce_comp {i j k : ℕ} (hij : i ≤ j) (hjk : j ≤ k) (x : Rec D k) :
++    reduce D hij (reduce D hjk x) = reduce D (hij.trans hjk) x := rfl
++
++theorem reduce_truncate (full : (n : ℕ) → D n) {i j : ℕ} (h : i ≤ j) :
++    reduce D h (truncate D full j) = truncate D full i := rfl
++
++/- Erasure keeps exactly the earlier coordinates. -/
++theorem reduce_apply {i j : ℕ} (h : i ≤ j) (x : Rec D j) (n : Fin (i + 1)) :
++    reduce D h x n = x (Fin.castLE (Nat.succ_le_succ h) n) := rfl
++
++end Truncation
++
++section StageRecords
++
++universe u
++variable {E M P K R S : Type u} {V : K → Type u} {Sig : MaterialSignature.{u}}
++
++/- The coordinate types of V2 Def 2.4 for a fixed typed carrier choice.
++   Stage 0 stores records, anchors and the pointed zeros; Stage 5 stores the
++   negligible-size data together with assignment; Stage 7 stores the supplied
++   term function on candidates (undefined off the admitted channels). -/
++def StageData (E M P K R S : Type u) (V : K → Type u) (Sig : MaterialSignature.{u})
++    (W : Type u) : ℕ → Type u
++  | 0 => MaterialInterpretation Sig M × (E → M → Option S) × (P → M → Option S) ×
++      ((k : K) → V k)
++  | 1 => (E → Prop) × (E → Prop)
++  | 2 => E → E → Prop
++  | 3 => (E → P → Prop) × (P → Prop) × (P → Prop) × (P → Prop)
++  | 4 => (P → Prop) × (M → Prop) × (P → M → Prop)
++  | 5 => ((k : K) → M → Option (V k)) × (K → Prop)
++  | 6 => (P → M → K → R → Prop) × (Formation.Channel P M K R V → Prop)
++  | 7 => Formation.Channel P M K R V → Option W
++  | _ + 8 => PUnit
++
++def fullRecord (A : FixedInput E M P K R S V Sig) {W : Type u}
++    (T : Admitted A.input.anchored.base → W) :
++    (n : ℕ) → StageData E M P K R S V Sig W n
++  | 0 => (A.records,A.input.anchored.exprAnchor,A.input.anchored.cfgAnchor,
++      A.input.anchored.zero)
++  | 1 => (A.input.anchored.base.exprAdm,A.input.anchored.base.exprDes)
++  | 2 => A.input.anchored.base.restriction
++  | 3 => (A.input.anchored.base.realization,A.input.anchored.base.cfgAdm,
++      A.input.anchored.base.coherent,A.input.anchored.base.boundary)
++  | 4 => (Formation.psi A.input.anchored.base,Formation.activeUnion A.input.anchored.base,
++      A.input.anchored.base.active)
++  | 5 => (A.input.anchored.base.assignment,fun k => A.input.sizes k ≠ none)
++  | 6 => (A.input.anchored.base.role,Formation.admitted A.input.anchored.base)
++  | 7 => by
++      classical
++      exact fun c => if hc : Formation.admitted A.input.anchored.base c then some (T ⟨c,hc⟩)
++        else none
++  | _ + 8 => PUnit.unit
++
++/- Prop 2.5 for the stage records of an actual FixedInput: for all
++   i ≤ j ≤ 7, π_{j,i}(F^{≤j}) = F^{≤i}; π_{k,k} = id; π_{j,i} ∘ π_{k,j} = π_{k,i}. -/
++theorem prop_2_5 (A : FixedInput E M P K R S V Sig) {W : Type u}
++    (T : Admitted A.input.anchored.base → W) {i j k : ℕ}
++    (hij : i ≤ j) (hjk : j ≤ k) :
++    reduce (StageData E M P K R S V Sig W) (le_refl k)
++        (truncate _ (fullRecord A T) k) = truncate _ (fullRecord A T) k ∧
++      (∀ x : Rec (StageData E M P K R S V Sig W) k,
++        reduce _ hij (reduce _ hjk x) = reduce _ (hij.trans hjk) x) ∧
++      reduce _ hij (truncate _ (fullRecord A T) j) = truncate _ (fullRecord A T) i :=
++  ⟨rfl,fun _ => rfl,rfl⟩
++
++end StageRecords
++
++/- ---------- (c) Cor 7.4 ---------- -/
++
++def nV : Empty → Type := fun k => Empty.elim k
++
++def nBase (n : ℕ) : Formation.Premodel Unit (Fin n) Unit Empty Empty nV where
++  exprAdm := fun _ => True
++  exprDes := fun _ => True
++  restriction := fun _ _ => True
++  realization := fun _ _ => True
++  cfgAdm := fun _ => True
++  coherent := fun _ => True
++  boundary := fun _ => True
++  active := fun _ _ => True
++  assignment := fun k => Empty.elim k
++  role := fun _ _ k _ => Empty.elim k
++
++def nRecords (n : ℕ) : MaterialInterpretation emptySignature (Fin n) where
++  relation := fun r => nomatch r
++  annotation := fun i => nomatch i
++
++def nAnchored (n : ℕ) : AnchoredPremodel Unit (Fin n) Unit Empty Empty Unit nV where
++  base := nBase n
++  signature := emptySignature
++  records := nRecords n
++  exprAnchor := fun _ _ => some ()
++  cfgAnchor := fun _ _ => some ()
++  active_exact := fun _ _ => ⟨fun _ => ⟨(),rfl⟩,fun _ => trivial⟩
++  zero := fun k => Empty.elim k
++
++def nInput (n : ℕ) : FixedInput Unit (Fin n) Unit Empty Empty Unit nV emptySignature where
++  input := { anchored := nAnchored n, sizes := fun k => Empty.elim k }
++  signature_eq := rfl
++
++theorem const_preserves {M0 : Type} : AnchorPreserves (fun _ : M0 => some ())
++    (fun _ : M0 => some ()) := by
++  funext a
++  rfl
++
++theorem n_core (n : ℕ) : primitiveCore (nAnchored n) :=
++  ⟨fun _ _ => trivial,⟨fun _ _ _ => const_preserves,fun _ _ _ => trivial,
++    fun _ _ => trivial⟩,fun _ _ _ => const_preserves,fun k => Empty.elim k⟩
++
++/- Cor 7.4 (existence part): every n ≥ 1 has a formation-finite full model
++   with exactly n material items. -/
++theorem cor_7_4_exists (n : ℕ) (_hn : 1 ≤ n) {W : Type} [AddCommMonoid W]
++    (T : Admitted (nAnchored n).base → W) :
++    primitiveCore (nAnchored n) ∧ Nonempty (FullExpansion (nInput n).input T) ∧
++      Fintype.card (Fin n) = n ∧ Finite Unit ∧ Finite (Admitted (nAnchored n).base) := by
++  refine ⟨n_core n,(primitive_reduct_exact (nInput n).input T).mpr (n_core n),
++    Fintype.card_fin n,inferInstance,?_⟩
++  exact Finite.of_injective (fun c : Admitted (nAnchored n).base => c.val.kind)
++    (fun c _ _ => Empty.elim c.val.kind)
++
++/- Cor 7.4 (non-isomorphism part): different material cardinalities exclude
++   any strict base-fixed formation isomorphism, for all term data. -/
++theorem cor_7_4_pairwise (𝕜 : Type) [Field 𝕜] {n m : ℕ} (hnm : n ≠ m)
++    {W W' : Type} [AddCommGroup W] [Module 𝕜 W] [AddCommGroup W'] [Module 𝕜 W']
++    (T : Admitted (nInput n).input.anchored.base → W)
++    (T' : Admitted (nInput m).input.anchored.base → W') :
++    ¬ StrictIso 𝕜 (nInput n) (nInput m) T T' := by
++  rintro ⟨f,_,_,_⟩
++  exact hnm (by simpa using Fintype.card_congr f.mat)
++
++/- ---------- (d) b = 7 full-model witness ---------- -/
++
++def qV : Unit → Type := fun _ => ℝ
++
++def qBase : Formation.Premodel Unit Unit Unit Unit Bool qV where
++  exprAdm := fun _ => True
++  exprDes := fun _ => True
++  restriction := fun _ _ => True
++  realization := fun _ _ => True
++  cfgAdm := fun _ => True
++  coherent := fun _ => True
++  boundary := fun _ => True
++  active := fun _ _ => True
++  assignment := fun _ _ => some (1 : ℝ)
++  role := fun _ _ _ _ => True
++
++def qRecords : MaterialInterpretation emptySignature Unit where
++  relation := fun r => nomatch r
++  annotation := fun i => nomatch i
++
++def qAnchored : AnchoredPremodel Unit Unit Unit Unit Bool Unit qV where
++  base := qBase
++  signature := emptySignature
++  records := qRecords
++  exprAnchor := fun _ _ => some ()
++  cfgAnchor := fun _ _ => some ()
++  active_exact := fun _ _ => ⟨fun _ => ⟨(),rfl⟩,fun _ => trivial⟩
++  zero := fun _ => (0 : ℝ)
++
++def qInput : FixedInput Unit Unit Unit Unit Bool Unit qV emptySignature where
++  input := { anchored := qAnchored, sizes := fun _ => none }
++  signature_eq := rfl
++
++theorem q_core : primitiveCore qAnchored :=
++  ⟨fun _ _ => trivial,⟨fun _ _ _ => const_preserves,fun _ _ _ => trivial,
++    fun _ _ => trivial⟩,fun _ _ _ => const_preserves,
++    fun _ _ _ _ => ⟨(),⟨(),(),trivial,trivial,trivial,trivial,trivial,trivial⟩,trivial⟩⟩
++
++def chan (r : Bool) : Formation.Channel Unit Unit Unit Bool qV := ⟨(),(),(),(1 : ℝ),r⟩
++
++theorem chan_admitted (r : Bool) : Formation.admitted qBase (chan r) :=
++  ⟨⟨(),(),trivial,trivial,trivial,trivial,trivial,trivial⟩,trivial,rfl,trivial⟩
++
++theorem admitted_exact (c : Formation.Channel Unit Unit Unit Bool qV)
++    (hc : Formation.admitted qBase c) : c = chan c.role := by
++  rcases c with ⟨p,a,k,v,r⟩
++  cases p; cases a; cases k
++  have hv : some (1 : ℝ) = some v := hc.2.2.1
++  cases Option.some.inj hv
++  rfl
++
++/- Term data: L has terms (1,1), M has terms (1,2) on the two channels. -/
++def termL : Admitted qInput.input.anchored.base → ℝ := fun _ => 1
++def termM : Admitted qInput.input.anchored.base → ℝ := fun c => if c.val.role then 2 else 1
++
++theorem q_full_models :
++    Nonempty (FullExpansion qInput.input termL) ∧ Nonempty (FullExpansion qInput.input termM) :=
++  ⟨(primitive_reduct_exact qInput.input termL).mpr q_core,
++    (primitive_reduct_exact qInput.input termM).mpr q_core⟩
++
++theorem q_admitted_two :
++    Function.Bijective (fun r : Bool =>
++      (⟨chan r,chan_admitted r⟩ : Admitted qInput.input.anchored.base)) := by
++  constructor
++  · intro r s h
++    have := congrArg (fun c : Admitted qInput.input.anchored.base => c.val.role) h
++    simpa [chan] using this
++  · rintro ⟨c,hc⟩
++    exact ⟨c.role,Subtype.ext (admitted_exact c hc).symm⟩
++
++def idComparison : Comparison qInput qInput ℝ ℝ := ⟨rid,fun _ => rfl,id⟩
++
++theorem identity_in_six : idComparison ∈ I ℝ termL termM 6 := by
++  have h : StrictCoordinates qInput qInput rid := strict_refl
++  exact ⟨stage_zero_of_strict h,fun _ => ⟨h.exprAdm,h.exprDes⟩,fun _ => h.restriction,
++    fun _ => ⟨h.realization,h.cfgAdm,h.coherent,h.boundary⟩,fun _ => stage_four_of_strict h,
++    fun _ => stage_five_of_strict h,fun _ => h.role,fun hn => absurd hn (by decide)⟩
++
++theorem seven_empty : I ℝ termL termM 7 = ∅ := by
++  ext θ
++  constructor
++  · intro hθ
++    obtain ⟨h,J,_,hterm⟩ := (stage_seven_iff_strict ℝ termL termM θ).mp hθ
++    obtain ⟨c1,h1⟩ := (admitted_bijective h).2 ⟨chan true,chan_admitted true⟩
++    obtain ⟨c2,h2⟩ := (admitted_bijective h).2 ⟨chan false,chan_admitted false⟩
++    have e1 := hterm c1
++    have e2 := hterm c2
++    rw [h1] at e1
++    rw [h2] at e2
++    simp only [termL,termM,chan,if_true] at e1 e2
++    have : (2 : ℝ) = 1 := e1.symm.trans e2
++    norm_num at this
++  · intro hθ
++    exact False.elim hθ
++
++/- b(L,M) = 7: every earlier comparison set is nonempty, the Stage-7 set is
++   empty. The obstruction uses only single-valuedness of the term map. -/
++theorem first_branch_seven : FirstBranch ℝ termL termM 7 := by
++  refine ⟨seven_empty,?_⟩
++  intro j hj he
++  have hj6 : j ≤ (6 : Fin 8) := by omega
++  have hmem := nested ℝ termL termM j 6 hj6 identity_in_six
++  rw [he] at hmem
++  exact hmem
++
++theorem not_strict_seven : ¬ StrictIso ℝ qInput qInput termL termM := by
++  rw [iso_iff_stage_seven,seven_empty]
++  exact Set.not_nonempty_empty
++
++end
++end DSDFormal.Formation.B03
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB04.lean b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB04.lean
+new file mode 100644
+index 00000000..35f3c3f9
+--- /dev/null
++++ b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB04.lean
+@@ -0,0 +1,313 @@
++import DSDFormal.FormationB05
++
++/- B04 (Claude draft): V2 Thm 6.14 — strict base-fixed formation
++   isomorphism is reflexive, symmetric and transitive — on the B023
++   Reindex / StrictCoordinates interface, with an actual field-linear J
++   and E9 term compatibility on admitted channels.
++   The inverse value maps live over τ_Λ⁻¹ and are transported along
++   τ_Λ(τ_Λ⁻¹ k') = k' by an explicit Equiv.cast; every dependent step is
++   discharged by substitution lemmas, not by axioms.
++   Typed same-universe fragment with common support/signature; the
++   identification of 𝕜 with the base scalar field and ZFC coding are OPEN. -/
++namespace DSDFormal.Formation.B04
++
++universe u
++noncomputable section
++open L01 L02 B02 B023
++
++section Reindexing
++
++variable {E M P K R E' M' P' K' R' E'' M'' P'' K'' R'' : Type u}
++variable {V : K → Type u} {V' : K' → Type u} {V'' : K'' → Type u}
++
++def rid : Reindex E M P K R E M P K R V V where
++  expr := Equiv.refl E
++  mat := Equiv.refl M
++  cfg := Equiv.refl P
++  kind := Equiv.refl K
++  roleMap := Equiv.refl R
++  value := fun k => Equiv.refl (V k)
++
++/- Inverse fibre map over τ_Λ⁻¹ k', transported along τ_Λ(τ_Λ⁻¹ k') = k'. -/
++def rinv (f : Reindex E M P K R E' M' P' K' R' V V') :
++    Reindex E' M' P' K' R' E M P K R V' V where
++  expr := f.expr.symm
++  mat := f.mat.symm
++  cfg := f.cfg.symm
++  kind := f.kind.symm
++  roleMap := f.roleMap.symm
++  value := fun k' => ((f.value (f.kind.symm k')).trans
++    (Equiv.cast (congrArg V' (f.kind.apply_symm_apply k')))).symm
++
++def rcomp (f : Reindex E M P K R E' M' P' K' R' V V')
++    (g : Reindex E' M' P' K' R' E'' M'' P'' K'' R'' V' V'') :
++    Reindex E M P K R E'' M'' P'' K'' R'' V V'' where
++  expr := f.expr.trans g.expr
++  mat := f.mat.trans g.mat
++  cfg := f.cfg.trans g.cfg
++  kind := f.kind.trans g.kind
++  roleMap := f.roleMap.trans g.roleMap
++  value := fun k => (f.value k).trans (g.value (f.kind k))
++
++variable (f : Reindex E M P K R E' M' P' K' R' V V')
++
++/- The basic dependent computation: the inverse fibre map undoes the
++   forward one, up to the (propositional) kind equality τ⁻¹(τ k) = k. -/
++theorem symm_value_heq (k : K) (v : V k) :
++    HEq ((rinv f).value (f.kind k) (f.value k v)) v := by
++  have key : ∀ (j : K) (hj : j = k) (h : V' (f.kind j) = V' (f.kind k)),
++      HEq (((f.value j).trans (Equiv.cast h)).symm (f.value k v)) v := by
++    intro j hj h
++    subst hj
++    simp
++  exact key _ (f.kind.symm_apply_apply k) _
++
++theorem channel_symm_channel (c : Formation.Channel P M K R V) :
++    (rinv f).channel (f.channel c) = c := by
++  rcases c with ⟨p,a,k,v,r⟩
++  have key : ∀ (j : K) (hj : j = k) (w : V j), HEq w v →
++      (⟨p,a,j,w,r⟩ : Formation.Channel P M K R V) = ⟨p,a,k,v,r⟩ := by
++    intro j hj w hw
++    subst hj
++    cases hw
++    rfl
++  have h := key (f.kind.symm (f.kind k)) (f.kind.symm_apply_apply k)
++    ((rinv f).value (f.kind k) (f.value k v)) (symm_value_heq f k v)
++  simpa [Reindex.channel, rinv] using h
++
++theorem channel_trans (g : Reindex E' M' P' K' R' E'' M'' P'' K'' R'' V' V'')
++    (c : Formation.Channel P M K R V) :
++    (rcomp f g).channel c = g.channel (f.channel c) := rfl
++
++theorem channel_refl (c : Formation.Channel P M K R V) :
++    (rid : Reindex E M P K R E M P K R V V).channel c = c := rfl
++
++end Reindexing
++
++section Strict
++
++variable {E M P K R E' M' P' K' R' E'' M'' P'' K'' R'' S : Type u}
++variable {V : K → Type u} {V' : K' → Type u} {V'' : K'' → Type u}
++variable {Sig : MaterialSignature.{u}}
++variable {A : FixedInput E M P K R S V Sig}
++variable {B : FixedInput E' M' P' K' R' S V' Sig}
++variable {C : FixedInput E'' M'' P'' K'' R'' S V'' Sig}
++
++/- Dependent transport lemmas used for the inverse. -/
++theorem assignment_heq {D : Formation.Premodel E M P K R V} {j k : K} (hj : j = k)
++    (a : M) (w : V j) (v : V k) (hw : HEq w v) :
++    D.assignment j a = some w ↔ D.assignment k a = some v := by
++  subst hj
++  cases hw
++  rfl
++
++theorem zero_heq (z : (k : K) → V k) {j k : K} (hj : j = k) (w : V j)
++    (hw : HEq w (z k)) : w = z j := by
++  subst hj
++  exact eq_of_heq hw
++
++theorem strict_refl : StrictCoordinates A A rid := by
++  refine ⟨fun _ _ => Iff.rfl,fun _ _ => rfl,?_,?_,?_,?_,fun _ => Iff.rfl,fun _ => Iff.rfl,
++    fun _ _ => Iff.rfl,fun _ _ => Iff.rfl,fun _ => Iff.rfl,fun _ => Iff.rfl,fun _ => Iff.rfl,
++    fun _ _ _ => Iff.rfl,fun _ => rfl,?_,fun _ h => h,fun _ _ _ _ => Iff.rfl⟩
++  · intro e x s hs; exact hs
++  · intro e x s hs; exact hs
++  · intro p x s hs; exact hs
++  · intro p x s hs; exact hs
++  · intro k s hs
++    exact ⟨s,hs,fun _ => rfl,rfl⟩
++
++theorem strict_symm {f : Reindex E M P K R E' M' P' K' R' V V'}
++    (h : StrictCoordinates A B f) : StrictCoordinates B A (rinv f) := by
++  constructor
++  · intro r ys
++    have := h.relation r (f.mat.symm ∘ ys)
++    have hc : f.mat ∘ (f.mat.symm ∘ ys) = ys := by
++      funext x; simp
++    rw [hc] at this
++    exact this.symm
++  · intro i ys
++    have := h.annotation i (f.mat.symm ∘ ys)
++    have hc : f.mat ∘ (f.mat.symm ∘ ys) = ys := by
++      funext x; simp
++    rw [hc] at this
++    exact this.symm
++  · intro e x s hs
++    have := h.exprAnchorReflect (f.expr.symm e) (f.mat.symm x) s
++    simpa [rinv] using this (by simpa using hs)
++  · intro e x s hs
++    have := h.exprAnchor (f.expr.symm e) (f.mat.symm x) s (by simpa [rinv] using hs)
++    simpa using this
++  · intro p x s hs
++    have := h.cfgAnchorReflect (f.cfg.symm p) (f.mat.symm x) s
++    simpa [rinv] using this (by simpa using hs)
++  · intro p x s hs
++    have := h.cfgAnchor (f.cfg.symm p) (f.mat.symm x) s (by simpa [rinv] using hs)
++    simpa using this
++  · intro e
++    have := h.exprAdm (f.expr.symm e)
++    simpa [rinv] using this.symm
++  · intro e
++    have := h.exprDes (f.expr.symm e)
++    simpa [rinv] using this.symm
++  · intro e d
++    have := h.restriction (f.expr.symm e) (f.expr.symm d)
++    simpa [rinv] using this.symm
++  · intro e p
++    have := h.realization (f.expr.symm e) (f.cfg.symm p)
++    simpa [rinv] using this.symm
++  · intro p
++    have := h.cfgAdm (f.cfg.symm p)
++    simpa [rinv] using this.symm
++  · intro p
++    have := h.coherent (f.cfg.symm p)
++    simpa [rinv] using this.symm
++  · intro p
++    have := h.boundary (f.cfg.symm p)
++    simpa [rinv] using this.symm
++  · intro k' a' v'
++    obtain ⟨k,rfl⟩ := f.kind.surjective k'
++    obtain ⟨a,rfl⟩ := f.mat.surjective a'
++    obtain ⟨v,rfl⟩ := (f.value k).surjective v'
++    have hA := assignment_heq (D := A.input.anchored.base) (f.kind.symm_apply_apply k) a
++      ((rinv f).value (f.kind k) (f.value k v)) v (symm_value_heq f k v)
++    have hm : (rinv f).mat (f.mat a) = a := f.mat.symm_apply_apply a
++    rw [hm]
++    exact (h.graph k a v).symm.trans hA.symm
++  · intro k'
++    obtain ⟨k,rfl⟩ := f.kind.surjective k'
++    have hz : B.input.anchored.zero (f.kind k) = f.value k (A.input.anchored.zero k) :=
++      (h.zero k).symm
++    rw [hz]
++    exact zero_heq A.input.anchored.zero (f.kind.symm_apply_apply k) _
++      (symm_value_heq f k (A.input.anchored.zero k))
++  · intro k' t ht
++    obtain ⟨k,rfl⟩ := f.kind.surjective k'
++    have hne : A.input.sizes k ≠ none := h.sizeReflect k (by rw [ht]; simp)
++    obtain ⟨s,hs⟩ := Option.ne_none_iff_exists'.mp hne
++    obtain ⟨t0,ht0,hsz,hdel⟩ := h.sizeForward k s hs
++    rw [ht] at ht0
++    cases ht0
++    have key : ∀ (j : K) (hj : j = k) (g : V' (f.kind k) → V j),
++        (∀ v, HEq (g (f.value k v)) v) →
++        ∃ s', A.input.sizes j = some s' ∧ (∀ v', s'.size (g v') = t.size v') ∧
++          s'.delta = t.delta := by
++      intro j hj g hg
++      subst hj
++      refine ⟨s,hs,?_,hdel.symm⟩
++      intro v'
++      obtain ⟨v,rfl⟩ := (f.value j).surjective v'
++      rw [eq_of_heq (hg v)]
++      exact (hsz v).symm
++    exact key (f.kind.symm (f.kind k)) (f.kind.symm_apply_apply k)
++      ((rinv f).value (f.kind k)) (symm_value_heq f k)
++  · intro k' hk'
++    obtain ⟨k,rfl⟩ := f.kind.surjective k'
++    have : A.input.sizes k ≠ none := by
++      have e : (rinv f).kind (f.kind k) = k := f.kind.symm_apply_apply k
++      rw [e] at hk'
++      exact hk'
++    exact (size_presence_iff h k).mp this
++  · intro p a k r
++    have := h.role (f.cfg.symm p) (f.mat.symm a) (f.kind.symm k) (f.roleMap.symm r)
++    simpa [rinv] using this.symm
++
++theorem strict_trans {f : Reindex E M P K R E' M' P' K' R' V V'}
++    {g : Reindex E' M' P' K' R' E'' M'' P'' K'' R'' V' V''}
++    (hf : StrictCoordinates A B f) (hg : StrictCoordinates B C g) :
++    StrictCoordinates A C (rcomp f g) := by
++  constructor
++  · intro r xs
++    exact (hf.relation r xs).trans (hg.relation r (f.mat ∘ xs))
++  · intro i xs
++    exact (hg.annotation i (f.mat ∘ xs)).trans (hf.annotation i xs)
++  · intro e x s hs
++    exact hg.exprAnchor (f.expr e) (f.mat x) s (hf.exprAnchor e x s hs)
++  · intro e x s hs
++    exact hf.exprAnchorReflect e x s (hg.exprAnchorReflect (f.expr e) (f.mat x) s hs)
++  · intro p x s hs
++    exact hg.cfgAnchor (f.cfg p) (f.mat x) s (hf.cfgAnchor p x s hs)
++  · intro p x s hs
++    exact hf.cfgAnchorReflect p x s (hg.cfgAnchorReflect (f.cfg p) (f.mat x) s hs)
++  · intro e; exact (hf.exprAdm e).trans (hg.exprAdm (f.expr e))
++  · intro e; exact (hf.exprDes e).trans (hg.exprDes (f.expr e))
++  · intro e d; exact (hf.restriction e d).trans (hg.restriction (f.expr e) (f.expr d))
++  · intro e p; exact (hf.realization e p).trans (hg.realization (f.expr e) (f.cfg p))
++  · intro p; exact (hf.cfgAdm p).trans (hg.cfgAdm (f.cfg p))
++  · intro p; exact (hf.coherent p).trans (hg.coherent (f.cfg p))
++  · intro p; exact (hf.boundary p).trans (hg.boundary (f.cfg p))
++  · intro k a v
++    exact (hf.graph k a v).trans (hg.graph (f.kind k) (f.mat a) (f.value k v))
++  · intro k
++    change g.value (f.kind k) (f.value k (A.input.anchored.zero k)) = _
++    rw [hf.zero k,hg.zero (f.kind k)]
++    rfl
++  · intro k s hs
++    obtain ⟨t,ht,hsz,hd⟩ := hf.sizeForward k s hs
++    obtain ⟨u,hu,husz,hud⟩ := hg.sizeForward (f.kind k) t ht
++    exact ⟨u,hu,fun v => (husz (f.value k v)).trans (hsz v),hud.trans hd⟩
++  · intro k hk
++    exact hf.sizeReflect k (hg.sizeReflect (f.kind k) hk)
++  · intro p a k r
++    exact (hf.role p a k r).trans (hg.role (f.cfg p) (f.mat a) (f.kind k) (f.roleMap r))
++
++/- Strict base-fixed formation isomorphism with term data (Def 6.10 incl. E9). -/
++def StrictIso (𝕜 : Type u) [Field 𝕜]
++    (A : FixedInput E M P K R S V Sig) (B : FixedInput E' M' P' K' R' S V' Sig)
++    {W W' : Type u} [AddCommGroup W] [Module 𝕜 W] [AddCommGroup W'] [Module 𝕜 W']
++    (T : Admitted A.input.anchored.base → W) (T' : Admitted B.input.anchored.base → W') :
++    Prop :=
++  ∃ f : Reindex E M P K R E' M' P' K' R' V V', ∃ h : StrictCoordinates A B f,
++    ∃ J : W ≃ₗ[𝕜] W', ∀ c, J (T c) = T' (admittedMap h c)
++
++variable (𝕜 : Type u) [Field 𝕜]
++variable {W W' W'' : Type u}
++variable [AddCommGroup W] [Module 𝕜 W] [AddCommGroup W'] [Module 𝕜 W']
++variable [AddCommGroup W''] [Module 𝕜 W'']
++
++theorem iso_refl (T : Admitted A.input.anchored.base → W) : StrictIso 𝕜 A A T T := by
++  refine ⟨rid,strict_refl,LinearEquiv.refl 𝕜 W,?_⟩
++  intro c
++  rfl
++
++theorem iso_symm {T : Admitted A.input.anchored.base → W}
++    {T' : Admitted B.input.anchored.base → W'} (h : StrictIso 𝕜 A B T T') :
++    StrictIso 𝕜 B A T' T := by
++  obtain ⟨f,hs,J,hJ⟩ := h
++  refine ⟨(rinv f),strict_symm hs,J.symm,?_⟩
++  intro c'
++  obtain ⟨c,rfl⟩ := (admitted_bijective hs).2 c'
++  have hc : admittedMap (strict_symm hs) (admittedMap hs c) = c :=
++    Subtype.ext (channel_symm_channel f c.val)
++  rw [hc,← hJ c]
++  exact J.symm_apply_apply (T c)
++
++theorem iso_trans {T : Admitted A.input.anchored.base → W}
++    {T' : Admitted B.input.anchored.base → W'} {T'' : Admitted C.input.anchored.base → W''}
++    (h1 : StrictIso 𝕜 A B T T') (h2 : StrictIso 𝕜 B C T' T'') :
++    StrictIso 𝕜 A C T T'' := by
++  obtain ⟨f,hf,J,hJ⟩ := h1
++  obtain ⟨g,hg,K0,hK⟩ := h2
++  refine ⟨rcomp f g,strict_trans hf hg,J.trans K0,?_⟩
++  intro c
++  have hc : admittedMap (strict_trans hf hg) c = admittedMap hg (admittedMap hf c) :=
++    Subtype.ext rfl
++  rw [hc,← hK,← hJ]
++  rfl
++
++/- Link to the B05.1 staged interface: StrictIso is exactly nonemptiness
++   of the Stage-7 comparison set. -/
++theorem iso_iff_stage_seven (T : Admitted A.input.anchored.base → W)
++    (T' : Admitted B.input.anchored.base → W') :
++    StrictIso 𝕜 A B T T' ↔ (B05.I 𝕜 T T' 7).Nonempty := by
++  rw [B05.strict_nonempty_iff]
++  constructor
++  · rintro ⟨f,h,J,hJ⟩
++    exact ⟨⟨f,h.zero,J⟩,h,J,fun _ => rfl,hJ⟩
++  · rintro ⟨θ,h,J,_,hJ⟩
++    exact ⟨θ.index,h,J,hJ⟩
++
++end Strict
++
++end
++end DSDFormal.Formation.B04
+diff --git a/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB06.lean b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB06.lean
+new file mode 100644
+index 00000000..fe1d9eee
+--- /dev/null
++++ b/DSD_Audit/audits/formal_proof/lean_verification/DSDFormal/FormationB06.lean
+@@ -0,0 +1,115 @@
++import DSDFormal.FormationB05
++
++/- B06 (Claude draft): V2 Thm 6.17 (ii)–(iv) and Cor 6.18 on the B05.1
++   staged-comparison interface. Stage 4 is DERIVED from stages 1–3 here;
++   `stage_four_of_strict` (which presupposes full strict coordinates) is
++   not used. Typed same-universe fragment; Thm 6.17 (i) (truncation
++   determinacy) and the ZFC descriptor encoding are not claimed here. -/
++namespace DSDFormal.Formation.B06
++
++universe u
++noncomputable section
++open L01 L02 B02 B023 B05
++
++variable {E M P K R E' M' P' K' R' S : Type u}
++variable {V : K → Type u} {V' : K' → Type u}
++variable {Sig : MaterialSignature.{u}}
++variable {A : FixedInput E M P K R S V Sig}
++variable {B : FixedInput E' M' P' K' R' S V' Sig}
++variable {W W' : Type u}
++
++/- Thm 6.17 proof, first step: conditions through Stage 3 preserve and
++   reflect every conjunct of Ψ. Reflection uses surjectivity of Φ_E. -/
++theorem psi_iff_of_stages {θ : Comparison A B W W'}
++    (h1 : StageOne θ) (h2 : StageTwo θ) (h3 : StageThree θ) (p : P) :
++    Formation.psi A.input.anchored.base p ↔
++      Formation.psi B.input.anchored.base (θ.index.cfg p) := by
++  constructor
++  · rintro ⟨e,d,hr,hd,hz,ha,hc,hb⟩
++    exact ⟨θ.index.expr e,θ.index.expr d,(h2 e d).mp hr,(h1.exprDes d).mp hd,
++      (h3.realization d p).mp hz,(h3.cfgAdm p).mp ha,(h3.coherent p).mp hc,
++      (h3.boundary p).mp hb⟩
++  · rintro ⟨e,d,hr,hd,hz,ha,hc,hb⟩
++    obtain ⟨e0,rfl⟩ := θ.index.expr.surjective e
++    obtain ⟨d0,rfl⟩ := θ.index.expr.surjective d
++    exact ⟨e0,d0,(h2 e0 d0).mpr hr,(h1.exprDes d0).mpr hd,
++      (h3.realization d0 p).mpr hz,(h3.cfgAdm p).mpr ha,(h3.coherent p).mpr hc,
++      (h3.boundary p).mpr hb⟩
++
++/- Closure Clause IV + bijectivity of Φ_P: the Stage-4 condition follows. -/
++theorem stage_four_of_stages {θ : Comparison A B W W'}
++    (h1 : StageOne θ) (h2 : StageTwo θ) (h3 : StageThree θ) : StageFour θ := by
++  refine ⟨psi_iff_of_stages h1 h2 h3,?_⟩
++  ext y
++  constructor
++  · rintro ⟨p,hp,rfl⟩
++    exact (psi_iff_of_stages h1 h2 h3 p).mp hp
++  · intro hy
++    obtain ⟨p,rfl⟩ := θ.index.cfg.surjective y
++    exact ⟨p,(psi_iff_of_stages h1 h2 h3 p).mpr hy,rfl⟩
++
++/- Thm 6.17 (iii), first half: the carrier, kind, value-space and role
++   bijections of any comparison tuple induce a bijection of candidate-channel
++   universes (no stage condition needed). -/
++theorem stage_six_candidate_bijective (θ : Comparison A B W W') :
++    Function.Bijective θ.index.channel :=
++  B023.candidate_bijective
++
++variable (𝕜 : Type u) [Field 𝕜]
++variable [AddCommGroup W] [Module 𝕜 W] [AddCommGroup W'] [Module 𝕜 W']
++variable (T : Admitted A.input.anchored.base → W)
++variable (T' : Admitted B.input.anchored.base → W')
++
++theorem three_subset_four : I 𝕜 T T' 3 ⊆ I 𝕜 T T' 4 := by
++  intro θ h
++  change Requirements 𝕜 T T' θ 3 at h
++  change Requirements 𝕜 T T' θ 4
++  have h1 := h.one (by decide)
++  have h2 := h.two (by decide)
++  have h3 := h.three (by decide)
++  refine ⟨h.base,fun _ => h1,fun _ => h2,fun _ => h3,
++    fun _ => stage_four_of_stages h1 h2 h3,?_,?_,?_⟩ <;>
++    intro hn <;> exact absurd hn (by decide)
++
++/- Thm 6.17 (ii). -/
++theorem stage_three_eq_four : I 𝕜 T T' 3 = I 𝕜 T T' 4 :=
++  Set.Subset.antisymm (three_subset_four 𝕜 T T') (nested 𝕜 T T' 3 4 (by decide))
++
++/- Cor 6.18: whenever the first branching index is defined, it is not 4. -/
++theorem first_branch_ne_four (k : Fin 8) (hk : FirstBranch 𝕜 T T' k) : k ≠ 4 :=
++  L03.no_stage_four_branch (I 𝕜 T T') (stage_three_eq_four 𝕜 T T').symm k hk
++
++theorem not_first_branch_four : ¬ FirstBranch 𝕜 T T' 4 :=
++  fun h => first_branch_ne_four 𝕜 T T' 4 h rfl
++
++/- Thm 6.17 (iii), second half: Θ ∈ I_6 preserves and reflects admission. -/
++theorem stage_six_admitted_iff {θ : Comparison A B W W'} (h : θ ∈ I 𝕜 T T' 6)
++    (c : Formation.Channel P M K R V) :
++    Formation.admitted A.input.anchored.base c ↔
++      Formation.admitted B.input.anchored.base (θ.index.channel c) :=
++  B023.admitted_iff (coordinates_of_requirements 𝕜 T T' h (by decide)) c
++
++theorem stage_six_admitted_bijective {θ : Comparison A B W W'} (h : θ ∈ I 𝕜 T T' 6) :
++    Function.Bijective
++      (B023.admittedMap (coordinates_of_requirements 𝕜 T T' h (by decide))) :=
++  B023.admitted_bijective _
++
++/- Thm 6.17 (iv): every Θ ∈ I_7 induces a bijection of finite admitted
++   families and preserves finite composites under its term-space
++   isomorphism (the same J that is θ.term). -/
++theorem stage_seven_composites {θ : Comparison A B W W'} (h : θ ∈ I 𝕜 T T' 7) :
++    ∃ hs : StrictCoordinates A B θ.index,
++      Function.Bijective (fun G : Finset (Admitted A.input.anchored.base) =>
++        G.map (B023.admittedEquiv hs).toEmbedding) ∧
++      ∀ G : Finset (Admitted A.input.anchored.base),
++        θ.term (Formation.compose A.input.anchored.base T G) =
++          Formation.compose B.input.anchored.base T'
++            (G.map (B023.admittedEquiv hs).toEmbedding) := by
++  obtain ⟨hs,J,hJ,hterm⟩ := (stage_seven_iff_strict 𝕜 T T' θ).mp h
++  refine ⟨hs,B023.admitted_family_bijective hs,?_⟩
++  intro G
++  rw [← hJ]
++  exact B023.linear_composite_transport hs T T' J hterm G
++
++end
++end DSDFormal.Formation.B06
+-- 
+2.43.0
+

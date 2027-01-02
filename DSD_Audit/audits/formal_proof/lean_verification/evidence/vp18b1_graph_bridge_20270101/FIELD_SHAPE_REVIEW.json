@@ -1,0 +1,530 @@
+{
+  "fields": [
+    {
+      "field": "field",
+      "label_node": 0,
+      "pinned_degeneracy_tags": [
+        "GF2_FIELD"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 2
+    },
+    {
+      "field": "zero",
+      "label_node": 1,
+      "pinned_degeneracy_tags": [
+        "GF2_FIELD"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "distinguished_object",
+      "value_node": 0
+    },
+    {
+      "field": "one",
+      "label_node": 2,
+      "pinned_degeneracy_tags": [
+        "GF2_FIELD"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "distinguished_object",
+      "value_node": 1
+    },
+    {
+      "field": "add",
+      "label_node": 4,
+      "pinned_degeneracy_tags": [
+        "GF2_FIELD"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "algebra_specialized",
+      "value_node": 48
+    },
+    {
+      "field": "mul",
+      "label_node": 11,
+      "pinned_degeneracy_tags": [
+        "GF2_FIELD"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "algebra_specialized",
+      "value_node": 47
+    },
+    {
+      "field": "neg",
+      "label_node": 30,
+      "pinned_degeneracy_tags": [
+        "GF2_FIELD"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "algebra_specialized",
+      "value_node": 22
+    },
+    {
+      "field": "inv",
+      "label_node": 43,
+      "pinned_degeneracy_tags": [
+        "GF2_FIELD"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "algebra_specialized",
+      "value_node": 29
+    },
+    {
+      "field": "base",
+      "label_node": 55,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_BASE_ENCODING"
+      ],
+      "prior_status": "PARTIAL",
+      "review_shape": "single_graph",
+      "value_node": 51
+    },
+    {
+      "field": "support",
+      "label_node": 70,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_CARRIER"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 8
+    },
+    {
+      "field": "sig",
+      "label_node": 83,
+      "pinned_degeneracy_tags": [
+        "EMPTY_SIGNATURE_COMPONENTS"
+      ],
+      "prior_status": "PARTIAL_EMPTY_SIGNATURE",
+      "review_shape": "signature_record",
+      "value_node": 56
+    },
+    {
+      "field": "material_rel",
+      "label_node": 108,
+      "pinned_degeneracy_tags": [
+        "EMPTY_ELIGIBLE_OR_SYMBOL_FAMILY"
+      ],
+      "prior_status": "VACUOUS_EMPTY",
+      "review_shape": "relational_rows",
+      "value_node": 0
+    },
+    {
+      "field": "material_ann",
+      "label_node": 121,
+      "pinned_degeneracy_tags": [
+        "EMPTY_ELIGIBLE_OR_SYMBOL_FAMILY"
+      ],
+      "prior_status": "VACUOUS_EMPTY",
+      "review_shape": "nested_graph",
+      "value_node": 0
+    },
+    {
+      "field": "material",
+      "label_node": 96,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_CARRIER"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 23
+    },
+    {
+      "field": "expr",
+      "label_node": 136,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_CARRIER"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 33
+    },
+    {
+      "field": "config",
+      "label_node": 147,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_CARRIER"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 49
+    },
+    {
+      "field": "kinds",
+      "label_node": 157,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_CARRIER"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 65
+    },
+    {
+      "field": "roles",
+      "label_node": 162,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_CARRIER"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 78
+    },
+    {
+      "field": "value_spaces",
+      "label_node": 167,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_POINTED_VALUES"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "single_graph",
+      "value_node": 134
+    },
+    {
+      "field": "value_zero",
+      "label_node": 173,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_POINTED_VALUES"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "single_graph",
+      "value_node": 118
+    },
+    {
+      "field": "negligible_kinds",
+      "label_node": 181,
+      "pinned_degeneracy_tags": [
+        "EMPTY_ELIGIBLE_OR_SYMBOL_FAMILY"
+      ],
+      "prior_status": "VACUOUS_EMPTY",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 0
+    },
+    {
+      "field": "sizes",
+      "label_node": 187,
+      "pinned_degeneracy_tags": [
+        "EMPTY_ELIGIBLE_OR_SYMBOL_FAMILY"
+      ],
+      "prior_status": "VACUOUS_EMPTY",
+      "review_shape": "nested_graph",
+      "value_node": 0
+    },
+    {
+      "field": "thresholds",
+      "label_node": 192,
+      "pinned_degeneracy_tags": [
+        "EMPTY_ELIGIBLE_OR_SYMBOL_FAMILY"
+      ],
+      "prior_status": "VACUOUS_EMPTY",
+      "review_shape": "single_graph",
+      "value_node": 0
+    },
+    {
+      "field": "matdata",
+      "label_node": 196,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "single_graph",
+      "value_node": 69
+    },
+    {
+      "field": "active",
+      "label_node": 200,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "single_graph",
+      "value_node": 82
+    },
+    {
+      "field": "expr_anchors",
+      "label_node": 204,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "nested_graph",
+      "value_node": 91
+    },
+    {
+      "field": "cfg_anchors",
+      "label_node": 208,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "nested_graph",
+      "value_node": 93
+    },
+    {
+      "field": "expr_adm",
+      "label_node": 212,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 33
+    },
+    {
+      "field": "expr_des",
+      "label_node": 216,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 33
+    },
+    {
+      "field": "cfg_adm",
+      "label_node": 228,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 49
+    },
+    {
+      "field": "coherent",
+      "label_node": 232,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 49
+    },
+    {
+      "field": "boundary",
+      "label_node": 236,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 49
+    },
+    {
+      "field": "restriction",
+      "label_node": 220,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "relational_rows",
+      "value_node": 68
+    },
+    {
+      "field": "realization",
+      "label_node": 224,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "relational_rows",
+      "value_node": 81
+    },
+    {
+      "field": "role",
+      "label_node": 248,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "relational_rows",
+      "value_node": 152
+    },
+    {
+      "field": "assign_domains",
+      "label_node": 240,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "single_graph",
+      "value_node": 95
+    },
+    {
+      "field": "assign_maps",
+      "label_node": 244,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "nested_graph",
+      "value_node": 153
+    },
+    {
+      "field": "assign_graphs",
+      "label_node": 272,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "nested_graph",
+      "value_node": 153
+    },
+    {
+      "field": "local_domains",
+      "label_node": 276,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "paired_key_graph",
+      "value_node": 120
+    },
+    {
+      "field": "local_graphs",
+      "label_node": 280,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "nested_graph",
+      "value_node": 154
+    },
+    {
+      "field": "psi",
+      "label_node": 252,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 49
+    },
+    {
+      "field": "active_star",
+      "label_node": 256,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 23
+    },
+    {
+      "field": "desc",
+      "label_node": 260,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 49
+    },
+    {
+      "field": "cfg_class",
+      "label_node": 264,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 49
+    },
+    {
+      "field": "active_union",
+      "label_node": 268,
+      "pinned_degeneracy_tags": [],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 23
+    },
+    {
+      "field": "universe",
+      "label_node": 284,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_CHANNEL"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "relational_rows",
+      "value_node": 171
+    },
+    {
+      "field": "channel_pred",
+      "label_node": 288,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_CHANNEL"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "relational_rows",
+      "value_node": 171
+    },
+    {
+      "field": "channels",
+      "label_node": 292,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_CHANNEL"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "relational_rows",
+      "value_node": 171
+    },
+    {
+      "field": "W",
+      "label_node": 296,
+      "pinned_degeneracy_tags": [
+        "SINGLETON_CARRIER",
+        "ZERO_MODULE"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 104
+    },
+    {
+      "field": "W_zero",
+      "label_node": 300,
+      "pinned_degeneracy_tags": [
+        "ZERO_MODULE"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "distinguished_object",
+      "value_node": 83
+    },
+    {
+      "field": "W_add",
+      "label_node": 304,
+      "pinned_degeneracy_tags": [
+        "ZERO_MODULE"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "algebra_specialized",
+      "value_node": 156
+    },
+    {
+      "field": "W_neg",
+      "label_node": 308,
+      "pinned_degeneracy_tags": [
+        "ZERO_MODULE"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "algebra_specialized",
+      "value_node": 135
+    },
+    {
+      "field": "scalar",
+      "label_node": 312,
+      "pinned_degeneracy_tags": [
+        "ZERO_MODULE"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "algebra_specialized",
+      "value_node": 155
+    },
+    {
+      "field": "term",
+      "label_node": 316,
+      "pinned_degeneracy_tags": [
+        "ZERO_MODULE"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "single_graph",
+      "value_node": 186
+    },
+    {
+      "field": "families",
+      "label_node": 320,
+      "pinned_degeneracy_tags": [
+        "TWO_FINITE_FAMILIES"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "carrier_or_predicate_set",
+      "value_node": 174
+    },
+    {
+      "field": "composite",
+      "label_node": 324,
+      "pinned_degeneracy_tags": [
+        "ZERO_MODULE"
+      ],
+      "prior_status": "SPECIALIZED",
+      "review_shape": "single_graph",
+      "value_node": 189
+    }
+  ],
+  "prior_audit_sha256": "51c3e108c48c2c6e2c7fba8117d6e2ffb9d906f47cb2cdb86b4b9bd8062a1ae1",
+  "prior_counts": {
+    "PARTIAL": 1,
+    "PARTIAL_EMPTY_SIGNATURE": 1,
+    "SPECIALIZED": 48,
+    "VACUOUS_EMPTY": 5
+  },
+  "scope": "Tags nonexhaustive. No untagged field inferred nondegenerate. Shapes are prospective bridge obligations: e.g. empty material_ann/sizes families are not general graph encodings yet; local_graphs has paired (p,k) keys; algebra graphs require tuple domains and field/module laws. No automatic proof promotion.",
+  "shape_counts": {
+    "algebra_specialized": 7,
+    "carrier_or_predicate_set": 20,
+    "distinguished_object": 3,
+    "nested_graph": 7,
+    "paired_key_graph": 1,
+    "relational_rows": 7,
+    "signature_record": 1,
+    "single_graph": 9
+  },
+  "status": "MANUAL_SHAPE_AND_DEGENERACY_REVIEW_NOT_PROOF"
+}

@@ -1,0 +1,71 @@
+{
+  "artifact_id": 18376973583,
+  "artifact_sha256": "8cd8ed849ef7eed3d5d411233ec5489d518f790f80206a60c09260eac08a9b23",
+  "checker_negative_controls_rejected": 45,
+  "claude_vp16_independent_replay": "OPEN",
+  "decoded_descriptor_controls_rejected": 12,
+  "distinct_value_nodes": 37,
+  "failed_attempts": [
+    {
+      "artifact_id": 18377285302,
+      "cause": "Axiom V formula parenthesization (A -> B) iff C vs intended A -> (B iff C). Candidate corrected; original source unchanged.",
+      "run": 53077963260
+    },
+    {
+      "artifact_id": 18376768171,
+      "cause": "Strict unnecessarySeqFocus linter for four lines only; record, core and assembly strict pass; typed joint skipped. Tactic expression replacement.",
+      "run": 53078335384
+    }
+  ],
+  "graph_rows": 95,
+  "graph_tables": 28,
+  "job_id": 164362796583,
+  "manuscript_unchanged": true,
+  "official_535_prior_independent_101_vp14_19_vp15_34_unchanged": true,
+  "prior_bc_attempt2_core_assembly_byte_match": true,
+  "prior_vp13_vp14_vp15_vp16a_byte_match": true,
+  "raw_artifact_files_sha256": {
+    "DESCRIPTOR_CONTROLS.json": "a90a71d73aee70156a60ebc33592c3f86cac61ccc7740728a3e95e7322b5c349",
+    "SOURCE_DECODE_RESULT.json": "1edec695f772f955561ff77d668e2387846200d6b59f5746add6fc3aef97a9d3",
+    "algebra.log": "5ab7b0ab107fc4169571d567db7336927f3a3fb2f0c2888c7d01376b8a2b01d7",
+    "algebra_pinned.log": "6ce65bfd7eed24aeb93882c10fc3a630e76095ffe6fa81a2c1f769b95f79451b",
+    "assembly.log": "8ba1f2548264572c809ea140e304603373cd018b8524dc806eddb58e55cd26dd",
+    "checker_controls.log": "b2d66439dc18132f4372dd1ba0b2ea182ff9602263402b9803dbd26252600d62",
+    "core.log": "f9a444c9fad38455c74e61d53f9536c2c9bd568a2087a216bda14b0e71162c1a",
+    "generic.log": "15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a",
+    "omega.log": "2f44f50df710353d71f4c59c197060a73873f4669b7968cddd3fe1ac6f3410f8",
+    "pinned.log": "5ce5873824d243ecdd9e3dfb5653633b69cd74dd9cdc53d7a09f80329dca3845",
+    "record.log": "e8b38fc87f3f372d0b4d1314e8749f1004051b4616bd1082c6b6bc40c62fd6e6",
+    "transport_generic.log": "f106db9603e7f0730348dbebedd32c742377c8015c8683ed82fb07be1ec636e5",
+    "transport_pinned.log": "a303979d8c968097c4ebdadd217ff5a4439a6f5396bd67e1adc3e0ad7330fdc9",
+    "typed_joint.log": "66dec6e6683f83ce826274f10a162d6d842f9f68216c032cda18bdc9096d502a",
+    "typing.log": "96b07fa1f3e07030e39797cdf81b21ee0648ed949e9d97840f9f615eb0208fe4",
+    "vp15_checker_controls.log": "26c730633170a8e3b96ee52c3489df98cff676cf293085e96aa2d81bb983c9b8",
+    "vp16-assembly.zip": "8cd8ed849ef7eed3d5d411233ec5489d518f790f80206a60c09260eac08a9b23",
+    "vp16_checker_controls.log": "299d446b48905b0eb385228ce2db512301f688c3caa3345f798820a17b4c20d8",
+    "vp16bc_checker_controls.log": "85de86420737caafedc5cae2a67e8259e1004b78aba56bdeebc68089f969140c"
+  },
+  "record_labels": 55,
+  "roots": {
+    "assembly": 3,
+    "core": 29,
+    "record": 81,
+    "total": 117,
+    "typed_joint": 2,
+    "typing": 2
+  },
+  "run_id": 53078622795,
+  "scope": "One given exact injective 333-node record. Named field mapping, semantic formulas for I\u2013VII, specific typed interface predicates, actual GF(2)/zero module operations, least inductive object conditional on supplied inductive I and specific Separation; family-powerset via extensionality. Not full general descriptor equivalence, arbitrary-base proof, derived existence from ZFC proof system, or entire manuscript verification.",
+  "source_sha256": {
+    "VP16Assembly.lean": "740869f3db8a6ed4cc6ab186cb2ed6abc6492b7f79c647eddd9c5213481a96c6",
+    "VP16Core.lean": "9e9915c4006cd0cf1aee95fc2dc3d3404739a8f0ea333e4cc1711510120f7f44",
+    "VP16Record.lean": "6dfeeec3d2476baf328e40ae404482a54f3caad915b014d5aa33e576f9762088",
+    "VP16TypedJoint.lean": "60ff966f92e55092d93e076fade6c544aee833d6dcf22aaf44758b907700bfe8",
+    "VP16Typing.lean": "8f15d11cbf5fb84e2bb11feb37ada30846b4375f60d560d84bc4a89c23644640"
+  },
+  "standard_lean_dependencies_only": true,
+  "status": "VP16_JOINT_TYPED_STAGE_RECORD_KERNEL_PASS",
+  "strict_warning_as_error": true,
+  "tested_commit": "82f2f8f11db68b2e6aef96cf24547aad2c166f6b",
+  "vp17_realization_candidate": "NOT_COMPILED"
+}

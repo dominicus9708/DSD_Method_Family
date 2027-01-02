@@ -1,0 +1,399 @@
+{
+  "actual_source_roundtrip": true,
+  "chosen_leaves": [
+    {
+      "leaf_ast_sha256": "692f2fc17a3a61bf0204cba435775dbe4747aa97a53725a8f8241579dc623132",
+      "node": 9,
+      "path": "LLLLRL",
+      "selected_leaf": "record_body_l_l_l_l_r_l"
+    },
+    {
+      "leaf_ast_sha256": "1f9a1b7c464dcc6db1ae6b4f7167e4acc8b01262ae04105e232794efefce812b",
+      "node": 17,
+      "path": "LLLLL",
+      "selected_leaf": "record_body_l_l_l_l_l"
+    },
+    {
+      "leaf_ast_sha256": "fda4d5a2727b5db48591d83165c5d9cf8db6448fbade5cc93bacc3c4d5b0fa1b",
+      "node": 27,
+      "path": "LLLLRR",
+      "selected_leaf": "record_body_l_l_l_l_r_r"
+    },
+    {
+      "leaf_ast_sha256": "493de6de107fb67a73f45a9ea38313c93fa31735c7a8a6a9ef5fcb3b43282328",
+      "node": 66,
+      "path": "LLLRRR",
+      "selected_leaf": "record_body_l_l_l_r_r_r"
+    },
+    {
+      "leaf_ast_sha256": "b739e1bcc8950c342abd7aadb84b97ea47d2b4d1f6c556c3f2f78186ae55fa03",
+      "node": 71,
+      "path": "LLLRL",
+      "selected_leaf": "record_body_l_l_l_r_l"
+    },
+    {
+      "leaf_ast_sha256": "71c54eb7b48702ce43dffff85ed14cb5e796cd911b03fc08cc61904d6d7aa61e",
+      "node": 72,
+      "path": "LLLRRL",
+      "selected_leaf": "record_body_l_l_l_r_r_l"
+    },
+    {
+      "leaf_ast_sha256": "0b1f762d254acb1891c5bad1294907c50109f537fe552e60cf163747f4b22043",
+      "node": 80,
+      "path": "LLRLL",
+      "selected_leaf": "record_body_l_l_r_l_l"
+    },
+    {
+      "leaf_ast_sha256": "86290dcfe0b9e71ba5802c4343ed7b9ee944a13d75d69489c2bb4c7ac6b3d7f0",
+      "node": 94,
+      "path": "LLRLRL",
+      "selected_leaf": "record_body_l_l_r_l_r_l"
+    },
+    {
+      "leaf_ast_sha256": "7ba5cf4bee4c1ce05a1817f8b2fd47c6e7351e211b3b655599859a22feffd5d1",
+      "node": 105,
+      "path": "LLRLRR",
+      "selected_leaf": "record_body_l_l_r_l_r_r"
+    },
+    {
+      "leaf_ast_sha256": "e765632bcae11c3bd0695b42a906e9894f3a2755bb156cb91eae077268b303f8",
+      "node": 117,
+      "path": "LLRRLL",
+      "selected_leaf": "record_body_l_l_r_r_l_l"
+    },
+    {
+      "leaf_ast_sha256": "2c19678ca56fb9d3747d0e9a709115d6930092a3c2deb106a44179d839a6ecbe",
+      "node": 133,
+      "path": "LLRRLR",
+      "selected_leaf": "record_body_l_l_r_r_l_r"
+    },
+    {
+      "leaf_ast_sha256": "162c372522e5e374ec43c6046700487fcbffefb05e4f2fa08955e24c15ffbb16",
+      "node": 143,
+      "path": "LLRRRL",
+      "selected_leaf": "record_body_l_l_r_r_r_l"
+    },
+    {
+      "leaf_ast_sha256": "ff45a9e0b3a95c415b014d45560c8385e084db5c5fedc929f50939aeec8980ac",
+      "node": 151,
+      "path": "LLRRRR",
+      "selected_leaf": "record_body_l_l_r_r_r_r"
+    },
+    {
+      "leaf_ast_sha256": "ac1dd0e033d429878b7ed61cd4ea9bfdbd942342808d4d64cf10cf96997b52f8",
+      "node": 161,
+      "path": "LRLLL",
+      "selected_leaf": "record_body_l_r_l_l_l"
+    },
+    {
+      "leaf_ast_sha256": "be80e6b4972063ae099fc3362f3083393a43b49e353b1ee9e0a7427f04eb74bd",
+      "node": 166,
+      "path": "LRLLRL",
+      "selected_leaf": "record_body_l_r_l_l_r_l"
+    },
+    {
+      "leaf_ast_sha256": "36fe95311fb0abf0e3c5d2ee4b0fb312c9eb2d69cf208fbe634189b8607e9573",
+      "node": 172,
+      "path": "LRLLRR",
+      "selected_leaf": "record_body_l_r_l_l_r_r"
+    },
+    {
+      "leaf_ast_sha256": "3da480a8a53e6ce7ff263cc22fc63a134c4ba4f05f8851819d809cb67015391e",
+      "node": 178,
+      "path": "LRLRLL",
+      "selected_leaf": "record_body_l_r_l_r_l_l"
+    },
+    {
+      "leaf_ast_sha256": "48bf131e9c615bd4b17138e7d8436845a6936c84025c718a0cfe6901c656ac74",
+      "node": 185,
+      "path": "LRLRLR",
+      "selected_leaf": "record_body_l_r_l_r_l_r"
+    },
+    {
+      "leaf_ast_sha256": "64c040620fdf5ea04b1b9c080aaeb0277dac96a3444efda072bf79316224bf5c",
+      "node": 191,
+      "path": "LRLRRL",
+      "selected_leaf": "record_body_l_r_l_r_r_l"
+    },
+    {
+      "leaf_ast_sha256": "8c72c44157fcca67423158bfd93f533f85e5b6c811d5bb4f29453a98ada1519a",
+      "node": 195,
+      "path": "LRLRRR",
+      "selected_leaf": "record_body_l_r_l_r_r_r"
+    },
+    {
+      "leaf_ast_sha256": "288301c67ca84c3c10eb6499cf98830ab9aab27248e628c9d90411e536d14867",
+      "node": 199,
+      "path": "LRRLL",
+      "selected_leaf": "record_body_l_r_r_l_l"
+    },
+    {
+      "leaf_ast_sha256": "25be31998f59bb20500d52340ad082b21c415c2df75b166884c1f36d73e0c833",
+      "node": 203,
+      "path": "LRRLRL",
+      "selected_leaf": "record_body_l_r_r_l_r_l"
+    },
+    {
+      "leaf_ast_sha256": "6698bc203a0ba7f3970518020bbf4705185aeaa53c1a0d506a43b151dc45b5f2",
+      "node": 207,
+      "path": "LRRLRR",
+      "selected_leaf": "record_body_l_r_r_l_r_r"
+    },
+    {
+      "leaf_ast_sha256": "6e8ef0993d93950a5a91d350e4f363c046c3a6a4bc37b88a6db54e2a585885b6",
+      "node": 211,
+      "path": "LRRRLL",
+      "selected_leaf": "record_body_l_r_r_r_l_l"
+    },
+    {
+      "leaf_ast_sha256": "ad68c3cc9d6725408c4daa7e4f26ec551e13f066bd38ff807fd275c6a092c97d",
+      "node": 215,
+      "path": "LRRRLR",
+      "selected_leaf": "record_body_l_r_r_r_l_r"
+    },
+    {
+      "leaf_ast_sha256": "dec600531763d79b3aad099ab3c18d639c5c706ca762b6ab4996bf955a6a8ad4",
+      "node": 219,
+      "path": "LRRRRL",
+      "selected_leaf": "record_body_l_r_r_r_r_l"
+    },
+    {
+      "leaf_ast_sha256": "c389d092f48446d93e51fea480689dde51d1ef6c82d4a0bd61ec9a3418b17cd1",
+      "node": 223,
+      "path": "LRRRRR",
+      "selected_leaf": "record_body_l_r_r_r_r_r"
+    },
+    {
+      "leaf_ast_sha256": "617dc182b4869be5a4a16bf6666599824141e0f280a4739c3509fa71b986f142",
+      "node": 227,
+      "path": "RLLLL",
+      "selected_leaf": "record_body_r_l_l_l_l"
+    },
+    {
+      "leaf_ast_sha256": "f61bd7f5c883c2f6d0b503f623495b83232852460671515cea852502842f2ec5",
+      "node": 231,
+      "path": "RLLLRL",
+      "selected_leaf": "record_body_r_l_l_l_r_l"
+    },
+    {
+      "leaf_ast_sha256": "5bed2f15052b2749d2c288f6e69733bc5eced9b6915c3b82419f750a852055b1",
+      "node": 235,
+      "path": "RLLLRR",
+      "selected_leaf": "record_body_r_l_l_l_r_r"
+    },
+    {
+      "leaf_ast_sha256": "3fa852ce23a0b22241aec01d4459ee7c21b9e7c3289aecc18fd04d744caf6967",
+      "node": 239,
+      "path": "RLLRLL",
+      "selected_leaf": "record_body_r_l_l_r_l_l"
+    },
+    {
+      "leaf_ast_sha256": "f7352afcd799d43035f21bf4e10a876070e1d8229b8511591f4218413d5125c6",
+      "node": 243,
+      "path": "RLLRLR",
+      "selected_leaf": "record_body_r_l_l_r_l_r"
+    },
+    {
+      "leaf_ast_sha256": "987567450cbfe26c44227e774e0c5697bba21336022ddda93e2be38006208918",
+      "node": 247,
+      "path": "RLLRRL",
+      "selected_leaf": "record_body_r_l_l_r_r_l"
+    },
+    {
+      "leaf_ast_sha256": "1acb62577fab36aeb0ef83d75a3ef8b75c14294f44c804defaecd4053db8de95",
+      "node": 251,
+      "path": "RLLRRR",
+      "selected_leaf": "record_body_r_l_l_r_r_r"
+    },
+    {
+      "leaf_ast_sha256": "ffb872e51215ddbb443114f61ad6dcf0ad0078147b4e6a6b06fa832734a2c583",
+      "node": 255,
+      "path": "RLRLL",
+      "selected_leaf": "record_body_r_l_r_l_l"
+    },
+    {
+      "leaf_ast_sha256": "938986ddce07acb04816c4dbb93aec053bfb96b0a547aa8bf20dd2f6e4e54b07",
+      "node": 259,
+      "path": "RLRLRL",
+      "selected_leaf": "record_body_r_l_r_l_r_l"
+    },
+    {
+      "leaf_ast_sha256": "a4897e56a9bee69304d13a24bc8fea0792c3c45e3f62be2ac19bad95005cea1b",
+      "node": 263,
+      "path": "RLRLRR",
+      "selected_leaf": "record_body_r_l_r_l_r_r"
+    },
+    {
+      "leaf_ast_sha256": "b74b5e51a2003fd21863ca4c4e51a4328f6b92be3d92ba780949d956d1980aba",
+      "node": 267,
+      "path": "RLRRLL",
+      "selected_leaf": "record_body_r_l_r_r_l_l"
+    },
+    {
+      "leaf_ast_sha256": "0d4bfeb9adbde49bd936f55a94ef00c7a5b9509cfe4b0af9148d233a617cda7b",
+      "node": 271,
+      "path": "RLRRLR",
+      "selected_leaf": "record_body_r_l_r_r_l_r"
+    },
+    {
+      "leaf_ast_sha256": "7ce3ed1b11ce0aa276000ff2ec540577dce65859aa3d9b97d9af26a829553b67",
+      "node": 275,
+      "path": "RLRRRL",
+      "selected_leaf": "record_body_r_l_r_r_r_l"
+    },
+    {
+      "leaf_ast_sha256": "7083a4f4b1f786f5885a6b9787c219f9c1f23cb60ce061c07c132cc8fa8583c4",
+      "node": 279,
+      "path": "RLRRRR",
+      "selected_leaf": "record_body_r_l_r_r_r_r"
+    },
+    {
+      "leaf_ast_sha256": "886c30f882ea5d2f24d1db02f209bf91e03842587b1db20a9011bf9e1416aea3",
+      "node": 283,
+      "path": "RRLLL",
+      "selected_leaf": "record_body_r_r_l_l_l"
+    },
+    {
+      "leaf_ast_sha256": "cc41a4681c4efe3dae0a7d8cced1d6fafab1c2a46286b06b68d977eddb9f3d92",
+      "node": 287,
+      "path": "RRLLRL",
+      "selected_leaf": "record_body_r_r_l_l_r_l"
+    },
+    {
+      "leaf_ast_sha256": "7a24daeeb9568a2ad612a5893e6031dc6a249fcd3bc591d3bbcf924c4e2adf90",
+      "node": 291,
+      "path": "RRLLRR",
+      "selected_leaf": "record_body_r_r_l_l_r_r"
+    },
+    {
+      "leaf_ast_sha256": "2b4384c96c92ca6d43f5347fd50024268cdeb7e19b36c3e354a011b3554bf338",
+      "node": 295,
+      "path": "RRLRLL",
+      "selected_leaf": "record_body_r_r_l_r_l_l"
+    },
+    {
+      "leaf_ast_sha256": "9057102d810f9198ef54522ef4be66c52fcfb3a3ed42d066ed87a48c8c74e1c6",
+      "node": 299,
+      "path": "RRLRLR",
+      "selected_leaf": "record_body_r_r_l_r_l_r"
+    },
+    {
+      "leaf_ast_sha256": "da87c2e592278a94a5b58fcf740396f7725d9f78a021db65fc2376822e65085c",
+      "node": 303,
+      "path": "RRLRRL",
+      "selected_leaf": "record_body_r_r_l_r_r_l"
+    },
+    {
+      "leaf_ast_sha256": "48635d6d50f74f85f4b5349353aa8dfac9cd7c20c514f0c5e1ca3eef533ec62c",
+      "node": 307,
+      "path": "RRLRRR",
+      "selected_leaf": "record_body_r_r_l_r_r_r"
+    },
+    {
+      "leaf_ast_sha256": "85bcf75e82b10bffa4504cc00edb07267b73550a56904fe1fb031659388ad109",
+      "node": 311,
+      "path": "RRRLL",
+      "selected_leaf": "record_body_r_r_r_l_l"
+    },
+    {
+      "leaf_ast_sha256": "36918bdba9770e4ddcb96b5742cf2428c330e82f8dc82fb1b3f1b2fc4eac699a",
+      "node": 315,
+      "path": "RRRLRL",
+      "selected_leaf": "record_body_r_r_r_l_r_l"
+    },
+    {
+      "leaf_ast_sha256": "04d4fd4d4d125b9400ace89a6a8a67f64f38468021a8c80d6c7abe441e7cae6c",
+      "node": 319,
+      "path": "RRRLRR",
+      "selected_leaf": "record_body_r_r_r_l_r_r"
+    },
+    {
+      "leaf_ast_sha256": "43b6cd4bc266e05ecc975a0e7f1d4d5d7653411afd1d3bd02e4a8e081b76fb30",
+      "node": 323,
+      "path": "RRRRLL",
+      "selected_leaf": "record_body_r_r_r_r_l_l"
+    },
+    {
+      "leaf_ast_sha256": "afdd1ec9c9c5984a9781ff0e39e641e0617195d34f79405a879f8911ab65f813",
+      "node": 327,
+      "path": "RRRRLR",
+      "selected_leaf": "record_body_r_r_r_r_l_r"
+    },
+    {
+      "leaf_ast_sha256": "fdcd52e24054cdc61057f2b475b18cfbb825178106ef22d8bd5a4cae7acf5ffa",
+      "node": 330,
+      "path": "RRRRRL",
+      "selected_leaf": "record_body_r_r_r_r_r_l"
+    },
+    {
+      "leaf_ast_sha256": "4c92991ac91f2fd4f469fd30a7c98e8eda015c5320a0fab1b88aa36218fff104",
+      "node": 331,
+      "path": "RRRRRR",
+      "selected_leaf": "record_body_r_r_r_r_r_r"
+    }
+  ],
+  "domain_nodes": [
+    9,
+    17,
+    27,
+    66,
+    71,
+    72,
+    80,
+    94,
+    105,
+    117,
+    133,
+    143,
+    151,
+    161,
+    166,
+    172,
+    178,
+    185,
+    191,
+    195,
+    199,
+    203,
+    207,
+    211,
+    215,
+    219,
+    223,
+    227,
+    231,
+    235,
+    239,
+    243,
+    247,
+    251,
+    255,
+    259,
+    263,
+    267,
+    271,
+    275,
+    279,
+    283,
+    287,
+    291,
+    295,
+    299,
+    303,
+    307,
+    311,
+    315,
+    319,
+    323,
+    327,
+    330,
+    331
+  ],
+  "or_tree_nodes": 109,
+  "original_other_module_hashes_unchanged": true,
+  "original_source_sha256": "189449193f54b83e34274041651f68f1aa507b96cf3572e8c3f284536f222a32",
+  "original_universal_ast_sha256": "5a68d90e23832f9449d7d56145ecdc2984815ef3b069f79f6e0362e0c40eaa47",
+  "patched_source_sha256": "98a9e590c7399bb7c901d2a64221c67cd62d373fbbc9b8bec7758a9c08093d2f",
+  "root_ast_sha256": "2a65fc2965e9794dc36b963b3e2e03a35c51035984a87942bc00c67f84a92892",
+  "status": "RECORD_LABELS_PROOF_REFACTORED_NOT_KERNEL"
+}

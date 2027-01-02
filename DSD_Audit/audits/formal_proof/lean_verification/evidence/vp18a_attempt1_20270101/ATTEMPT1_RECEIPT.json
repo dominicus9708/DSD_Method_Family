@@ -1,0 +1,12 @@
+{
+  "status": "FAILED_MATERIAL_REWRITE_TACTIC_SIZE_PASS",
+  "run_id": 53122566853,
+  "job_id": 164500967103,
+  "artifact_id": 18394652659,
+  "tested_commit": "78039e34f63fa12ecfcf9592741c3bf11d7b75a4",
+  "artifact_sha256": "17a2d9b3346eb4eff953bd22f40b7e8d064e6dd6a8d10dfb32b34909524ca327",
+  "size_roots_strict_pass": 4,
+  "material_gate": "FAIL (projection normalization missing, contaminated dependent roots not counted)",
+  "examples": "SKIPPED",
+  "repair": "normalize hypothesis (x,s).1 = a.val to x = a.val via change; all propositions unchanged"
+}

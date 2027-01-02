@@ -1,0 +1,47 @@
+VP16Core.lean:288:16: error: tactic 'introN' failed, insufficient number of binders
+case refine_5
+U : Type u_1
+mem : U → U → Prop
+f : Fin 333 → U
+hD : Exact mem fastKids f
+p k a : U
+⊢ M mem (pinned f) Label.fld_config p → LocalIn mem (pinned f) Label.fld_local_domains p k a ↔
+    InMapped mem (pinned f) Label.fld_assign_domains k a ∧ InMapped mem (pinned f) Label.fld_active p a
+VP16Core.lean:293:18: error: tactic 'introN' failed, insufficient number of binders
+case refine_6
+U : Type u_1
+mem : U → U → Prop
+f : Fin 333 → U
+hD : Exact mem fastKids f
+p k a v : U
+⊢ M mem (pinned f) Label.fld_config p → LocalGraph mem (pinned f) Label.fld_local_graphs p k a v ↔
+    Nested mem (pinned f) Label.fld_assign_graphs k a v ∧ InMapped mem (pinned f) Label.fld_active p a
+'DSDFormal.VP16Core.in_mapped_exact' does not depend on any axioms
+'DSDFormal.VP16Core.nested_exact' does not depend on any axioms
+'DSDFormal.VP16Core.norm_mat' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_active' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_domain' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_val' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_local_domain_key' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_expr_anchor' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_cfg_anchor' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_assign_map' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_assign_graph' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_local_graph_key' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_local_domain' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_local_graph' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.norm_restriction' depends on axioms: [propext]
+'DSDFormal.VP16Core.norm_realization' depends on axioms: [propext]
+'DSDFormal.VP16Core.norm_role' depends on axioms: [propext]
+'DSDFormal.VP16Core.norm_universe' depends on axioms: [propext]
+'DSDFormal.VP16Core.norm_channel_pred' depends on axioms: [propext]
+'DSDFormal.VP16Core.norm_channels' depends on axioms: [propext]
+'DSDFormal.VP16Core.norm_psi' depends on axioms: [propext]
+'DSDFormal.VP16Core.axiom_I' depends on axioms: [propext]
+'DSDFormal.VP16Core.axiom_II' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.axiom_III' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.closure_IV' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.axiom_V' depends on axioms: [propext, sorryAx, Quot.sound]
+'DSDFormal.VP16Core.closure_VI' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP16Core.empty_interfaces' depends on axioms: [propext]
+'DSDFormal.VP16Core.joint_core_and_closures' depends on axioms: [propext, sorryAx, Quot.sound]

@@ -1,0 +1,3 @@
+# B12 initial CI failure
+
+Tested 85c6b7cfc84b1ad0c2233677078c5d22036a54f8, push run 52408267215 job 162113604444 failed. PR run 52408273530 was still running when this repair was prepared. Stage 7 record literal layout caused parser rejection and downstream failures of its projections. Two partial term tests included unused AddCommGroup W. Repair: multiline literal, explicitly omit unused instance in those theorems, explicit T inference at stage_seven_term. All 21 intended statements and substantive assumptions preserved; no warning suppression. B11 447 remains latest confirmed. Source V2/main unchanged.

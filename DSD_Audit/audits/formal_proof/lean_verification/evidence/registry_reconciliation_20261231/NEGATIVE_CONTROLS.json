@@ -1,0 +1,62 @@
+{
+  "controls": {
+    "candidate_changed_formula": {
+      "detail": "not exact approved candidate proof substitution",
+      "rejected": true
+    },
+    "candidate_nonproof_change_unpinned": {
+      "detail": "not exact approved candidate proof substitution",
+      "rejected": true
+    },
+    "changed_citation": {
+      "detail": "unresolved citation",
+      "rejected": true
+    },
+    "changed_existence_quantifier": {
+      "detail": "unreviewed math discrepancies: [{'block': 6, 'EN_line': 202, 'KR_line': 207, 'kind': 'definition', 'field': 'ordered_display'}]",
+      "rejected": true
+    },
+    "changed_implication": {
+      "detail": "unreviewed math discrepancies: [{'block': 17, 'EN_line': 307, 'KR_line': 314, 'kind': 'axiom', 'field': 'ordered_display'}]",
+      "rejected": true
+    },
+    "changed_inline_exception_prose": {
+      "detail": "reviewed zero-index prose anchor changed",
+      "rejected": true
+    },
+    "changed_label": {
+      "detail": "unresolved reference",
+      "rejected": true
+    },
+    "changed_reverse_map": {
+      "detail": "input manifest mismatch: A_REVERSE_DELTA.json",
+      "rejected": true
+    },
+    "changed_review": {
+      "detail": "input manifest mismatch: reviews/A_ADDENDUM_B103_GPT_REVIEW.md",
+      "rejected": true
+    },
+    "changed_source_operator": {
+      "detail": "unreviewed math discrepancies: [{'block': 3, 'EN_line': 126, 'KR_line': 129, 'kind': 'subsection', 'field': 'inline_multiset'}]",
+      "rejected": true
+    },
+    "claude_changed_row": {
+      "detail": "input manifest mismatch: B103_535_claude_replay_audit.log",
+      "rejected": true
+    },
+    "gpt_duplicate_report": {
+      "detail": "input manifest mismatch: B103_d4baedbf_dependencies.txt",
+      "rejected": true
+    },
+    "missing_proof_environment": {
+      "detail": "unbalanced environment proof",
+      "rejected": true
+    },
+    "removed_basis_vector_name": {
+      "detail": "reviewed basis-vector prose anchor changed",
+      "rejected": true
+    }
+  },
+  "count": 14,
+  "status": "PASS_ALL_NEGATIVE_CONTROLS_REJECTED"
+}

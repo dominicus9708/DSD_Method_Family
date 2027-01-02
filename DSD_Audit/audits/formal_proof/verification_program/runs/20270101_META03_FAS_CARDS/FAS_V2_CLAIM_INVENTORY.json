@@ -1,0 +1,3086 @@
+{
+  "cards": [
+    {
+      "EN": {
+        "end_line": 222,
+        "environment": "definition",
+        "number": "2.1",
+        "proof": null,
+        "section": 2,
+        "section_title": "Formal Setting, Signature, and Models",
+        "sha256": "21ce5bd27b3684f0a59b279aa6313a040d622b1013efebb4e01cb0b6fff475aa",
+        "start_line": 202,
+        "title": "Primitive and derived vocabulary"
+      },
+      "KR": {
+        "end_line": 228,
+        "environment": "definition",
+        "number": "2.1",
+        "proof": null,
+        "section": 2,
+        "section_title": "형식적 설정, 서명 및 모형",
+        "sha256": "92dd8b4e103bfc44ecd27b96f6af7d9d178f68d1932c8d756d125b66a833055a",
+        "start_line": 207,
+        "title": "원시 어휘와 유도 어휘"
+      },
+      "id": "FAS-V2-001",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 228,
+        "environment": "definition",
+        "number": "2.2",
+        "proof": null,
+        "section": 2,
+        "section_title": "Formal Setting, Signature, and Models",
+        "sha256": "0942fbfebc2a3076e4396fed182966f6735517e0e1fe87bcdc1d24efb54b433c",
+        "start_line": 224,
+        "title": "Primitive formation core and full model"
+      },
+      "KR": {
+        "end_line": 234,
+        "environment": "definition",
+        "number": "2.2",
+        "proof": null,
+        "section": 2,
+        "section_title": "형식적 설정, 서명 및 모형",
+        "sha256": "a473f59cb236cde88e21b23d871fd0f697f22cddef8b155f53412eaa91e03a71",
+        "start_line": 230,
+        "title": "원시 형성 핵심과 완전 모형"
+      },
+      "id": "FAS-V2-002",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 238,
+        "environment": "definition",
+        "number": "2.3",
+        "proof": null,
+        "section": 2,
+        "section_title": "Formal Setting, Signature, and Models",
+        "sha256": "5ab8993cf6341bfe674ae9a97e633bf34925c7ffb73ec59eb73b20a7d8261ae6",
+        "start_line": 230,
+        "title": "Formation-finite model"
+      },
+      "KR": {
+        "end_line": 244,
+        "environment": "definition",
+        "number": "2.3",
+        "proof": null,
+        "section": 2,
+        "section_title": "형식적 설정, 서명 및 모형",
+        "sha256": "8d0bd40e3d71b3230348f7393ab5d11b2bd38ff3a01cf3881a24ec70e422e113",
+        "start_line": 236,
+        "title": "형성 유한 모형"
+      },
+      "id": "FAS-V2-003",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 272,
+        "environment": "definition",
+        "number": "2.4",
+        "proof": null,
+        "section": 2,
+        "section_title": "Formal Setting, Signature, and Models",
+        "sha256": "d2009c00a4d551f89ea79aa32f32b0e7fb13fcb8838d0af8c8503107796c7a8b",
+        "start_line": 243,
+        "title": "Stage truncations and formation reductions"
+      },
+      "KR": {
+        "end_line": 279,
+        "environment": "definition",
+        "number": "2.4",
+        "proof": null,
+        "section": 2,
+        "section_title": "형식적 설정, 서명 및 모형",
+        "sha256": "bad883cabd094dfa1cfc42094bc0267cb8dd9cd3aa9a84e06e59912888d4aa4c",
+        "start_line": 249,
+        "title": "단계 절단과 형성 환원"
+      },
+      "id": "FAS-V2-004",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 294,
+        "environment": "proposition",
+        "number": "2.5",
+        "proof": {
+          "end_line": 298,
+          "sha256": "70912c601098d47b63b4c0bd5c5fdc96484768c079bcc8ea99fd0dab2d8864bd",
+          "start_line": 295
+        },
+        "section": 2,
+        "section_title": "Formal Setting, Signature, and Models",
+        "sha256": "79d4d52378246633583aeb83fb22b42654834d3d62f9d16a4a6e2264cf05b6e1",
+        "start_line": 284,
+        "title": "Formation-reduction laws"
+      },
+      "KR": {
+        "end_line": 301,
+        "environment": "proposition",
+        "number": "2.5",
+        "proof": {
+          "end_line": 305,
+          "sha256": "a5f9c7eb8517f02db9f40bd0558b0a0208b6d844ea31c2d5f33694406bc812eb",
+          "start_line": 302
+        },
+        "section": 2,
+        "section_title": "형식적 설정, 서명 및 모형",
+        "sha256": "a4d721fcceba6ad17e3b60ec35515098606e6b6feb37dca9e40a715de573b1f8",
+        "start_line": 291,
+        "title": "형성 환원 법칙"
+      },
+      "id": "FAS-V2-005",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 313,
+        "environment": "axiom",
+        "number": "I",
+        "proof": null,
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "6fdaf6436a389564470c18bd17c0266d9014c0ffe704b45bdd3f7d35289fc20c",
+        "start_line": 307,
+        "title": "Structural prerequisite of expression describability"
+      },
+      "KR": {
+        "end_line": 320,
+        "environment": "axiom",
+        "number": "I",
+        "proof": null,
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "42e9ea9c233d86674615d11e11efba5f3c002d5c80edb55953cc0cb4e12ea6a7",
+        "start_line": 314,
+        "title": "표현식 기술가능성의 구조적 전제"
+      },
+      "id": "FAS-V2-006",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 328,
+        "environment": "axiom",
+        "number": "II",
+        "proof": null,
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "25a1edf4a0a307d3e9daf8345a028fe903f36364f4826a067406439c39bf8607",
+        "start_line": 315,
+        "title": "Soundness of restricted expression"
+      },
+      "KR": {
+        "end_line": 335,
+        "environment": "axiom",
+        "number": "II",
+        "proof": null,
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "03021f0e5946d69f99767b28b6a945593845e536dcf9942f2b32b435ca01187c",
+        "start_line": 322,
+        "title": "제한 표현식의 건전성"
+      },
+      "id": "FAS-V2-007",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 334,
+        "environment": "remark",
+        "number": "3.1",
+        "proof": null,
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "d9e8492456c4ecae859e3a344e4c66c14253ce4d97c39544988f4a499f6d8747",
+        "start_line": 330,
+        "title": "Distinct scopes of Axioms I and II"
+      },
+      "KR": {
+        "end_line": 341,
+        "environment": "remark",
+        "number": "3.1",
+        "proof": null,
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "a8754fbd475105c1971a45d9ff0f390e3dd63dc04ad73bf174deacfd3491b876",
+        "start_line": 337,
+        "title": "공리 I과 II의 서로 다른 적용 범위"
+      },
+      "id": "FAS-V2-008",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 344,
+        "environment": "axiom",
+        "number": "III",
+        "proof": null,
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "eb1596259f1005e7f1fc2c2923ef309c73698c0f460d57b75e119c64a2a2c6d7",
+        "start_line": 336,
+        "title": "Soundness of configuration realization"
+      },
+      "KR": {
+        "end_line": 351,
+        "environment": "axiom",
+        "number": "III",
+        "proof": null,
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "026be4f3b95a359036a946765c3b77331a9beb9316f1a7ad401aeb0e9fd1fd14",
+        "start_line": 343,
+        "title": "배치 실현의 건전성"
+      },
+      "id": "FAS-V2-009",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 357,
+        "environment": "closureclause",
+        "number": "IV",
+        "proof": null,
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "c87c55c11ca524cf8bf8734753f6121a1855ccb90a5b0cc5e264e01d30f0bee6",
+        "start_line": 346,
+        "title": "Configuration describability criterion"
+      },
+      "KR": {
+        "end_line": 364,
+        "environment": "closureclause",
+        "number": "IV",
+        "proof": null,
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "6b18b72f4872241f575f1e522c21428e92665d5c8baf45d8cb9bbda906673a4d",
+        "start_line": 353,
+        "title": "배치 기술가능성 판정 기준"
+      },
+      "id": "FAS-V2-010",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 362,
+        "environment": "remark",
+        "number": "3.2",
+        "proof": null,
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "0edd2e0cd66ee22d740f6b3babfa3a1389fa068e5bb1c2dfd09691a881665fc9",
+        "start_line": 359,
+        "title": "Identity restriction"
+      },
+      "KR": {
+        "end_line": 369,
+        "environment": "remark",
+        "number": "3.2",
+        "proof": null,
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "2b882efa29738d3a267dcd044ec06ade026b6f49f948b8fb95b4ff8dde9301a7",
+        "start_line": 366,
+        "title": "항등 제한"
+      },
+      "id": "FAS-V2-011",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 388,
+        "environment": "axiom",
+        "number": "V",
+        "proof": null,
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "caec3b935fe4f1e33c0515695c254b459710f739294a1b20a9c7d58349369823",
+        "start_line": 381,
+        "title": "Quantity-specific assignment principle"
+      },
+      "KR": {
+        "end_line": 397,
+        "environment": "axiom",
+        "number": "V",
+        "proof": null,
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "6520bfea07d9ee88e450bb7735cf250816f3029b4bde60b345b1f0abb7aab32e",
+        "start_line": 389,
+        "title": "양 종류별 할당 원리"
+      },
+      "id": "FAS-V2-012",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 424,
+        "environment": "closureclause",
+        "number": "VI",
+        "proof": null,
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "b0551020e0a72b0d4c366eda2f5a97550a455f646adfbc6da149a76111e9e727",
+        "start_line": 412,
+        "title": "Component-channel formation principle"
+      },
+      "KR": {
+        "end_line": 434,
+        "environment": "closureclause",
+        "number": "VI",
+        "proof": null,
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "8817982dfc2bebf3b5e01454d9fcf735d38e402e549e120d19a35efc3c4fb546",
+        "start_line": 422,
+        "title": "성분 채널 형성 원리"
+      },
+      "id": "FAS-V2-013",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 447,
+        "environment": "closureclause",
+        "number": "VII",
+        "proof": null,
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "f87a996d53c9ebededa20c702962423cc24be71f4e9af37ad1c3045541333171",
+        "start_line": 433,
+        "title": "Finite composite-description principle"
+      },
+      "KR": {
+        "end_line": 457,
+        "environment": "closureclause",
+        "number": "VII",
+        "proof": null,
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "726ee1bfa95e0ac0688513645d73e10cc656838d75e4af49c631ac0f0e5d4b45",
+        "start_line": 443,
+        "title": "유한 합성 기술 원리"
+      },
+      "id": "FAS-V2-014",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 457,
+        "environment": "theorem",
+        "number": "3.3",
+        "proof": {
+          "end_line": 467,
+          "sha256": "757ce59f28cbd5760e39c27615c9ee3da69fcd49963eb4fd6d8fb65c152100a2",
+          "start_line": 458
+        },
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "d82d275c763c56d3a1dea3348a89ead8f700a62f16792d7850a7998324b97702",
+        "start_line": 449,
+        "title": "Unique relative closure expansion and primitive-reduct characterization"
+      },
+      "KR": {
+        "end_line": 467,
+        "environment": "theorem",
+        "number": "3.3",
+        "proof": {
+          "end_line": 477,
+          "sha256": "be35e36d0bd4ddf4740df211577ec201bcecc4dde8594bcd4c8ea81b1849cfcf",
+          "start_line": 468
+        },
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "82a8fc3236b02cfc5f33dfbae7f5aaeaf2b297326661fbc96c0746e34801b24f",
+        "start_line": 459,
+        "title": "유일한 상대적 폐쇄 확장과 원시 환원 특징화"
+      },
+      "id": "FAS-V2-015",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 471,
+        "environment": "remark",
+        "number": "3.4",
+        "proof": null,
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "75fc3283e84521a34d8f8eeb79b4450d33b4a0cc6e0cd3d0da4bb07c69779410",
+        "start_line": 469,
+        "title": "Model-class status of the primitive-reduct characterization"
+      },
+      "KR": {
+        "end_line": 481,
+        "environment": "remark",
+        "number": "3.4",
+        "proof": null,
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "b96af7c905aa2936ec835edf802b7f5f34a48c315b000adc8d0ebe358dd6fa7d",
+        "start_line": 479,
+        "title": "원시 환원 특징화의 모형류 지위"
+      },
+      "id": "FAS-V2-016",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 484,
+        "environment": "definition",
+        "number": "3.5",
+        "proof": null,
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "84fcd6b43e2776f2322df950415cd2f34f032bd13c8353d47ccfcd7f986263ff",
+        "start_line": 473,
+        "title": "Formation trace"
+      },
+      "KR": {
+        "end_line": 495,
+        "environment": "definition",
+        "number": "3.5",
+        "proof": null,
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "cba18f6b96eb1f3ccb534dde1fa460376eb74a37fd0fc627a82e7e8a98f97a75",
+        "start_line": 483,
+        "title": "형성 추적"
+      },
+      "id": "FAS-V2-017",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 493,
+        "environment": "theorem",
+        "number": "3.6",
+        "proof": {
+          "end_line": 499,
+          "sha256": "6b682847d51a04bb17b95e0656b0df197818326264f55310553fe95684901d36",
+          "start_line": 494
+        },
+        "section": 3,
+        "section_title": "Primitive Axioms and Definitional Closure",
+        "sha256": "369bf73b1317f902d748d41d344c12a99d19bc15505667422209fad681b16c28",
+        "start_line": 486,
+        "title": "Formation-trace characterization"
+      },
+      "KR": {
+        "end_line": 504,
+        "environment": "theorem",
+        "number": "3.6",
+        "proof": {
+          "end_line": 510,
+          "sha256": "f2b02260cf11cf7f8150a15811d3aee6c461a827787aef294530a4de6839319e",
+          "start_line": 505
+        },
+        "section": 3,
+        "section_title": "원시 공리와 정의적 폐쇄",
+        "sha256": "72d484ff39a6f1cd34f8b6825a4855830177706f7c97abef8cb1f1c63814020f",
+        "start_line": 497,
+        "title": "형성 추적 특징화"
+      },
+      "id": "FAS-V2-018",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 526,
+        "environment": "countermodel",
+        "number": "4.1",
+        "proof": null,
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "ac66e3defe86b55336c6c1188e00166c62a703eca196fb01e4f1cefca2052a52",
+        "start_line": 522,
+        "title": "Failure of Primitive Axiom I only"
+      },
+      "KR": {
+        "end_line": 537,
+        "environment": "countermodel",
+        "number": "4.1",
+        "proof": null,
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "5ffde44feede2b03506ff77b029ae5643319351486a074ace08d5f7941fcc7e0",
+        "start_line": 533,
+        "title": "원시 공리 I만 실패하는 모형"
+      },
+      "id": "FAS-V2-019",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 538,
+        "environment": "countermodel",
+        "number": "4.2",
+        "proof": null,
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "29d4b2378224d04e3992cb906a1ffd483e50254468f83ef9d095f74ac776ba1b",
+        "start_line": 528,
+        "title": "Failure of Primitive Axiom II only"
+      },
+      "KR": {
+        "end_line": 549,
+        "environment": "countermodel",
+        "number": "4.2",
+        "proof": null,
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "5c01c1ae4df3b4a91425d82ccdccb5a562bbb8e6b5908999ae636557a25c56d8",
+        "start_line": 539,
+        "title": "원시 공리 II만 실패하는 모형"
+      },
+      "id": "FAS-V2-020",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 550,
+        "environment": "countermodel",
+        "number": "4.3",
+        "proof": null,
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "aab0c26cf824375b7a6e039f6dcc9ef2dd6389064d9635062246ea77b569b7d4",
+        "start_line": 540,
+        "title": "Failure of Primitive Axiom III only"
+      },
+      "KR": {
+        "end_line": 561,
+        "environment": "countermodel",
+        "number": "4.3",
+        "proof": null,
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "8efe641140c4bcf31f51bdec7a979aa6c46ef3e4b035e75299010eeb21efc0bd",
+        "start_line": 551,
+        "title": "원시 공리 III만 실패하는 모형"
+      },
+      "id": "FAS-V2-021",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 559,
+        "environment": "countermodel",
+        "number": "4.4",
+        "proof": null,
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "adc932ce1a89df5eb944208f6326e8c9a21c95547af27151425bdfac4105a871",
+        "start_line": 552,
+        "title": "Failure of Primitive Axiom V only"
+      },
+      "KR": {
+        "end_line": 570,
+        "environment": "countermodel",
+        "number": "4.4",
+        "proof": null,
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "840fb4e621a47b3d6bbfc83d086265257d1a108eeeee15d2a66e50b6623d5209",
+        "start_line": 563,
+        "title": "원시 공리 V만 실패하는 모형"
+      },
+      "id": "FAS-V2-022",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 563,
+        "environment": "theorem",
+        "number": "4.5",
+        "proof": {
+          "end_line": 568,
+          "sha256": "a2a4ca0bfa0237431c386e8b165c0344ece7285f541bf01279b4f416192ab930",
+          "start_line": 564
+        },
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "d744f8417c150b6782485b16221d5d2acd7dbf25c07320eb33d67281dd7e2b49",
+        "start_line": 561,
+        "title": "Independence of the primitive formation axioms"
+      },
+      "KR": {
+        "end_line": 574,
+        "environment": "theorem",
+        "number": "4.5",
+        "proof": {
+          "end_line": 579,
+          "sha256": "687c6621f929dd5dc418a09051e56269754dcb49da62243a5788dad4e1d33b6b",
+          "start_line": 575
+        },
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "fc7118a08f9ad1d9e21d20e0d65d8c597c1034e908a225d87f950d957220bda5",
+        "start_line": 572,
+        "title": "원시 형성 공리의 독립성"
+      },
+      "id": "FAS-V2-023",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 591,
+        "environment": "proposition",
+        "number": "4.6",
+        "proof": {
+          "end_line": 597,
+          "sha256": "b3bef717652c4b2467cb0254506636bd405db1c2052fc86a79dfd9d9da3fc265",
+          "start_line": 592
+        },
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "7b0405f294598412ccf5da1fe8bd006527f542e6509033827a885a969e609d54",
+        "start_line": 573,
+        "title": "Typing-induced clause dependencies"
+      },
+      "KR": {
+        "end_line": 602,
+        "environment": "proposition",
+        "number": "4.6",
+        "proof": {
+          "end_line": 608,
+          "sha256": "33da3e50a7aa6e9eb418e271c182d399a4d5a6f6127ba17d041becdbf291f171",
+          "start_line": 603
+        },
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "38b6f33480aa1534fc41dd002162183f70d540e49ff121ce63b1565d7cd44ba9",
+        "start_line": 584,
+        "title": "유형화에서 유도되는 조항 의존성"
+      },
+      "id": "FAS-V2-024",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 612,
+        "environment": "theorem",
+        "number": "4.7",
+        "proof": {
+          "end_line": 624,
+          "sha256": "fbe16c83276785116b333cf1dacad0d801ba540bf0b20bca8e3222e8fb28cd75",
+          "start_line": 613
+        },
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "2f39c7cd8e44bb26762471a6475fc8c4dcf771708bf795febdb6564452da1b79",
+        "start_line": 599,
+        "title": "Residual clausewise independence"
+      },
+      "KR": {
+        "end_line": 623,
+        "environment": "theorem",
+        "number": "4.7",
+        "proof": {
+          "end_line": 635,
+          "sha256": "78d8bdddd4f585b279517811567767a7ff2d65362f31e3790b21143638fcf7d0",
+          "start_line": 624
+        },
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "04a71054b020d3ea943728a4011d3103ae8120f981cbf283c3c3aa9a3e0e9b8c",
+        "start_line": 610,
+        "title": "잔여 조항별 독립성"
+      },
+      "id": "FAS-V2-025",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 634,
+        "environment": "corollary",
+        "number": "4.8",
+        "proof": {
+          "end_line": 637,
+          "sha256": "0a798f413c762b3ea0b360c23c68eed84b1b7264c39976fdde44f5a8fac8980a",
+          "start_line": 635
+        },
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "13c0cc9fcc8b3b7275653994cc1430cee5f2d4b1e72a55b799a4c2db62836c1d",
+        "start_line": 629,
+        "title": "Non-admission obstruction"
+      },
+      "KR": {
+        "end_line": 645,
+        "environment": "corollary",
+        "number": "4.8",
+        "proof": {
+          "end_line": 648,
+          "sha256": "1e418d1a2a37913bc460278ed0f15dcb77dfda51cbf37827b5713a7b11326cd5",
+          "start_line": 646
+        },
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "21ae4db9e40e53d7d02b630adb31f476127dea875bd0596a24972c212a4ccb0d",
+        "start_line": 640,
+        "title": "비허용 장애"
+      },
+      "id": "FAS-V2-026",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 642,
+        "environment": "countermodel",
+        "number": "4.9",
+        "proof": null,
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "d8fe7ec4fecc85378a31dd1c65c5a069ac9eeb9045c0976e6606798649028cf1",
+        "start_line": 639,
+        "title": "Admission is not sufficient"
+      },
+      "KR": {
+        "end_line": 653,
+        "environment": "countermodel",
+        "number": "4.9",
+        "proof": null,
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "e60888f117b4c5a4ffb39cca1fd3df983f69f03505c40da6815ae9e2c1f5d38b",
+        "start_line": 650,
+        "title": "허용은 충분조건이 아니다"
+      },
+      "id": "FAS-V2-027",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 652,
+        "environment": "lemma",
+        "number": "4.10",
+        "proof": {
+          "end_line": 656,
+          "sha256": "269f0433d71224579fefb61239ba1627b8d9d5e008ad1456eb9af7f6ad0f471e",
+          "start_line": 653
+        },
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "4ece26078570dd9fb3e4ec2e945b39923283be164dc182f034c759efb517a814",
+        "start_line": 644,
+        "title": "Inheritance through successive restrictions"
+      },
+      "KR": {
+        "end_line": 663,
+        "environment": "lemma",
+        "number": "4.10",
+        "proof": {
+          "end_line": 667,
+          "sha256": "f4c43f85a50eeb30a78a67bb26258f09e71f9f7b2c2f71bf8e95e241b6faf429",
+          "start_line": 664
+        },
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "69b9b367edb6519525bb7550ecf4b88be9fb65bdb05f0c5941879449ce924be2",
+        "start_line": 655,
+        "title": "연속 제한을 통한 상속"
+      },
+      "id": "FAS-V2-028",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 665,
+        "environment": "corollary",
+        "number": "4.11",
+        "proof": null,
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "ba0a178642fd0c737c7c3567a4b29c1e11216bb3a016fd654362ef489fdcd790",
+        "start_line": 658,
+        "title": "Finite restriction-chain inheritance"
+      },
+      "KR": {
+        "end_line": 676,
+        "environment": "corollary",
+        "number": "4.11",
+        "proof": null,
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "2d7584a2e41b67e1d3ae913ac52ae3432c6166385bcc221e3ab1e6a073aacceb",
+        "start_line": 669,
+        "title": "유한 제한 사슬 상속"
+      },
+      "id": "FAS-V2-029",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 672,
+        "environment": "proposition",
+        "number": "4.12",
+        "proof": {
+          "end_line": 677,
+          "sha256": "2e2ee6ecf0855f15d18e70e61d879031ea2e84171b3f3e0908dcc0212d26003c",
+          "start_line": 673
+        },
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "e7d7b195ef418417efe584d796569ba98c7b99347450d2044f5c42d89f8a6bfb",
+        "start_line": 667,
+        "title": "Restriction transitivity is not implied"
+      },
+      "KR": {
+        "end_line": 684,
+        "environment": "proposition",
+        "number": "4.12",
+        "proof": {
+          "end_line": 689,
+          "sha256": "405abedd1fa6c848bcb0d9517af795998c5e2075848d5ff0e2d5a8ec37e8430a",
+          "start_line": 685
+        },
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "889155163b360177a9fe1d26bf0756d576677fbea5b76e58b95ba11c93060e51",
+        "start_line": 678,
+        "title": "제한 관계의 추이성은 함의되지 않는다"
+      },
+      "id": "FAS-V2-030",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 686,
+        "environment": "lemma",
+        "number": "4.13",
+        "proof": {
+          "end_line": 689,
+          "sha256": "3086ac6cc23123754416a0239442f2b3c1dddcc28ad8c10d56bdc3eb6d8874fa",
+          "start_line": 687
+        },
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "b1d4505e7a6934682b3c75c59dfb1b7beb080f024ee2a78b325b08095b4f3ea9",
+        "start_line": 679,
+        "title": "Base inheritance under realization"
+      },
+      "KR": {
+        "end_line": 698,
+        "environment": "lemma",
+        "number": "4.13",
+        "proof": {
+          "end_line": 701,
+          "sha256": "804462bfa657599fd44fb7620aed75af0ea680856269ef12e702e4f848c3f409",
+          "start_line": 699
+        },
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "85969606d9f479de2afad9dd06e1330bf5bdac8ca08b58bf6161f2a58d565dc9",
+        "start_line": 691,
+        "title": "실현에 따른 기반 상속"
+      },
+      "id": "FAS-V2-031",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 697,
+        "environment": "corollary",
+        "number": "4.14",
+        "proof": {
+          "end_line": 700,
+          "sha256": "8ac53276f7c8cdddcf4867452ed45e2e11c200641394e3f23d6df832b850e9bc",
+          "start_line": 698
+        },
+        "section": 4,
+        "section_title": "Primitive-Axiom Independence, Clause Minimality, and Consequences",
+        "sha256": "61e7cba7987cdd23f5c98a99cf60de712f9f54d5e6c5312ae6426174450ccea6",
+        "start_line": 691,
+        "title": "Configuration obstructions"
+      },
+      "KR": {
+        "end_line": 709,
+        "environment": "corollary",
+        "number": "4.14",
+        "proof": {
+          "end_line": 712,
+          "sha256": "4f130114d4432416210d5df63e5b6a66de773e2ae44a1310dc23562f43e6fdbc",
+          "start_line": 710
+        },
+        "section": 4,
+        "section_title": "원시 공리의 독립성, 조항 최소성 및 귀결",
+        "sha256": "b5fa6d4c889e8449526709d645333ce24310add21696197f355b7f26846f4d53",
+        "start_line": 703,
+        "title": "배치 장애"
+      },
+      "id": "FAS-V2-032",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 722,
+        "environment": "definition",
+        "number": "5.1",
+        "proof": null,
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "323d799b1ea1a579021998748cdc5a32fc6b0ad641c0d706c7522f9e2bd9c722",
+        "start_line": 708,
+        "title": "Assignment-status sets"
+      },
+      "KR": {
+        "end_line": 734,
+        "environment": "definition",
+        "number": "5.1",
+        "proof": null,
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "e9b85efa873c89441b09141f192e2c72a0bcc770e613cf84b7f40394638a34da",
+        "start_line": 720,
+        "title": "할당 상태 집합"
+      },
+      "id": "FAS-V2-033",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 726,
+        "environment": "proposition",
+        "number": "5.2",
+        "proof": {
+          "end_line": 730,
+          "sha256": "f039072fdb7defbf80a1b9475fff13712f801937738b12706908f6a52301686b",
+          "start_line": 727
+        },
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "291133bf7483aa2f520f51e4489600342cd3e1d035b238b81f483c62ea20831c",
+        "start_line": 724,
+        "title": "Separation of assignment statuses"
+      },
+      "KR": {
+        "end_line": 738,
+        "environment": "proposition",
+        "number": "5.2",
+        "proof": {
+          "end_line": 742,
+          "sha256": "f0f62011adcc1ca0eb88ad5bb5e2767f0b46949af6edd18a4951c54c4ecc7c4a",
+          "start_line": 739
+        },
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "fd237493a87e78ea41707a1a38cbe81062dded77cc47a20bcbd42f4a0dc0bab1",
+        "start_line": 736,
+        "title": "할당 상태의 분리"
+      },
+      "id": "FAS-V2-034",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 738,
+        "environment": "corollary",
+        "number": "5.3",
+        "proof": null,
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "0c9c810df528fd317ab5c89d78c920873bcf7676aa6101b0511ebfb313edce05",
+        "start_line": 732,
+        "title": "Undefined assignment is not a value"
+      },
+      "KR": {
+        "end_line": 749,
+        "environment": "corollary",
+        "number": "5.3",
+        "proof": null,
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "e144c910dd9e61a85eabe715f884bac80d1c6f125a1a3b84290a175068089e24",
+        "start_line": 744,
+        "title": "미정의 할당은 값이 아니다"
+      },
+      "id": "FAS-V2-035",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 750,
+        "environment": "proposition",
+        "number": "5.4",
+        "proof": null,
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "6541463f768e5664126c94df1869f6b9946b2f385d2ed39883851360c8041b0a",
+        "start_line": 740,
+        "title": "Zero-padding is not assignment-faithful"
+      },
+      "KR": {
+        "end_line": 762,
+        "environment": "proposition",
+        "number": "5.4",
+        "proof": null,
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "c1e87a025e9272cc73d6fbd258e88fda1f4e674ad4614a8ef221698d41a74d27",
+        "start_line": 751,
+        "title": "0 채움은 할당 구조를 충실하게 보존하지 않는다"
+      },
+      "id": "FAS-V2-036",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 757,
+        "environment": "proposition",
+        "number": "5.5",
+        "proof": {
+          "end_line": 761,
+          "sha256": "ec68833878064ed845f2f7b4ce7d58d93859f44ce4115c0c269f3b97bd3fa00b",
+          "start_line": 758
+        },
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "7f71219b174943f86c57af358748b540721790ae2506fb4240a449b2b33f2bb1",
+        "start_line": 752,
+        "title": "Configuration describability does not imply universal assignability"
+      },
+      "KR": {
+        "end_line": 769,
+        "environment": "proposition",
+        "number": "5.5",
+        "proof": {
+          "end_line": 773,
+          "sha256": "e4fd237c10b26edc4f562f9e439c4c4bcf78267c8dc1aece928e326739fdf53d",
+          "start_line": 770
+        },
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "00ad87805af9acccbb5979082f08f0e6dbea67cd0a39992ee587ad6eb83d3f5f",
+        "start_line": 764,
+        "title": "배치 기술가능성은 보편 할당 가능성을 함의하지 않는다"
+      },
+      "id": "FAS-V2-037",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 773,
+        "environment": "proposition",
+        "number": "5.6",
+        "proof": {
+          "end_line": 777,
+          "sha256": "27e9c766dbb4e523993a118a1af62c379b9d6357818bad27327dc412f56655db",
+          "start_line": 774
+        },
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "5e1263d23120a266ee814e4ca9fb5f5f2796e65090e3542e4a7c00650969c457",
+        "start_line": 763,
+        "title": "Channel-formation inheritance"
+      },
+      "KR": {
+        "end_line": 785,
+        "environment": "proposition",
+        "number": "5.6",
+        "proof": {
+          "end_line": 789,
+          "sha256": "bf2a8a59c885da27a3d2d5d1082f5fc21234092e78ef774dc19988da351f820f",
+          "start_line": 786
+        },
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "cf5413c4382fbc3fca1f97570860c0164dbb69ccb324ade209fa071ff836e2fa",
+        "start_line": 775,
+        "title": "채널 형성 상속"
+      },
+      "id": "FAS-V2-038",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 781,
+        "environment": "corollary",
+        "number": "5.7",
+        "proof": null,
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "d262b2b9b0c7cc17cb1fdc0dd9aacee2d81b396be328a2793faaf2ec6b82238e",
+        "start_line": 779,
+        "title": "Channel obstruction conditions"
+      },
+      "KR": {
+        "end_line": 793,
+        "environment": "corollary",
+        "number": "5.7",
+        "proof": null,
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "5546cde9e0846d549ebf3fd757a4390537733e51f2a29eddcdaf7ccad25f0235",
+        "start_line": 791,
+        "title": "채널 장애 조건"
+      },
+      "id": "FAS-V2-039",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 789,
+        "environment": "proposition",
+        "number": "5.8",
+        "proof": {
+          "end_line": 792,
+          "sha256": "a9a7bfd6d13b35093530f1b7c88c8c59cc9c892d576116e7624ba68f4382bc49",
+          "start_line": 790
+        },
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "60372ef55ea1896f27fbf5f7510810ff8a6b8030cd0cd7a5b87f3e4b88fca197",
+        "start_line": 783,
+        "title": "Defined assignment is not sufficient for channel formation"
+      },
+      "KR": {
+        "end_line": 801,
+        "environment": "proposition",
+        "number": "5.8",
+        "proof": {
+          "end_line": 804,
+          "sha256": "3c016fa4ab18a6d455d4ad2710a8bac2d8ae8c9663f28bbf2a52ff79958059b0",
+          "start_line": 802
+        },
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "38c7c2c7e5ae83bffebcb89de1bc276791551d5cd9f92552beb41b5ad97edfa4",
+        "start_line": 795,
+        "title": "정의된 할당은 채널 형성의 충분조건이 아니다"
+      },
+      "id": "FAS-V2-040",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 800,
+        "environment": "proposition",
+        "number": "5.9",
+        "proof": null,
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "8cc3e46452e355d7489459f4ab4249756c9d608bd88b587329788dc869cd8a9f",
+        "start_line": 794,
+        "title": "A defined zero assignment may support a channel"
+      },
+      "KR": {
+        "end_line": 812,
+        "environment": "proposition",
+        "number": "5.9",
+        "proof": null,
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "599f4010c01dff0eeaedf8eefc682b1976804d718857885f9db1f22e115d9235",
+        "start_line": 806,
+        "title": "정의된 0 할당은 채널을 지지할 수 있다"
+      },
+      "id": "FAS-V2-041",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 809,
+        "environment": "countermodel",
+        "number": "5.10",
+        "proof": null,
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "3d9f2e148835c40e781432eadd59f401b9a72839b95fd2f24eb102dcd4fe78b7",
+        "start_line": 802,
+        "title": "Describable configurations with no channels"
+      },
+      "KR": {
+        "end_line": 822,
+        "environment": "countermodel",
+        "number": "5.10",
+        "proof": null,
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "29539ed2968c297055b66f48ba91d04bf19e81c8c72ecf32e72b18b811282cbf",
+        "start_line": 814,
+        "title": "채널이 없는 기술 가능한 배치"
+      },
+      "id": "FAS-V2-042",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 817,
+        "environment": "proposition",
+        "number": "5.11",
+        "proof": null,
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "58d4fd8c0bed1c8a787c537cdd20cd85f0845be063171228fc00cba42bb3d234",
+        "start_line": 811,
+        "title": "Role multiplicity yields channel multiplicity"
+      },
+      "KR": {
+        "end_line": 830,
+        "environment": "proposition",
+        "number": "5.11",
+        "proof": null,
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "361a7cc5d1b0c4897bf91f183999f59b5e86903575e0d6def44fc7586a8e9325",
+        "start_line": 824,
+        "title": "역할의 다중성은 채널의 다중성을 낳는다"
+      },
+      "id": "FAS-V2-043",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 822,
+        "environment": "proposition",
+        "number": "5.12",
+        "proof": null,
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "1732c823a2ec6a3dae2fddd46d6a3e0a3d1ad5c13e4ac05830f50dd897d5e7d0",
+        "start_line": 819,
+        "title": "An absent channel is not a zero term"
+      },
+      "KR": {
+        "end_line": 835,
+        "environment": "proposition",
+        "number": "5.12",
+        "proof": null,
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "2cfeaa627338eb888ebd9dc924cf295e9cc5d2facc6a0215a541432d4ca2dcf1",
+        "start_line": 832,
+        "title": "부재 채널은 0항이 아니다"
+      },
+      "id": "FAS-V2-044",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 841,
+        "environment": "proposition",
+        "number": "5.13",
+        "proof": null,
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "4288fdde1e1ce5fdf6528880e9be29fd8b4f420226b978106bde2823a11ac201",
+        "start_line": 825,
+        "title": "Conditional channel-membership loss under zero extension"
+      },
+      "KR": {
+        "end_line": 854,
+        "environment": "proposition",
+        "number": "5.13",
+        "proof": null,
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "df442a954cdfa27346103701ffdd456cfb04aeaa8789bb7c16bce34b0c4283f0",
+        "start_line": 838,
+        "title": "0 확장에 따른 조건부 채널 소속 정보 손실"
+      },
+      "id": "FAS-V2-045",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 849,
+        "environment": "proposition",
+        "number": "5.14",
+        "proof": {
+          "end_line": 878,
+          "sha256": "3908e592dce4cc3d44525355192c1cc96866b9b49ff163bfed7d2cc4211a1c74",
+          "start_line": 850
+        },
+        "section": 5,
+        "section_title": "Assignment, Channel, and Composition Results",
+        "sha256": "fed8a8d3112aa0595a526753e3b2f193fa1b6a268948963649475d0e737206f1",
+        "start_line": 844,
+        "title": "Non-injective composition is permitted"
+      },
+      "KR": {
+        "end_line": 863,
+        "environment": "proposition",
+        "number": "5.14",
+        "proof": {
+          "end_line": 895,
+          "sha256": "611e7e266e1f72a08fd9f467a026e3bbf5f1f4607f128ffbdd1a51354e5610bc",
+          "start_line": 864
+        },
+        "section": 5,
+        "section_title": "할당, 채널 및 합성 결과",
+        "sha256": "c08b9086cb8c8b8825d34d6865308b95d61a2b761d9b27dbf6b964519f758f0f",
+        "start_line": 857,
+        "title": "비단사 합성은 허용된다"
+      },
+      "id": "FAS-V2-046",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 907,
+        "environment": "definition",
+        "number": "6.1",
+        "proof": null,
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "583a7c51f6566d0b8e0c8cfdf95f406243b0983b69432046fbd88cd82be8f5cd",
+        "start_line": 889,
+        "title": "Full formation descriptor"
+      },
+      "KR": {
+        "end_line": 925,
+        "environment": "definition",
+        "number": "6.1",
+        "proof": null,
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "0dfdf9159bd5f253519729cc6ecfebd626ad77874b4b9e42fe4a1871d6908b7d",
+        "start_line": 906,
+        "title": "완전 형성 기술자"
+      },
+      "id": "FAS-V2-047",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 964,
+        "environment": "definition",
+        "number": "6.2",
+        "proof": null,
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "e8448a2a3d368cdcea54745026cee1af611492650ed33e42a2103414c55ee3b0",
+        "start_line": 912,
+        "title": "Forward formation map"
+      },
+      "KR": {
+        "end_line": 984,
+        "environment": "definition",
+        "number": "6.2",
+        "proof": null,
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "91ef3508a11dd4bb43ec862719d3c0301b943b14f6ceb7cb820d17c078a6cf29",
+        "start_line": 930,
+        "title": "순방향 형성 사상"
+      },
+      "id": "FAS-V2-048",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 977,
+        "environment": "proposition",
+        "number": "6.3",
+        "proof": {
+          "end_line": 983,
+          "sha256": "b3032be5915d0c28e6be5fb9d9d375103277260359154efd2195bda5adb721d8",
+          "start_line": 978
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "55e51fa98cd536ae72a38d40eceec3cceb5de25b51ad34d1d175826412cef0b4",
+        "start_line": 966,
+        "title": "Forward preservation"
+      },
+      "KR": {
+        "end_line": 997,
+        "environment": "proposition",
+        "number": "6.3",
+        "proof": {
+          "end_line": 1003,
+          "sha256": "1f4a37f658e331d4280df5a0dc46cbcfda3809e27c460182bae65ed3ec17925c",
+          "start_line": 998
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "6776f475d01388ebb32f299c917766302f0ea05d1da5cb67bb004d5c965e60cb",
+        "start_line": 986,
+        "title": "순방향 보존"
+      },
+      "id": "FAS-V2-049",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1045,
+        "environment": "definition",
+        "number": "6.4",
+        "proof": null,
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "6d26bbc6195257f86725fedc2ae66cc89b8a18a24dc24d1f09af954a7aa39896",
+        "start_line": 985,
+        "title": "Formation embedding and formation submodel"
+      },
+      "KR": {
+        "end_line": 1065,
+        "environment": "definition",
+        "number": "6.4",
+        "proof": null,
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "ccd31b8a8a55a5f3a7fcf63a3b348faad32996a55217517d80a6015168e88137",
+        "start_line": 1005,
+        "title": "형성 매장과 형성 부분모형"
+      },
+      "id": "FAS-V2-050",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1062,
+        "environment": "theorem",
+        "number": "6.5",
+        "proof": {
+          "end_line": 1078,
+          "sha256": "873e1cea0e6ae2bd96eac565326b17c7cebf5603c0e0f3008be75b8ce9e13347",
+          "start_line": 1063
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "4299136cd54136cd4d47ec5a21f9b1c8e160c680cef435b5c6edfe2bc78f6754",
+        "start_line": 1047,
+        "title": "Identity and composition laws"
+      },
+      "KR": {
+        "end_line": 1083,
+        "environment": "theorem",
+        "number": "6.5",
+        "proof": {
+          "end_line": 1099,
+          "sha256": "9f2a6fa8e6ab9f1a763e67114107550f937847fe4ed92e16e22cfc75f9d13b50",
+          "start_line": 1084
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "9e3f1efde929d3cfe15276a8693123aa19d1fc712a18a59989872c73af46cd7d",
+        "start_line": 1067,
+        "title": "항등 및 합성 법칙"
+      },
+      "id": "FAS-V2-051",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1089,
+        "environment": "corollary",
+        "number": "6.6",
+        "proof": {
+          "end_line": 1093,
+          "sha256": "2ede22e73e69c1a51197eaf4b91a48903ac67cb5eedd769bffbaefbae79f29aa",
+          "start_line": 1090
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "e565cbad49f7ab6be72c32bdf0747d2657496ba2a8f10809096f1a35b794b5c2",
+        "start_line": 1080,
+        "title": "Category of formation models"
+      },
+      "KR": {
+        "end_line": 1112,
+        "environment": "corollary",
+        "number": "6.6",
+        "proof": {
+          "end_line": 1116,
+          "sha256": "a6f0e1198834fc938a87397c4e8727c8e5c23bf026c7c7921e7bac6a9e6acc49",
+          "start_line": 1113
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "9ab7147d6f2f78eb562f265223551665a48697aa8e20c841fe1e3b155986e639",
+        "start_line": 1101,
+        "title": "형성 모형의 범주"
+      },
+      "id": "FAS-V2-052",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1098,
+        "environment": "corollary",
+        "number": "6.7",
+        "proof": {
+          "end_line": 1102,
+          "sha256": "f3c6b41af4b52b93118fb401cb6ecc0dfb75b8ab22c797e1c6586dcba6bb3e01",
+          "start_line": 1099
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "be19ffbf7543397f5d9903bd989fd02cfd22f7813121409751dd972c132abf82",
+        "start_line": 1095,
+        "title": "Formation-submodel preorder"
+      },
+      "KR": {
+        "end_line": 1121,
+        "environment": "corollary",
+        "number": "6.7",
+        "proof": {
+          "end_line": 1125,
+          "sha256": "2a63027f41c44abd2c417d099abfe2bb85eadb69b9ef8f0f809aea19d460bab8",
+          "start_line": 1122
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "1bf318bb8495ae8a10589a4f419b7d2223f75131db34d4db60b065a9cfd9e25c",
+        "start_line": 1118,
+        "title": "형성 부분모형 준순서"
+      },
+      "id": "FAS-V2-053",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1107,
+        "environment": "theorem",
+        "number": "6.8",
+        "proof": {
+          "end_line": 1113,
+          "sha256": "a5aba321140e0005892aac057051664d0a5b115c2b989278739b0b9d6c241e73",
+          "start_line": 1108
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "75a9f82a6729a5f603b68c34942f26fef74c612f49aa7531d8fb9c542e7570ff",
+        "start_line": 1104,
+        "title": "Embedding preservation and reflection"
+      },
+      "KR": {
+        "end_line": 1130,
+        "environment": "theorem",
+        "number": "6.8",
+        "proof": {
+          "end_line": 1136,
+          "sha256": "da8834ff1b20b8d30007425ada18cb9b11f9595fc68ee5c299df48555cd0d4cc",
+          "start_line": 1131
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "ecf218cd9a88a1c5fd945631e3c199c0d4a683bdc85515e86eafa3ca277df96d",
+        "start_line": 1127,
+        "title": "매장의 보존과 반영"
+      },
+      "id": "FAS-V2-054",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1119,
+        "environment": "remark",
+        "number": "6.9",
+        "proof": null,
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "1211091771982e76a0375e5d4aebc5db605511726d19ca9a60c39ae3a6ab6734",
+        "start_line": 1115,
+        "title": "Induced subsets need not be submodels"
+      },
+      "KR": {
+        "end_line": 1142,
+        "environment": "remark",
+        "number": "6.9",
+        "proof": null,
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "a00695acc7961620d73505a1c92e8aee21143cb796da9631916a291b5d3cccbb",
+        "start_line": 1138,
+        "title": "유도 부분집합이 반드시 부분모형인 것은 아니다"
+      },
+      "id": "FAS-V2-055",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1244,
+        "environment": "definition",
+        "number": "6.10",
+        "proof": null,
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "e853c249641a2fe20c1536a4312fffa98a1f6f0a33ca2424bd0ccfd014eb67ea",
+        "start_line": 1124,
+        "title": "Strict base-fixed formation isomorphism"
+      },
+      "KR": {
+        "end_line": 1268,
+        "environment": "definition",
+        "number": "6.10",
+        "proof": null,
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "97a2523dd407a4769d40eaf4cdfb33e444c0a1ffdce0b101db18bc0f24c0cb9a",
+        "start_line": 1147,
+        "title": "엄격한 기반 고정 형성 동형사상"
+      },
+      "id": "FAS-V2-056",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1248,
+        "environment": "proposition",
+        "number": "6.11",
+        "proof": {
+          "end_line": 1270,
+          "sha256": "df23bdb19c345ca7d880ee13dd61d76257819a5d447560233ff22f4f81ad3db3",
+          "start_line": 1249
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "09e6a559cec0ad71172067c70c1f5a750974f0dc9b9db8129df2bb0f0f976704",
+        "start_line": 1246,
+        "title": "Strict formation isomorphism as bijective embedding"
+      },
+      "KR": {
+        "end_line": 1272,
+        "environment": "proposition",
+        "number": "6.11",
+        "proof": {
+          "end_line": 1294,
+          "sha256": "14547a9aff2b2e15bb23c50bf25d288a7778d931bf1cf924df759e0a60e98643",
+          "start_line": 1273
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "363f9eb9896c4ec2a629a6fec1a45a59743a3ad59bbca938b24e8d0bf2690854",
+        "start_line": 1270,
+        "title": "전단사 매장으로서의 엄격한 형성 동형사상"
+      },
+      "id": "FAS-V2-057",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1284,
+        "environment": "corollary",
+        "number": "6.12",
+        "proof": {
+          "end_line": 1294,
+          "sha256": "eb38e4a956b8f88914b6f847e9a276c94f930dca9f06d0030f32899108340429",
+          "start_line": 1285
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "6bd6ba65e6978ec3431bc9133817e324da6f543445e7af5e0328d5f072577d76",
+        "start_line": 1272,
+        "title": "Induced channel and composite preservation"
+      },
+      "KR": {
+        "end_line": 1309,
+        "environment": "corollary",
+        "number": "6.12",
+        "proof": {
+          "end_line": 1320,
+          "sha256": "4eb77dc1104b1ed4149213d4904222f675b106c94f820fb4e28aad34bbcea4a3",
+          "start_line": 1310
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "5aa8c9f66f9d3c221b5cd1f30418b55183f0fb55362a082187e9289605d80b3a",
+        "start_line": 1296,
+        "title": "유도 채널 및 합성 보존"
+      },
+      "id": "FAS-V2-058",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1299,
+        "environment": "remark",
+        "number": "6.13",
+        "proof": null,
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "045797042fe02a1d30e05d058cf5fac5a1d65ba62b46d53f94d476f412df60e1",
+        "start_line": 1296,
+        "title": "Base fixing"
+      },
+      "KR": {
+        "end_line": 1325,
+        "environment": "remark",
+        "number": "6.13",
+        "proof": null,
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "d95e74ea3b37eb74aea0182103fc301f4893ea67e30aa8733f2cdeb874ddb716",
+        "start_line": 1322,
+        "title": "기반 고정"
+      },
+      "id": "FAS-V2-059",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1303,
+        "environment": "theorem",
+        "number": "6.14",
+        "proof": {
+          "end_line": 1314,
+          "sha256": "d05492fe4599d9ce557ebfd70baa087a6cbc82476eb00002788eacc8c9e461e0",
+          "start_line": 1304
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "e20d2cfab1dd8b0bbb598038f55ca06bb6042e75feb2a5c47cf13497bf4761f5",
+        "start_line": 1301,
+        "title": "Strict formation equivalence is an equivalence relation"
+      },
+      "KR": {
+        "end_line": 1330,
+        "environment": "theorem",
+        "number": "6.14",
+        "proof": {
+          "end_line": 1342,
+          "sha256": "275bceeb61f57f6807a0f78d806d587819b62b091a7910c9077dbb79e7aedcb6",
+          "start_line": 1331
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "4730382ae143247ac6048d0032ee1fd865405153899c0785c33c53f3f1c358ef",
+        "start_line": 1327,
+        "title": "엄격한 형성 동치는 동치관계를 이룬다"
+      },
+      "id": "FAS-V2-060",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1343,
+        "environment": "definition",
+        "number": "6.15",
+        "proof": null,
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "8c7c1e6f886e5797b4b78236fa586b852a923e4c53bf88215d4c86bf8d9dfd90",
+        "start_line": 1319,
+        "title": "Stage-comparison sets and first branching index"
+      },
+      "KR": {
+        "end_line": 1372,
+        "environment": "definition",
+        "number": "6.15",
+        "proof": null,
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "63a1ab20ab32e796fd8fbbda5bd0a4328d9983e752acf4b363e1c8bd2f981f67",
+        "start_line": 1347,
+        "title": "단계 비교 집합과 첫 분기 지수"
+      },
+      "id": "FAS-V2-061",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1364,
+        "environment": "theorem",
+        "number": "6.16",
+        "proof": {
+          "end_line": 1369,
+          "sha256": "68ec6077e27b734c0b4271b7cce5e37777155dc21ee36e791a84f7278cf59888",
+          "start_line": 1365
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "8c9bb686383aba12d8dfb85f1c270dfb49ccb2e05b29275bebe1a17ccd18b651",
+        "start_line": 1351,
+        "title": "First-branching obstruction"
+      },
+      "KR": {
+        "end_line": 1393,
+        "environment": "theorem",
+        "number": "6.16",
+        "proof": {
+          "end_line": 1398,
+          "sha256": "2b2c87dd80f428ff5ae71bd4cc87a29247de357f201d11647573cde1882de22a",
+          "start_line": 1394
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "2e77e107e4a2abb8bd3232c39117e1421a7f10400958f1f7b80704e003bcf59b",
+        "start_line": 1380,
+        "title": "첫 분기 장애"
+      },
+      "id": "FAS-V2-062",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1389,
+        "environment": "theorem",
+        "number": "6.17",
+        "proof": {
+          "end_line": 1409,
+          "sha256": "922aac0e9375eb98700ce6c93198cf9118a228d90b78dc69696d92d22d0f18c3",
+          "start_line": 1390
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "5dc5de159d490f486641f2eec5951821266f794db64e791b4a5448f377c29a5a",
+        "start_line": 1371,
+        "title": "Staged determinacy and nonbranching of definitional closure"
+      },
+      "KR": {
+        "end_line": 1418,
+        "environment": "theorem",
+        "number": "6.17",
+        "proof": {
+          "end_line": 1438,
+          "sha256": "5f085b799628404e4fe058b4db8614d4fb70ccaa25110ee6f61c78cee3733cee",
+          "start_line": 1419
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "bb5fb1ed4c8d37181791fc221cae542252cf67672782214a52f8f4c4e56eead2",
+        "start_line": 1400,
+        "title": "단계별 결정성과 정의적 폐쇄의 비분기성"
+      },
+      "id": "FAS-V2-063",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1417,
+        "environment": "corollary",
+        "number": "6.18",
+        "proof": {
+          "end_line": 1420,
+          "sha256": "9142f99d5a0b394c63c07d6c52ef3617e46bca5392763476f994905489a8817a",
+          "start_line": 1418
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "b5e52320b7180ed9fa0873c2bf197e23054dadb99454dfb9f483c2cf7be643ef",
+        "start_line": 1411,
+        "title": "Closure-stage exclusion"
+      },
+      "KR": {
+        "end_line": 1446,
+        "environment": "corollary",
+        "number": "6.18",
+        "proof": {
+          "end_line": 1449,
+          "sha256": "6837cab810a30079360cc1cfe12c02ca87e11058304569fcf719e24254ed0ddb",
+          "start_line": 1447
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "b20de1b210045c0dacf7ede022ee09b601a0058ba23076bd8bc2357611973550",
+        "start_line": 1440,
+        "title": "폐쇄 단계 배제"
+      },
+      "id": "FAS-V2-064",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1449,
+        "environment": "theorem",
+        "number": "6.19",
+        "proof": {
+          "end_line": 1463,
+          "sha256": "85c95094e912c8f306561cf23bd980a10becd9e6ab9ea0665aaebad157093375",
+          "start_line": 1450
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "9bc26f3eeb231bdbb538d272a3bbe4612ade9beb3b6bf4a38c148bb18de73f01",
+        "start_line": 1422,
+        "title": "Symmetry and strict-isomorphism invariance of first branching"
+      },
+      "KR": {
+        "end_line": 1479,
+        "environment": "theorem",
+        "number": "6.19",
+        "proof": {
+          "end_line": 1493,
+          "sha256": "18fabff2842c36189515b70723a9ec7f4baaf695753ceeaeab7f4b0ff4c68644",
+          "start_line": 1480
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "5848eaf4fd300cdcca99771f8ae0c69e3492f0f31f40d075e2b6e39fb843928f",
+        "start_line": 1451,
+        "title": "첫 분기의 대칭성과 엄격한 동형 불변성"
+      },
+      "id": "FAS-V2-065",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1474,
+        "environment": "theorem",
+        "number": "6.20",
+        "proof": {
+          "end_line": 1481,
+          "sha256": "a37427024d2a4eb1aa8de09cf9256f7f19bd88bf9d09eeb76a1065e122e9b66a",
+          "start_line": 1475
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "8c17f3279540f449a32a4adc3cc7f52336f49923ebab761315ef684de879ff40",
+        "start_line": 1465,
+        "title": "Static formation closure"
+      },
+      "KR": {
+        "end_line": 1504,
+        "environment": "theorem",
+        "number": "6.20",
+        "proof": {
+          "end_line": 1511,
+          "sha256": "45b01cdd2f9cc1cc1fd7088a144dd2b06785baf644ca02d135cea874bd3443c0",
+          "start_line": 1505
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "a7d133b2a300c5c8185c18612d2b5a80c66113419340f00f2681c96089a26c37",
+        "start_line": 1495,
+        "title": "정적 형성 폐쇄"
+      },
+      "id": "FAS-V2-066",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1498,
+        "environment": "definition",
+        "number": "6.21",
+        "proof": null,
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "917f9023e9500eb60e0c19d098f820ef58c3bf9ed96f3c76ab20d919a8296313",
+        "start_line": 1486,
+        "title": "Composite-level coincidence relative to a fixed map"
+      },
+      "KR": {
+        "end_line": 1529,
+        "environment": "definition",
+        "number": "6.21",
+        "proof": null,
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "98f506468ead9b5d597f00e510c4701c26346e8f0eca2a6ae73cd18fd471b965",
+        "start_line": 1516,
+        "title": "고정 사상에 상대적인 합성 수준 일치"
+      },
+      "id": "FAS-V2-067",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1502,
+        "environment": "proposition",
+        "number": "6.22",
+        "proof": {
+          "end_line": 1513,
+          "sha256": "965a8f28851c0d971a39282ab64fa97b472675b8d9a11c8daaf745d0066c1b47",
+          "start_line": 1503
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "77af6cc581b288ae786e60004d3ddae0c239a258a57c4fc98b9210674040605d",
+        "start_line": 1500,
+        "title": "Composite-level coincidence does not imply strict formation equivalence"
+      },
+      "KR": {
+        "end_line": 1533,
+        "environment": "proposition",
+        "number": "6.22",
+        "proof": {
+          "end_line": 1544,
+          "sha256": "3f84a8c34151e12bb555d86db03d726081b2a9bdcd77b1b02beef7067701ed6d",
+          "start_line": 1534
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "34369b04966b18790482359367a45c7ae98ea62081f23350701e90987b759e56",
+        "start_line": 1531,
+        "title": "합성 수준 일치는 엄격한 형성 동치를 함의하지 않는다"
+      },
+      "id": "FAS-V2-068",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1525,
+        "environment": "theorem",
+        "number": "6.23",
+        "proof": {
+          "end_line": 1529,
+          "sha256": "88e0c1182efc5738d1d6539ab3243aaa745aa5a6242c37c7912688622744fe5a",
+          "start_line": 1526
+        },
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "3df6f556a89e7facf70f7683846615b84b252a223425c65840e2b62c6f4ac7f3",
+        "start_line": 1515,
+        "title": "Layerwise obstruction to strict formation equivalence"
+      },
+      "KR": {
+        "end_line": 1555,
+        "environment": "theorem",
+        "number": "6.23",
+        "proof": {
+          "end_line": 1559,
+          "sha256": "c3f687b53550b9c01a6334f7d47c95fae9a5ff3241b8d0865ee5bebb362e791c",
+          "start_line": 1556
+        },
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "2fed2c1cff25e369c110638ec85ef5d5d68571be151f01838c51d8ba18e9e852",
+        "start_line": 1546,
+        "title": "엄격한 형성 동치에 대한 층별 장애"
+      },
+      "id": "FAS-V2-069",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1533,
+        "environment": "corollary",
+        "number": "6.24",
+        "proof": null,
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "77cd1ce08556866ab5be4a3fcddac5a6217169c014141b5ab6d35d054f3aeb23",
+        "start_line": 1531,
+        "title": "Assignment-domain obstruction"
+      },
+      "KR": {
+        "end_line": 1563,
+        "environment": "corollary",
+        "number": "6.24",
+        "proof": null,
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "c7deb7feb6f3872595905f77054a4b76d258dfe99cfd462066f43544b885a834",
+        "start_line": 1561,
+        "title": "할당 정의역 장애"
+      },
+      "id": "FAS-V2-070",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1537,
+        "environment": "corollary",
+        "number": "6.25",
+        "proof": null,
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "e56cdfed871b5f26ed9fc71446864d6f590ab0f43c7dcf2ea0bb673f36058508",
+        "start_line": 1535,
+        "title": "Role obstruction"
+      },
+      "KR": {
+        "end_line": 1567,
+        "environment": "corollary",
+        "number": "6.25",
+        "proof": null,
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "41a05fd28f95fe92f97a27648987238785276b45ceaad8423bc92c7c5d9e47b8",
+        "start_line": 1565,
+        "title": "역할 장애"
+      },
+      "id": "FAS-V2-071",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1541,
+        "environment": "corollary",
+        "number": "6.26",
+        "proof": null,
+        "section": 6,
+        "section_title": "Structure-Preserving Maps and Strict Equivalence",
+        "sha256": "08595ded6b0c46941a20cbe56b9aac7381f579e204dfa8616b487ce3dc120f90",
+        "start_line": 1539,
+        "title": "Channel-cardinality obstruction"
+      },
+      "KR": {
+        "end_line": 1571,
+        "environment": "corollary",
+        "number": "6.26",
+        "proof": null,
+        "section": 6,
+        "section_title": "구조보존 사상과 엄격한 동치",
+        "sha256": "9dc2fa46951eba6b62c546cfc67f4617dc9ef8a50984b8e90563d375b8d68dfe",
+        "start_line": 1569,
+        "title": "채널 기수 장애"
+      },
+      "id": "FAS-V2-072",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1556,
+        "environment": "theorem",
+        "number": "7.1",
+        "proof": {
+          "end_line": 1580,
+          "sha256": "e5aa70c160cd425d15cd723e47dcab0cfc3d34b7c0c5877e512d888717c64612",
+          "start_line": 1557
+        },
+        "section": 7,
+        "section_title": "Model Existence and Finite Constructions",
+        "sha256": "b48de7c27c9475d85d290bd9c8929fa97faf69ca4cb6f024b1c63ca76619a8c3",
+        "start_line": 1553,
+        "title": "Existence of a full formation model"
+      },
+      "KR": {
+        "end_line": 1586,
+        "environment": "theorem",
+        "number": "7.1",
+        "proof": {
+          "end_line": 1613,
+          "sha256": "b9e167d0db9454312f70eb3524f5a4a16cde00f2c93894db99d0896a384dccd4",
+          "start_line": 1587
+        },
+        "section": 7,
+        "section_title": "모형 존재와 유한 구성",
+        "sha256": "a910990f4d634e39bf724f0a81682b465759bdb5df724279406a68c15ffbaeb2",
+        "start_line": 1583,
+        "title": "완전 형성 모형의 존재"
+      },
+      "id": "FAS-V2-073",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1589,
+        "environment": "corollary",
+        "number": "7.2",
+        "proof": null,
+        "section": 7,
+        "section_title": "Model Existence and Finite Constructions",
+        "sha256": "a25c84697a50bba5e6be5c3e00acd4459020c945f322b7bdfd5b68b474035d1b",
+        "start_line": 1582,
+        "title": "ZFC realizability and set-coded satisfiability"
+      },
+      "KR": {
+        "end_line": 1623,
+        "environment": "corollary",
+        "number": "7.2",
+        "proof": null,
+        "section": 7,
+        "section_title": "모형 존재와 유한 구성",
+        "sha256": "90f77cab8662e351e4dae34b874831c151a6f5f7e3c22427cd68eb471cb81979",
+        "start_line": 1615,
+        "title": "ZFC 실현가능성과 집합 부호화 만족가능성"
+      },
+      "id": "FAS-V2-074",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1608,
+        "environment": "theorem",
+        "number": "7.3",
+        "proof": {
+          "end_line": 1644,
+          "sha256": "6b3244166442d727368aec49a3beed761ff98509b211665aff651bfd937333fd",
+          "start_line": 1609
+        },
+        "section": 7,
+        "section_title": "Model Existence and Finite Constructions",
+        "sha256": "f92b2795b70eeaf5ce0bb05cc0a7cf6fe3df78da988b0d9bb38f68ea894a6964",
+        "start_line": 1594,
+        "title": "Standard finite-data realization"
+      },
+      "KR": {
+        "end_line": 1642,
+        "environment": "theorem",
+        "number": "7.3",
+        "proof": {
+          "end_line": 1680,
+          "sha256": "52002a0dd2e36167b375a1d5ccf8b356165780e37944e74b28e5512af887838c",
+          "start_line": 1643
+        },
+        "section": 7,
+        "section_title": "모형 존재와 유한 구성",
+        "sha256": "82ed212ccdbf741b62bf46dd925969139b76b92647ecdf1de552c3210d8ff975",
+        "start_line": 1628,
+        "title": "표준 유한 자료 실현"
+      },
+      "id": "FAS-V2-075",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    },
+    {
+      "EN": {
+        "end_line": 1650,
+        "environment": "corollary",
+        "number": "7.4",
+        "proof": null,
+        "section": 7,
+        "section_title": "Model Existence and Finite Constructions",
+        "sha256": "5416919750ac6469345965cd4b9741cc18d6926f3265e4a38000df7c3613b83a",
+        "start_line": 1646,
+        "title": "Arbitrarily large finite formation types"
+      },
+      "KR": {
+        "end_line": 1686,
+        "environment": "corollary",
+        "number": "7.4",
+        "proof": null,
+        "section": 7,
+        "section_title": "모형 존재와 유한 구성",
+        "sha256": "b83a13800f50d2fdd07e2e8a0f188ce70ec6d3b2a6fdb0f48744abf180172486",
+        "start_line": 1682,
+        "title": "임의로 큰 유한 형성 유형"
+      },
+      "id": "FAS-V2-076",
+      "review_status": "OPEN_SOURCE_LOCATOR_ONLY",
+      "semantic_review": {
+        "conclusion": null,
+        "direction": null,
+        "en_kr_prose_review": null,
+        "hypotheses": null,
+        "independent_reviewer": null,
+        "lean_exact_types": null,
+        "nonvacuity_witness": null,
+        "omitted_subclaims": null,
+        "quantified_domain": null
+      }
+    }
+  ],
+  "count": 76,
+  "source_sha256": {
+    "EN": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7",
+    "KR": "0d1e71bf16b16b71c0c78af10af11847733d4e68034e677c3e596b2009641da3"
+  },
+  "status": "76_SOURCE_LOCATORS_LOCKED_SEMANTIC_CARDS_OPEN"
+}

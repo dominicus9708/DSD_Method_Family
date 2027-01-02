@@ -1,0 +1,35 @@
+2026-12-27T08:36:42.4568398Z error: ././././DSDFormal/FormationB05.lean:152:11: application type mismatch
+2026-12-27T08:36:42.4568798Z   Requirements.mk h.base
+2026-12-27T08:36:42.4569024Z argument
+2026-12-27T08:36:42.4569195Z   h.base
+2026-12-27T08:36:42.4569369Z has type
+2026-12-27T08:36:42.4569637Z   StageZero θ : Prop
+2026-12-27T08:36:42.4569862Z but is expected to have type
+2026-12-27T08:36:42.4570147Z   StageZero (θ.withTerm g) : Prop
+2026-12-27T08:36:42.4570513Z error: ././././DSDFormal/FormationB05.lean:155:11: application type mismatch
+2026-12-27T08:36:42.4570892Z   Requirements.mk h.base
+2026-12-27T08:36:42.4571109Z argument
+2026-12-27T08:36:42.4571714Z   h.base
+2026-12-27T08:36:42.4571897Z has type
+2026-12-27T08:36:42.4572121Z   StageZero (θ.withTerm g) : Prop
+2026-12-27T08:36:42.4572376Z but is expected to have type
+2026-12-27T08:36:42.4572847Z   StageZero θ : Prop
+2026-12-27T08:36:42.4573493Z warning: ././././DSDFormal/FormationB05.lean:171:0: automatically included section variable(s) unused in theorem 'DSDFormal.Formation.B05.stage_zero_of_strict':
+2026-12-27T08:36:42.4574175Z   [AddCommGroup W]
+2026-12-27T08:36:42.4574377Z   [AddCommGroup W']
+2026-12-27T08:36:42.4574969Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-27T08:36:42.4575569Z   omit [AddCommGroup W] [AddCommGroup W'] in theorem ...
+2026-12-27T08:36:42.4576026Z note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-27T08:36:42.4576848Z warning: ././././DSDFormal/FormationB05.lean:175:0: automatically included section variable(s) unused in theorem 'DSDFormal.Formation.B05.stage_four_of_strict':
+2026-12-27T08:36:42.4577526Z   [AddCommGroup W]
+2026-12-27T08:36:42.4577726Z   [AddCommGroup W']
+2026-12-27T08:36:42.4578182Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-27T08:36:42.4578740Z   omit [AddCommGroup W] [AddCommGroup W'] in theorem ...
+2026-12-27T08:36:42.4579178Z note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-27T08:36:42.4579960Z warning: ././././DSDFormal/FormationB05.lean:186:0: automatically included section variable(s) unused in theorem 'DSDFormal.Formation.B05.stage_five_of_strict':
+2026-12-27T08:36:42.4580604Z   [AddCommGroup W]
+2026-12-27T08:36:42.4580796Z   [AddCommGroup W']
+2026-12-27T08:36:42.4581232Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-27T08:36:42.4581802Z   omit [AddCommGroup W] [AddCommGroup W'] in theorem ...
+2026-12-27T08:36:42.4582255Z note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-27T08:36:42.4582857Z error: Lean exited with code 1

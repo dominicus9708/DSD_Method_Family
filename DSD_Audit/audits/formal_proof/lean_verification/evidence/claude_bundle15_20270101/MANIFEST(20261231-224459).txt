@@ -1,0 +1,7 @@
+Claude bundle 15 — 550 fingerprint independent re-extraction (2027-01-01)
+source 5a5a4533 (built env d4baedbf, no DSDFormal diff)
+
+0f0d2296dcb42ce3a7d74305b827c1aad552b3afcd90dfa1457c358ff72514a4  CLAUDE_550_FINGERPRINT_REPLAY.md
+9b632498c83a278abc5aef4c1728396f2b81c88843000c9fa6bcb4217f2f7d77  META03B_controls_claude.json
+f103bc6668bec0e39bce157f2c3c4e45cf328238c302d3fe639a04aec4a07694  META03B_snapshot_claude.json
+6ef3548484cb695af12b37e4fb8b069b5159880bb45f89035b3622757175ba7e  RAW_HASHES.txt

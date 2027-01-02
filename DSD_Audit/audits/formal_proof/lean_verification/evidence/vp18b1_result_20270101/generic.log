@@ -1,0 +1,13 @@
+'DSDFormal.VP13Decode.singleton_guard_iff' does not depend on any axioms
+'DSDFormal.VP13Decode.doubleton_guard_iff' does not depend on any axioms
+'DSDFormal.VP13Decode.bounded_pair_iff' does not depend on any axioms
+'DSDFormal.VP13Decode.bounded_lookup_iff' does not depend on any axioms
+'DSDFormal.VP13Decode.pair_code_injective' does not depend on any axioms
+'DSDFormal.VP13Decode.singleton_row' depends on axioms: [propext]
+'DSDFormal.VP13Decode.doubleton_row' depends on axioms: [propext]
+'DSDFormal.VP13Decode.diagonal_row' depends on axioms: [propext]
+'DSDFormal.VP13Decode.graph_exact' depends on axioms: [propext, Quot.sound]
+'DSDFormal.VP13Decode.finite_named_members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP13Decode.singleton_subset_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP13Decode.family_finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DSDFormal.VP13Decode.subsingleton_sum' depends on axioms: [propext, Quot.sound]

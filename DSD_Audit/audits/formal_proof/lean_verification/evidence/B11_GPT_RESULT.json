@@ -1,0 +1,42 @@
+{
+  "schema": "DSD-formal-evidence",
+  "bundle": "B11",
+  "tested_commit": "fedcb0c36c4927752bd13df05253656742fde156",
+  "runs": [
+    {
+      "event": "push",
+      "run": 52407565431,
+      "job": 162111273777,
+      "conclusion": "success"
+    },
+    {
+      "event": "pull_request",
+      "run": 52407575477,
+      "job": 162111307218,
+      "conclusion": "success"
+    }
+  ],
+  "modules": 23,
+  "registered": 447,
+  "previous": 424,
+  "added": 23,
+  "prefix_unchanged": true,
+  "normalized_identical": true,
+  "sha256": "50a8955514e9632a78fbe6c2998303253fc1031e0d4cf1faccbd7749362a0961",
+  "standard_dependencies_only": true,
+  "lean_warnings": 0,
+  "grade_provisional": {
+    "C": 137,
+    "Cx": 22,
+    "F": 196,
+    "P": 18,
+    "S": 27,
+    "H": 47
+  },
+  "reverse_source_links": {
+    "linked": 80,
+    "unlinked": 8
+  },
+  "independent_source_review": "pending",
+  "editorial_v2_unchanged": true
+}

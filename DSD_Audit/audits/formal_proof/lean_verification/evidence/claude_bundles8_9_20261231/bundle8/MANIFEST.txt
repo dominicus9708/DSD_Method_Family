@@ -1,0 +1,4 @@
+Claude bundle 8 — source/grade review B081–B13 + reverse delta (2026-12-31)
+Lean sources d4baedbf; reverse delta f5e7afff
+
+022cde133dc15111e1df34fb5367b4e040cd15b9e08965f89401bca0e7ee96d9  CLAUDE_SOURCE_GRADE_REVIEW_B081_B13.md

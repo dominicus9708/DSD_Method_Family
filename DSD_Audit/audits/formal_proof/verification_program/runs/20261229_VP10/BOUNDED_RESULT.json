@@ -1,0 +1,157 @@
+{
+  "false_formula_controls": [
+    "false_empty_family_absent",
+    "false_every_expression_in_empty",
+    "false_nonempty_is_empty"
+  ],
+  "formula_count": 10,
+  "mutated_clause_controls": [
+    "I",
+    "II",
+    "III",
+    "V",
+    "IV",
+    "VI",
+    "VII_singleton_case"
+  ],
+  "rows": {
+    "I": {
+      "formula_sha256": "18ac2e58954b90ee4c2a829a3078316896edbcbdfad56b11267dbd9a1108dc70",
+      "logic_evaluation_counts": {
+        "all": 1,
+        "imp": 1,
+        "mem": 2,
+        "quantifier_domain_elements": 1
+      },
+      "true": true
+    },
+    "II": {
+      "formula_sha256": "e0b9d53605f06df42cc980831ee6dec1e9f5c9243f5240305204db931c136b22",
+      "logic_evaluation_counts": {
+        "all": 100,
+        "and": 113,
+        "eq": 130,
+        "ex": 52,
+        "iff": 1,
+        "imp": 2,
+        "mem": 120,
+        "or": 80,
+        "quantifier_domain_elements": 238
+      },
+      "true": true
+    },
+    "III": {
+      "formula_sha256": "5ec4e8cd058746eca31c18b0e0654ff1c2a9121daec9d712dc7eeefe8d8bd79b",
+      "logic_evaluation_counts": {
+        "all": 86,
+        "and": 97,
+        "eq": 118,
+        "ex": 44,
+        "iff": 1,
+        "imp": 1,
+        "mem": 104,
+        "or": 72,
+        "quantifier_domain_elements": 213
+      },
+      "true": true
+    },
+    "IV": {
+      "formula_sha256": "3880d8a8a5ab9f32fad185930aa420a1058badcf6613f219ac3524ea9103ae06",
+      "logic_evaluation_counts": {
+        "all": 71,
+        "and": 86,
+        "eq": 85,
+        "ex": 52,
+        "iff": 5,
+        "mem": 113,
+        "or": 52,
+        "quantifier_domain_elements": 171
+      },
+      "true": true
+    },
+    "V": {
+      "formula_sha256": "4331cbaab5ad32cb7cdd24024f4193159f8b3b2dc7921bced0e33bff4afe12fe",
+      "logic_evaluation_counts": {
+        "all": 26,
+        "and": 30,
+        "eq": 33,
+        "ex": 19,
+        "mem": 34,
+        "or": 20,
+        "quantifier_domain_elements": 69
+      },
+      "true": true
+    },
+    "VI": {
+      "formula_sha256": "ddcfd11d490edace1e9ba58e6abfa7f394a66e4d0b318e4b88dbd09d93a45f0a",
+      "logic_evaluation_counts": {
+        "all": 452,
+        "and": 542,
+        "eq": 646,
+        "ex": 236,
+        "iff": 2,
+        "mem": 582,
+        "or": 396,
+        "quantifier_domain_elements": 1126
+      },
+      "true": true
+    },
+    "VII_singleton_case": {
+      "formula_sha256": "1ca762edff03ef8c207ed8a328b7988f428988e6d295e9e318a9ade102dc13ac",
+      "logic_evaluation_counts": {
+        "all": 26,
+        "and": 33,
+        "eq": 36,
+        "ex": 13,
+        "mem": 33,
+        "or": 20,
+        "quantifier_domain_elements": 64
+      },
+      "true": true
+    },
+    "empty_signature_and_negligible": {
+      "formula_sha256": "9a343dcf672a8dde2f7c4a70b8c3a78f423b8624d918b25098675ff85bb14fa6",
+      "logic_evaluation_counts": {
+        "all": 69,
+        "and": 121,
+        "eq": 99,
+        "ex": 45,
+        "mem": 108,
+        "or": 57,
+        "quantifier_domain_elements": 214
+      },
+      "true": true
+    },
+    "local_graph_restriction": {
+      "formula_sha256": "956323e33f606d0815b01eb6c5066d51277ee1e05178367a20091bac6d914cd1",
+      "logic_evaluation_counts": {
+        "all": 83,
+        "and": 97,
+        "eq": 118,
+        "ex": 45,
+        "iff": 1,
+        "mem": 105,
+        "or": 72,
+        "quantifier_domain_elements": 210
+      },
+      "true": true
+    },
+    "record_labels": {
+      "formula_sha256": "27e2ba979b90d120522e645057e356f1be6460f281ec8644318b34cc3f3dead6",
+      "logic_evaluation_counts": {
+        "all": 775,
+        "and": 9681,
+        "eq": 1119,
+        "ex": 3245,
+        "mem": 6826,
+        "or": 715,
+        "quantifier_domain_elements": 10788
+      },
+      "true": true
+    }
+  },
+  "schema": "DSD-finite-bounded-clause-evaluation-v1",
+  "scope": "specialized bounded membership formulas; typing, full field/module equations and extensional DAG validation separately checked by verify_witness; singleton powerset completeness and ZFC derivation external proof obligations",
+  "source_sha256": "9599def10d607d3435bd1798f3b4c88ec06659fdb42731544819a841b62b54e7",
+  "witness_sha256": "e9c6a2836dd86a58499b874aed9ab7a2256f17a6a22fff0706cc3f5bd1754a1a"
+}

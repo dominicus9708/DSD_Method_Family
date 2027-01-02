@@ -1,0 +1,6 @@
+# B13 GPT review — Remark 6.9
+Tested 8699be0b66b21105283bffb1356cddb9629a2a1c; push and pull_request success, 25 strict modules, 475 normalized rows, previous 468 exact prefix and both reports byte identical, SHA256 06ca9c56735a98c141a77b6359352d7b2c19c4ceab4e955a9c555d05aa332e6d. No Lean warnings or nonstandard dependencies.
+
+B13 restricts B01's expression carrier to nonempty {big}; material records, anchors and all other carriers, predicates and assignment retain their original data. Original B01 is a full typed model with Psi witness small. In the induced data Psi is false; itemA assignment 1 remains outside activeUnion, Axiom V fails, and no FullExpansion exists for any term map on the same raw admitted domain. This tests the exact explanatory warning in Remark 6.9, not a new axiom or a claim that an arbitrary induced family is a full model.
+
+Proposed C5/H2; cumulative C142/Cx22/F201/P18/S27/H65=475, provisional. Earlier 4 remarks correspondence note now has a kernel-checked concrete witness for Rem6.9; Rem3.1,3.4,6.13 are supported by existing typed declarations. Propose 4 locator links (not extra theorem counts); prior 80 total/8 unlinked -> 4 unlinked if Claude accepts. Remaining Def6.1, Thm7.1/7.3 (Claude B10) and Cor7.2 (set-code). No V2/main/public changes.
