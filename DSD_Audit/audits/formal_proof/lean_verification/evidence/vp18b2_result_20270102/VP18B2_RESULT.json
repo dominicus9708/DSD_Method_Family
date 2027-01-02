@@ -1,0 +1,53 @@
+{
+  "artifact_file_sha256": {
+    "CORE_DIFFERENTIAL.json": "1171e30f0cec1065380d5ffc035537b1e4698fa562f4b94aac93600050838fb2",
+    "CORE_REPLAY.json": "1171e30f0cec1065380d5ffc035537b1e4698fa562f4b94aac93600050838fb2",
+    "Formation.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "FormationL01.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "FormationL02.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "PROJECTION_AUDIT.json": "a307624a96a7052235bc069e9443f390a173596e80660c01f22a2435f30e66d8",
+    "checker_controls.log": "eadf198183c0cc9089632cd3c78914a3040688dea04f01d6ef473c095931db2a",
+    "core.log": "5434c2f6a417358f02ae8c295349692c8198d91cd755c966b6ce5ac2f5aa7df6",
+    "generic.log": "15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a",
+    "graph.log": "833934b7d80f20e8af522947db277c250151be989a990f75fd58b08d17d90885",
+    "option.log": "50dcec2e945b5e24c6d7477e06555d07cea66909c1c310272cfa89accdbd7dc9"
+  },
+  "artifact_id": 18459685286,
+  "artifact_sha256": "0cbd2130ccc2f2421eea71daa92d6faa24ef302e9d34c9b2da127631eb03a773",
+  "checker_mutations_rejected": 22,
+  "claude_report": {
+    "bundle20_bytes_verified": false,
+    "bundle20_payload_count_reported": 16,
+    "bundle20_sha256_reported": "86ae51e1a55796fdffe3c63b2a38954c6ce1d8715536690142df788b0edbd12b",
+    "formal_semantic_review_pending": true,
+    "reported_core_hash_prefix_matches": true,
+    "reported_option_hash_prefix_matches": true,
+    "reported_source_hash_prefix_matches": true,
+    "status": "PRELIMINARY_NONBLIND_REPLAY_REPORTED"
+  },
+  "finite_seeds_byte_match": true,
+  "job_id": 165004416205,
+  "prior_b1_log_byte_match": true,
+  "prior_option_log_byte_match": true,
+  "projection_byte_match": true,
+  "run_id": 53281298234,
+  "scope": "22/55 operational primitive projection, not exact instantiation of VP16/17; external signature/interpretation, sizes and W/T supplied; remaining 33 labels and raw closure/field/material/finite family transport open. No manuscript/official count changes.",
+  "source_git_blob_verified": 8,
+  "source_sha256": {
+    "CORE_DIFFERENTIAL.json": "1171e30f0cec1065380d5ffc035537b1e4698fa562f4b94aac93600050838fb2",
+    "PROJECTION_AUDIT.json": "a307624a96a7052235bc069e9443f390a173596e80660c01f22a2435f30e66d8",
+    "README.md": "09c88d042cbce3906d3d4225f331a51ab0ee2e2bed0cee4d705bce150b5b14ee",
+    "VP18BCore.lean": "043461fc430a43503eea1acf716b7acf81006a0904e0ccd3371dc94b40fed193",
+    "VP18BOption.lean": "5a1c25db747cd7075b7ffba7dcdc4d134a65bb960f718b473d4888ed6dd6b7b8",
+    "check_core_bridge.py": "e8329ccd4e27081f89a5797ff4df6bbc239a71c4d11805740e4a25fcd4887a52",
+    "check_projection.py": "5870c3b9bc958715505e0c867a1b5f121ac12c2697cb141ffbb319ea8312a5cc",
+    "check_vp18b2.py": "c9679c467e90e9e4931a99cbc203b811936faee6c23c9b13be853440299542d1"
+  },
+  "standard_dependencies_only": true,
+  "status": "HOSTED_STRICT_KERNEL_PASS_CLAUDE_PRELIMINARY_REPLAY_REPORTED_RAW_BUNDLE_PENDING",
+  "strict_roots": {
+    "core": 17,
+    "option": 6
+  },
+  "tested_commit": "f04a87a1aa4809d8d679eac48f45a78ca165d09c"
+}

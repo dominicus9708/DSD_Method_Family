@@ -1,0 +1,41 @@
+{
+  "actual_bundle_verified": false,
+  "reported_bundle20_sha256": "86ae51e1a55796fdffe3c63b2a38954c6ce1d8715536690142df788b0edbd12b",
+  "reported_payload_prefix_comparison": {
+    "FIELD_SHAPE_REVIEW.json": {
+      "hosted_sha256": "24ef94f376b5fab0125bd99cd7c5c9204c6b5fe148e65ae521d8476518ce8ed0",
+      "match": true,
+      "reported_prefix": "24ef94f3"
+    },
+    "GRAPH_DIFFERENTIAL.json": {
+      "hosted_sha256": "b4f49086f26ae0d75c0b65ec4f57c815fbc78efb07414148734aec533ea77d8b",
+      "match": true,
+      "reported_prefix": "b4f49086"
+    },
+    "GRAPH_REPLAY.json": {
+      "hosted_sha256": "b4f49086f26ae0d75c0b65ec4f57c815fbc78efb07414148734aec533ea77d8b",
+      "match": true,
+      "reported_prefix": "b4f49086"
+    },
+    "checker_controls.log": {
+      "hosted_sha256": "f2d368be22ccb1349ef6ff787af27d93c4115c67f96d7468f22865dfb6f3ad41",
+      "match": true,
+      "reported_prefix": "f2d368be"
+    },
+    "generic.log": {
+      "hosted_sha256": "15fec4f4093693119746ff6f6bec81617fcd24eb2d944f2f9bf41caa0b2a5f8a",
+      "match": true,
+      "reported_prefix": "15fec4f4"
+    },
+    "graph.log": {
+      "hosted_sha256": "833934b7d80f20e8af522947db277c250151be989a990f75fd58b08d17d90885",
+      "match": true,
+      "reported_prefix": "833934b7"
+    }
+  },
+  "reported_roots": 10,
+  "reported_standard_dependencies_only": true,
+  "scope": "Claude reported successful independent non-blind kernel replay. GPT checked the reported SHA prefixes against authentic prior hosted files, not the actual Claude raw bytes.",
+  "source_tested_commit": "858ebb5133c8be214ece502645c68848ba067da9",
+  "status": "CLAUDE_REPORTED_CROSS_REPLAY_MATCH_BUNDLE_INTAKE_PENDING"
+}
