@@ -1,0 +1,88 @@
+name: DSD VP18B2 operational raw-to-typed bridge (isolated)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'fpa/lean-bootstrap-20261225'
+    paths:
+      - 'DSD_Audit/audits/formal_proof/lean_verification/evidence/vp18b2_operational_bridge_20270102/**'
+      - '.github/workflows/dsd_lean_vp18b2.yml'
+permissions:
+  contents: read
+jobs:
+  operational-bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: DSD_Audit/audits/formal_proof/lean_verification
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean
+        run: |
+          set -euo pipefail
+          curl -fsSLo "$RUNNER_TEMP/elan-init.sh" https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh
+          sh "$RUNNER_TEMP/elan-init.sh" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Obtain pinned Mathlib cache
+        run: |
+          set -euo pipefail
+          lean --version
+          test -f lake-manifest.json
+          lake exe cache get
+      - name: Exact source pins and finite controls
+        run: |
+          set -euo pipefail
+          e=evidence/vp18b2_operational_bridge_20270102
+          p=evidence/vp13_source_decode_20270101
+          b=evidence/vp18b1_graph_bridge_20270101
+          g="$RUNNER_TEMP/vp18b2"
+          mkdir -p "$g/DSDFormal"
+          echo "79a0e9c7884e5dd832a56da5af1b986929a16ce5a828bcbc54f2c338bf7f9dd8  $p/VP13Decode.lean" | sha256sum -c -
+          echo "5e0c372b855c5f10b1fa9e518442940184f6bc6a13714c239dd2c2c0f062ec2b  $b/VP18BGraph.lean" | sha256sum -c -
+          echo "406e7dfc01277f4fbf599bacdf18fe69a48802c57a86733fec26a1b395f6162a  DSDFormal/Formation.lean" | sha256sum -c -
+          echo "41e12e44eeeb1e1691cd55a4d31f0098ca1e5805dde3dbb7b512fd3552b3b342  DSDFormal/FormationL01.lean" | sha256sum -c -
+          echo "8f8b9cc6a956d8d0ec4292c2e08a6e4437c8fc255c507ad8869156b144d808a7  DSDFormal/FormationL02.lean" | sha256sum -c -
+          cp "$p/VP13Decode.lean" "$b/VP18BGraph.lean" "$e/VP18BOption.lean" "$e/VP18BCore.lean" "$g/"
+          cp DSDFormal/Formation{,L01,L02}.lean "$g/DSDFormal/"
+          python3 "$e/check_vp18b2.py" --selftest | tee "$g/checker_controls.log"
+          PYTHONHASHSEED=1 python3 "$e/check_core_bridge.py" "$g/CORE_DIFFERENTIAL.json"
+          PYTHONHASHSEED=123 python3 "$e/check_core_bridge.py" "$g/CORE_REPLAY.json"
+          cmp "$g/CORE_DIFFERENTIAL.json" "$g/CORE_REPLAY.json"
+          cmp "$g/CORE_DIFFERENTIAL.json" "$e/CORE_DIFFERENTIAL.json"
+          python3 "$e/check_projection.py" "$e/VP18BCore.lean" evidence/vp16_record_20270101/VP16Record.lean evidence/vp18a_typed_interfaces_20270101/DESCRIPTOR_CORRESPONDENCE_AUDIT.json "$g/PROJECTION_AUDIT.json"
+          cmp "$g/PROJECTION_AUDIT.json" "$e/PROJECTION_AUDIT.json"
+      - name: Recompile prior exact graph dependencies
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/vp18b2"
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp18b2"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; timeout 180 lean -DwarningAsError=true -o VP13Decode.olean VP13Decode.lean' 2>&1 | tee "$g/generic.log"
+          cmp "$g/generic.log" evidence/vp14_transport_20270101/VP13_GENERIC_BASELINE.txt
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp18b2"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; timeout 180 lean -DwarningAsError=true -o VP18BGraph.olean VP18BGraph.lean' 2>&1 | tee "$g/graph.log"
+          python3 evidence/vp18b1_graph_bridge_20270101/check_vp18b.py "$g/graph.log"
+      - name: Recompile original Formation interfaces
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/vp18b2"
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp18b2"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; for f in Formation FormationL01 FormationL02; do timeout 180 lean -DwarningAsError=true -o "DSDFormal/$f.olean" "DSDFormal/$f.lean" 2>&1 | tee "$g/$f.log"; done'
+      - name: Strict Option bridge
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/vp18b2"
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp18b2"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; timeout 180 lean -DwarningAsError=true -o VP18BOption.olean VP18BOption.lean' 2>&1 | tee "$g/option.log"
+          python3 evidence/vp18b2_operational_bridge_20270102/check_vp18b2.py option "$g/option.log"
+      - name: Strict operational core bridge
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/vp18b2"
+          lake env bash -c 'set -euo pipefail; g="$RUNNER_TEMP/vp18b2"; IFS=: read -ra xs <<< "$LEAN_PATH"; lp=""; for x in "${xs[@]}"; do lp="${lp:+$lp:}$(realpath -m "$x")"; done; export LEAN_PATH="$g:$lp"; cd "$g"; timeout 180 lean -DwarningAsError=true -o VP18BCore.olean VP18BCore.lean' 2>&1 | tee "$g/core.log"
+          python3 evidence/vp18b2_operational_bridge_20270102/check_vp18b2.py core "$g/core.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vp18b2-operational-bridge
+          path: |
+            ${{ runner.temp }}/vp18b2/*.log
+            ${{ runner.temp }}/vp18b2/*.json
+          if-no-files-found: warn
